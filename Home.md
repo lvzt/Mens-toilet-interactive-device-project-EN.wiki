@@ -14,4 +14,11 @@ This template uses the same strategy used in the book that before the last chatp
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/preface.jpg)
 
 This template follow the process which has eight stages – define, measurement, explore, optimize, develop, validate, execute and iterate.
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/8steps.jpg)
+
+This template is showing a process of product design and a little degree of project management. But it’s not aiming to present delicated engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. “Vee” model clarifies the goal that this template will complete the job above the black bar and engineering experts will accomplish the mission under the bar. According to the Vee model, when project is moving downward from upper left to the middle of buttom, more detailed design is produced. When getting upward to the upper right, more tests are conducted. The point is that using every level of test to verify the engineering design at the same level. 
+
+# **_1. Define the problem_**
+
+
