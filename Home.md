@@ -8,7 +8,7 @@
 **_Copyright belongs to the author_**
 ***
 # Contents
-# [[Preface|]]
+# [[Preface|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#preface-1]]
 # 1.Define the problem	9
 ## a)Define the project	9
 ### i.Select the project	9
