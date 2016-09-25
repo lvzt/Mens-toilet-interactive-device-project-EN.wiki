@@ -1,0 +1,7 @@
+Welcome to the Mens-toilet-interactive-device-project-EN wiki!
+
+This template is based on the process described in the book - Getting Design Right. The author of the book is Dr. Peter L. Jackson, who is a professor in School of Operations Research and Information Engineering in Cornell University. 
+This template uses the same strategy used in the book that before the last chatper the professional terms are all avoided. So the terms like system or product in the first seven chapters can be interpreted by common sense. The orginal book has many tables made by Excel to expand the anlysis. In this template, there are some diagrams made by other softwares such as IBM Rational Rhapsody and Microsoft Project because of their convenience. 
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/Preface.jpg)
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-CN/blob/master/Image/8steps.jpg)
