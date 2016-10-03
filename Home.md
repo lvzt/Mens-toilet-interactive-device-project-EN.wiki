@@ -202,3 +202,27 @@ When studying the current context of the system, several roles can be played to 
 
 ### iv. Collect customer comments
 
+The product you are going to design may be an ideal one and there is no similar product in the market. Customer comments may be a good way to collect information about the context. The comments can be obtained from surveys, error logs, warranty claim of relevant products, even distributing the prototype of your design and getting feedback.
+
+### v. Summarize the project(product) objectives
+
+After collecting many comments from customers, it’s necessary to extract a statement of project objectives. The way of extracting can be diving and surfacing. Diving means develop the details of the system. Surfacing means develop an abstract idea of the system. More practice way to apply the concept is separated into two steps. The first one is to put relevant comments in one group. Then write a name or sentence above those comments.
+
+#`pic to be added`
+
+Finally, the result of summary should be a table showing all concerns from customers.
+
+## c) Define functional requirements
+
+Now it’s time to list out functional requirements of the system. The list shows what kind of function the system should have. The requirements are all statements with words “shall” instead of “should”. When writing requirements, pay more attention on avoiding to restrict the design domain. At the same time, try to not miss important requirements. “Diving-and-surfacing” method can be used for the people who don’t have much experience on writing requirements.
+
+### i. Collect use cases
+
+Use case means one example of being used by user. Starting from different aspect can achieve different use case. Some of them are very obvious but some are not. 
+
+### ii. Prioritize use cases
+
+
+
+
+
