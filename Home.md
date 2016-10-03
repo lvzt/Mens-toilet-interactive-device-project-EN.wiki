@@ -25,7 +25,7 @@
 ## c)Define functional requirements	
 ### i.Collect use cases	
 ### ii.Prioritize use cases	
-### iii.Describe use case behaviors	
+### iii.Describe use case behaviours	
 ### iv.Summarize functional requirements from use cases	
 ### v.Repeat for secondary use cases	
 ### vi.Finalize requirements	
@@ -37,7 +37,7 @@
 #### 3.Specify the metrics	
 #### 4.Develop Data collection methods	
 ### ii.Repeat for secondary goals	
-### iii.Weight the prodect objectives	
+### iii.Weight the product objectives	
 ### iv.Benchmark competition on measures of effectiveness	
 ## b)Translate to technical requirements	
 ### i.The house of quality	
@@ -50,7 +50,7 @@
 ## c)Identify the customer value proposition	
 # 3.Explore the design space	
 ## a)Discover concepts	
-### i.Clarify the problem and cecompose the functions	
+### i.Clarify the problem and decompose the functions	
 ### ii.Brainstorm and research	
 ### iii.Organize concept fragments	
 ### iv.Prune and expand	
@@ -70,12 +70,12 @@
 ## b)Optimize parameters	
 ### i.Define the product family	
 # 5.Develop the architecture	
-## a)Design the behavior	
+## a)Design the behaviour	
 ### i.Review use cases, context, and functional requirements	
-### ii.Map behaviors to subsystems	
+### ii.Map behaviours to subsystems	
 ### iii.Identify messages, triggers, and interfaces	
 ### iv.Identify system states	
-### v.Set targets for behavior	
+### v.Set targets for behaviour	
 ### vi.Extract functional requirements to originating requirements	
 ### vii.Trace-derived requirements to originating requirements	
 ### viii.The centrality of the operational description template	
@@ -88,7 +88,7 @@
 ### iii.Identify emergent interactions	
 ### iv.Sketch a design concept	
 ### v.Create a rough-cut bill of materials	
-### vi.Create a rought-cut reliability estimate	
+### vi.Create a rough-cut reliability estimate	
 ### vii.Allocate target technical performance measure to subsystem	
 # 6.Validate the design	
 ## a)Verify requirements	
@@ -100,12 +100,12 @@
 #### 5.Use exit criteria to assess whether the review was passed	
 #### 6.Reschedule if the review did not pass	
 ### ii.Develop the test plan	
-#### 1.Identify behavioral test sequence	
-#### 2.Develop behavioral test methodology	
-#### 3.Repeat for nonbehavioral tests	
+#### 1.Identify behavioural test sequence	
+#### 2.Develop behavioural test methodology	
+#### 3.Repeat for nonbehavioural tests	
 #### 4.Map test activities to system requirements	
 ## b)Manage risks	
-### i.Conduct failure modes and effectis analysis	
+### i.Conduct failure modes and effects analysis	
 #### 1.Select functions	
 #### 2.identify failure modes	
 #### 3.assess potential impact of failure	
@@ -120,7 +120,7 @@
 ### i.Develop the task list (work breakdown structure)	
 ### ii.Estimate durations	
 ### iii.Task percent complete	
-### iv.Identify task unputs, outputs, and deliverables	
+### iv.Identify task inputs, outputs, and deliverables	
 ### v.Establish task precedence relationships	
 ### vi.Schedule the project	
 ### vii.Display a Gantt chart	
@@ -132,8 +132,8 @@
 ## b)Iterate with improvement	
 ## c)Iterate by level	
 ### i.Level-by-level decomposition: the Vee diagram	
-#### 1.Detil functions into behaviors	
-#### 2.Allocate nonbehavioral requirments: linked houses of quality	
+#### 1.Detail functions into behaviours	
+#### 2.Allocate nonbehavioural requirements: linked houses of quality	
 #### 3.Maintain hierarchies and traceabilities	
 ## d)Dive and surface: a system view	
 ### Appendix 1 IBM Rational Rhapsody 绘制黑盒系统模型	
@@ -141,7 +141,7 @@
 
 # Preface
 This template is based on the process described in the book - Getting Design Right. The author of the book is Dr. Peter L. Jackson, who is a professor in School of Operations Research and Information Engineering in Cornell University. 
-This template uses the same strategy used in the book that before the last chatper the professional terms are all avoided. So the terms like system or product in the first seven chapters can be interpreted by common sense. The orginal book has many tables made by Excel to expand the anlysis. In this template, there are some diagrams made by other softwares such as IBM Rational Rhapsody and Microsoft Project because of their convenience. 
+This template uses the same strategy used in the book that before the last chapter the professional terms are all avoided. So the terms like system or product in the first seven chapters can be interpreted by common sense. The original book has many tables made by Excel to expand the analysis. In this template, there are some diagrams made by other softwares such as IBM Rational Rhapsody and Microsoft Project because of their convenience. 
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/preface.jpg)
 
@@ -149,8 +149,56 @@ This template follow the process which has eight stages – define, measurement,
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/8steps.jpg)
 
-This template is showing a process of product design and a little degree of project management. But it’s not aiming to present delicated engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. “Vee” model clarifies the goal that this template will complete the job above the black bar and engineering experts will accomplish the mission under the bar. According to the Vee model, when project is moving downward from upper left to the middle of buttom, more detailed design is produced. When getting upward to the upper right, more tests are conducted. The point is that using every level of test to verify the engineering design at the same level. 
+This template is showing a process of product design and a little degree of project management. But it’s not aiming to present delicated engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. “Vee” model clarifies the goal that this template will complete the job above the black bar and engineering experts will accomplish the mission under the bar. According to the Vee model, when project is moving downward from upper left to the middle of bottom, more detailed design is produced. When getting upward to the upper right, more tests are conducted. The point is that using every level of test to verify the engineering design at the same level. 
 
-# **_1. Define the problem_**
+# 1. Define the problem
+## a) Define the project
+### i. Select the project
 
+Starting with an idea. That could be a problem you want to solve. The process will lead you to produce possible solutions. That could be a solution as well. You have to go back and think about the problem the solution can solve and think about other solutions. Or that could be an idea of making a cool thing too. Appealing is an issue to be considered through the process.
+
+### ii. Sketch the concept
+
+The best way to show your idea is to make it visualized no matter how much detail it has. The picture will give you much excitement for your idea.
+
+### iii. Define and tailor the process
+
+Depending on your budget of time and money, you need to find a balance point between how much spending on the process and how much spending on acting. You may skip some processes but need to take very carefully about cutting because the process is shaped by many decades and professionals. Experience may be very helpful for tailoring the process.
+
+### iv. iv. Define the owner, the customer and the user
+
+Sometimes all these three roles are the same one, but most of the time they are separated. 
+    Owner: sets design goals and authorizes major design decision.
+    Customer: buys the system and transfers into use.
+    User: actually uses the system.
+
+### v. Write a mission statement
+
+Write a mission statement to describe the goal of the project. The statement is expressed by the view of the owner.
+
+## b) Define the context
+
+### i. Define the system boundary
+
+The project can be accomplished by one person then communication will not be an issue. For team working project, that would be an important aspect. System boundary should be defined at first that what(internal) needs to be designed and what the external items can not be changed. When a new item is identified, to determine which type of it is necessary. If it is not relevant to the system, it can be ignored.
+
+### ii. Document the context of the system
+
+Now it’s time to think about the relationships between the system we are going to design and the external entities.
+
+#### 1. Context diagram
+#`the diagram is to be added`
+
+The system we are going to design is placed in the center and it’s surrounded by external entities. Those external entities can be linked by arc but because of their attribute there’s few things we can do about them. According to the digram, a sentence should be formed by the external entity, the system and the words between them. The sentence expresses a relationship about the external entity and the system.
+
+#### 2. Context matrices
+#`table to be added`
+Put those sentences resulted from the last section into a tabular form. Now for convenient, use A, B, C and so on to represent different external entity
+
+### iii. Study the current context
+
+It is necessary to consider the system in the context in which it will be used. So the current process followed by the customer should be studied carefully. 
+When studying the current context of the system, several roles can be played to get useful information. They are observer, apprentice and partner. Observer is just watching the process without changing anything. Apprentice is learning the process and think about the reason of doing it. Sometimes apprentice can be changed into questioner. Partner is getting involved in the process a little deep and looking for alternative ways to complete the same task in the process.
+
+### iv. Collect customer comments
 
