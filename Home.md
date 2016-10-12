@@ -9,17 +9,17 @@
 ***
 # Contents
 # [[Preface|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#preface-1]]
-# 1.[[Define the problem|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#1-define-the-problem]]
-## a)Define the project	
-### i.Select the project	
-### ii.Sketch the concept	
-### iii.Define and tailor the process	
-### iv.Define the owner, the customer and the user	
-### v.Write a mission statement	
-## b)Define the context	
-### i.Define the system boundary	
-### ii.Document the context of the system	
-### iii.Study the current context	
+# 1. [[Define the problem|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#1-define-the-problem]]
+## a) [[Define the project|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#a-define-the-project]]
+### i. [[Select the project|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#i-select-the-project]]
+### ii. [[Sketch the concept|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#ii-sketch-the-concept]]
+### iii. [[Define and tailor the process|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#iii-define-and-tailor-the-process]]
+### iv. [[Define the owner, the customer and the user|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#iv-iv-define-the-owner-the-customer-and-the-user]]
+### v. [[Write a mission statement|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#v-write-a-mission-statement]]
+## b) [[Define the context|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#b-define-the-context]]
+### i. [[Define the system boundary|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#i-define-the-system-boundary]]
+### ii. [[Document the context of the system|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#ii-document-the-context-of-the-system]]
+### iii. [[Study the current context|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#iii-study-the-current-context]]
 ### iv.Collect customer comments	
 ### v.Summarize the project(product) objectives	
 ## c)Define functional requirements	
