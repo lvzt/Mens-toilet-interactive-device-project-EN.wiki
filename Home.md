@@ -9,7 +9,7 @@
 ***
 # Contents
 # [[Preface|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#preface-1]]
-# 1.Define the problem	
+# 1.[[Define the problem|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#1-define-the-problem]]
 ## a)Define the project	
 ### i.Select the project	
 ### ii.Sketch the concept	
