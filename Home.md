@@ -20,9 +20,9 @@
 ### i. [[Define the system boundary|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#i-define-the-system-boundary]]
 ### ii. [[Document the context of the system|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#ii-document-the-context-of-the-system]]
 ### iii. [[Study the current context|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#iii-study-the-current-context]]
-### iv.Collect customer comments	
-### v.Summarize the project(product) objectives	
-## c)Define functional requirements	
+### iv. [[Collect customer comments|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#iv-collect-customer-comments]]
+### v. Summarize the project (product) objectives
+## c) Define functional requirements	
 ### i.Collect use cases	
 ### ii.Prioritize use cases	
 ### iii.Describe use case behaviours	
