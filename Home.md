@@ -65,7 +65,7 @@
 ### iii.Screen the alternatives	
 ### iv.Rate alternatives	
 ### v.Weight the attributes	
-### vi.计算权重并排序	
+### vi.Calculate weight and sort	
 ### vii.Score and select alternatives	
 ## b)Optimize parameters	
 ### i.Define the product family	
