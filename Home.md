@@ -136,40 +136,40 @@
 #### 2.Allocate nonbehavioural requirements: linked houses of quality	
 #### 3.Maintain hierarchies and traceabilities	
 ## d)Dive and surface: a system view	
-### Appendix 1 IBM Rational Rhapsody 绘制黑盒系统模型	
-### Appendix 2 IBM Rational Rhapsody 绘制白盒系统模型	
+### Appendix 1 IBM Rational Rhapsody - Design black box system model	
+### Appendix 2 IBM Rational Rhapsody - Design white box system model
 
 # Preface
 This project is based on the process described in the book - Getting Design Right. The author of the book is Dr. Peter L. Jackson, who is a professor in School of Operations Research and Information Engineering in Cornell University. 
-This project uses similar terminology as  in the book. Readers should focus on the essence of the design, in stead of specific terms. In the book many tables are made by using Excel for analysis purpose. In this template, some diagrams are made by using IBM Rational Rhapsody and Microsoft Project. 
+This project uses similar terminology as  in the book. Readers should focus on the essence of the design, in stead of specific terms. In the book many tables are made by using Excel for analysis purpose. Here some diagrams are made by using IBM Rational Rhapsody and Microsoft Project. 
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/preface.jpg)
 
-This template follow the process which has eight stages – define, measurement, explore, optimize, develop, validate, execute and iterate.
+This project process involves eight stages – define, measurement, explore, optimize, develop, validate, execute and iterate.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/8steps.jpg)
 
-This template is showing a process of product design and a little degree of project management. But it’s not aiming to present delicated engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. “Vee” model clarifies the goal that this template will complete the job above the black bar and engineering experts will accomplish the mission under the bar. According to the Vee model, when project is moving downward from upper left to the middle of bottom, more detailed design is produced. When getting upward to the upper right, more tests are conducted. The point is that using every level of test to verify the engineering design at the same level. 
+The presented template shows the process of product design and project management. As an example, it may not represent a delicate engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. As indicated in the traditional “Vee” model clearly indicates two parts of the procedure, the design stage and manufacturing stage and the assembly and test stage. According to the Vee model, when the project is moving from the upper left towards the bottom, the design becomes optimized with its details completed. When moving from the bottom towards the upper right, tests are preformed to verify the design at different stages.
 
 # 1. Define the problem
 ## a) Define the project
 ### i. Select the project
 
-Starting with an idea. That could be a problem you want to solve. The process will lead you to produce possible solutions. That could be a solution as well. You have to go back and think about the problem the solution can solve and think about other solutions. Or that could be an idea of making a cool thing too. Appealing is an issue to be considered through the process.
+Starting with an idea. That could be a problem you want to solve. This will lead you to look for possible solutions. The idea can be a solution as well. Then you should think about the problem that the solution can solve, and think about other possible solutions. Alternatively, it can be an idea of making something interesting. In this case, appealing is the issue to be considered through the process.
 
 ### ii. Sketch the concept
 
-The best way to show your idea is to make it visualized no matter how much detail it has. The picture will give you much excitement for your idea.
+The best way to show your idea is to present it with a schematic drawing. It does not need to contain much details. It may be scratched on one piece of paper, which can be presented conveniently.
 
 ### iii. Define and tailor the process
 
-Depending on your budget of time and money, you need to find a balance point between how much spending on the process and how much spending on acting. You may skip some processes but need to take very carefully about cutting because the process is shaped by many decades and professionals. Experience may be very helpful for tailoring the process.
+Depending on your budget of time and money, you need to find a balance way between how much resource spending on scheduling and how much spending on performing. You may consider skipping part of the procedure presented here, but please note that this should be done with caution, as the procedure is a result based on many professionals' decades of practice. Therefore tailoring the procedure requires extensive experience.
 
 ### iv. iv. Define the owner, the customer and the user
 
-Sometimes all these three roles are the same one, but most of the time they are separated. 
+Sometimes all these three roles can be represented one, but most of the time they are different. 
     Owner: sets design goals and authorizes major design decision.
-    Customer: buys the system and transfers into use.
+    Customer: purchases the system and prepares for the usage.
     User: actually uses the system.
 
 ### v. Write a mission statement
@@ -189,7 +189,7 @@ Now it’s time to think about the relationships between the system we are going
 #### 1. Context diagram
 #`the diagram is to be added`
 
-The system we are going to design is placed in the center and it’s surrounded by external entities. Those external entities can be linked by arc but because of their attribute there’s few things we can do about them. According to the digram, a sentence should be formed by the external entity, the system and the words between them. The sentence expresses a relationship about the external entity and the system.
+The system we are going to design is placed in the center and it’s surrounded by external entities. Those external entities can be linked by arc but because of their attribute there’s few things we can do about them. According to the diagram, a sentence should be formed by the external entity, the system and the words between them. The sentence expresses a relationship about the external entity and the system.
 
 #### 2. Context matrices
 #`table to be added`
