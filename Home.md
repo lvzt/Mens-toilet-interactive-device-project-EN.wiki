@@ -140,8 +140,8 @@
 ### Appendix 2 IBM Rational Rhapsody 绘制白盒系统模型	
 
 # Preface
-This template is based on the process described in the book - Getting Design Right. The author of the book is Dr. Peter L. Jackson, who is a professor in School of Operations Research and Information Engineering in Cornell University. 
-This template uses the same strategy used in the book that before the last chapter the professional terms are all avoided. So the terms like system or product in the first seven chapters can be interpreted by common sense. The original book has many tables made by Excel to expand the analysis. In this template, there are some diagrams made by other softwares such as IBM Rational Rhapsody and Microsoft Project because of their convenience. 
+This project is based on the process described in the book - Getting Design Right. The author of the book is Dr. Peter L. Jackson, who is a professor in School of Operations Research and Information Engineering in Cornell University. 
+This project uses similar terminology as  in the book. Readers should focus on the essence of the design, in stead of specific terms. In the book many tables are made by using Excel for analysis purpose. In this template, some diagrams are made by using IBM Rational Rhapsody and Microsoft Project. 
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/preface.jpg)
 
