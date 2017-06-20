@@ -165,7 +165,7 @@ The best way to show your idea is to present it with a schematic drawing. It doe
 
 Depending on your budget of time and money, you need to find a balance way between how much resource spending on scheduling and how much spending on performing. You may consider skipping part of the procedure presented here, but please note that this should be done with caution, as the procedure is a result based on many professionals' decades of practice. Therefore tailoring the procedure requires extensive experience.
 
-### iv. iv. Define the owner, the customer and the user
+### iv. Define the owner, the customer and the user
 
 Sometimes all these three roles can be represented one, but most of the time they are different. 
     Owner: sets design goals and authorizes major design decision.
@@ -174,31 +174,44 @@ Sometimes all these three roles can be represented one, but most of the time the
 
 ### v. Write a mission statement
 
-Write a mission statement to describe the goal of the project. The statement is expressed by the view of the owner.
+Write a mission statement to describe the goal of the project. The statement is expressed by the view of the owner. It should be concise and formal. 
 
 ## b) Define the context
 
 ### i. Define the system boundary
 
-The project can be accomplished by one person then communication will not be an issue. For team working project, that would be an important aspect. System boundary should be defined at first that what(internal) needs to be designed and what the external items can not be changed. When a new item is identified, to determine which type of it is necessary. If it is not relevant to the system, it can be ignored.
+For project developed by a team, effective communication is essential. System boundary should be defined at the beginning of the process, which defines 
+1. internal issues, the issues can be handled within the team.
+2. external issues, the issues are not controllable. 
+When a new encounter appears, it is necessary to determine whether it is internal or external. If it is not relevant, then it can be ignored.
 
 ### ii. Document the context of the system
 
 Now it’s time to think about the relationships between the system we are going to design and the external entities.
 
 #### 1. Context diagram
+
+
+
 #`the diagram is to be added`
 
-The system we are going to design is placed in the center and it’s surrounded by external entities. Those external entities can be linked by arc but because of their attribute there’s few things we can do about them. According to the diagram, a sentence should be formed by the external entity, the system and the words between them. The sentence expresses a relationship about the external entity and the system.
+
+
+The system we are going to design is placed in the center of the drawing and it is surrounded by external entities. Those external entities are linked to the center by lines. Due to their external attribute, there are few things we can do about them. As indicated in the diagram, a sentence can be formed by combining the words in the external entity, on the line, in the system. The sentence expresses the relationship between the external entity and the system.
 
 #### 2. Context matrices
+
+
+
 #`table to be added`
-Put those sentences resulted from the last section into a tabular form. Now for convenient, use A, B, C and so on to represent different external entity
+
+
+
+The sentences generated in the previous section are presented in the table above. For convenience, here we use capital letters such as A, B, C to represent different external entities.
 
 ### iii. Study the current context
 
-It is necessary to consider the system in the context in which it will be used. So the current process followed by the customer should be studied carefully. 
-When studying the current context of the system, several roles can be played to get useful information. They are observer, apprentice and partner. Observer is just watching the process without changing anything. Apprentice is learning the process and think about the reason of doing it. Sometimes apprentice can be changed into questioner. Partner is getting involved in the process a little deep and looking for alternative ways to complete the same task in the process.
+It is necessary to consider the system in the context in which it will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer into a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task in the process.
 
 ### iv. Collect customer comments
 
