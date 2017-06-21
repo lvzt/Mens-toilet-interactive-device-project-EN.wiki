@@ -242,19 +242,31 @@ Here, customers may concern
 
 ### v. Summarize the project(product) objectives
 
-After collecting many comments from customers, it’s necessary to extract a statement of project objectives. The way of extracting can be diving and surfacing. Diving means develop the details of the system. Surfacing means develop an abstract idea of the system. More practice way to apply the concept is separated into two steps. The first one is to put relevant comments in one group. Then write a name or sentence above those comments.
+After collecting many comments from customers, it’s necessary to extract a statement of project objectives. The way of extracting can be diving and surfacing. Diving means developing the details of the system. Surfacing means developing an abstract idea of the system. More practice way to apply the concept is separated into two steps. The first one is to put relevant comments in one group. Then write down a name or sentence above those comments.
 
 #`pic to be added`
 
 Finally, the result of summary should be a table showing all concerns from customers.
 
+Here, the goal of our project is to design a gaming device installed in toilets in shopping malls, with minimum modification to the environment during the installation. The game should be fun to play. The device should be robust, water-proof, easy to clean and maintenance. Measures can be taken to prevent long time occupation of the toilet.
+
 ## c) Define functional requirements
 
-Now it’s time to list out functional requirements of the system. The list shows what kind of function the system should have. The requirements are all statements with words “shall” instead of “should”. When writing requirements, pay more attention on avoiding to restrict the design domain. At the same time, try to not miss important requirements. “Diving-and-surfacing” method can be used for the people who don’t have much experience on writing requirements.
+Now it’s time to list functional requirements of the system. The list shows what kind of functions the system should have. The requirements should be stated using “shall” instead of “should”. When writing requirements, pay more attention to not restricting the design. At the same time, try not to miss important requirements. “Diving-and-surfacing” method is especially useful for the people who don’t have much experience on writing requirements.
 
 ### i. Collect use cases
 
-Use case means one example of being used by user. Starting from different aspect can achieve different use case. Some of them are very obvious but some are not. 
+Use case represents examples of different users interacting with the system. Different perspective results in different use cases. Some of them are very obvious but some are not. It's a good time for the team to brainstorm more practical use cases
+
+For our project, some of the use cases are listed below,
+* Adult male playing the game
+* Technician installing the device in the toilet
+* Cleaner cleaning the toilet
+* Stuff from the shopping mall displaying advertisements 
+* When the toilet is occupied too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
+* Technician fixing the device
+
+# picture shall be added
 
 ### ii. Prioritize use cases
 
