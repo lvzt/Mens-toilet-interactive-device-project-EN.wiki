@@ -266,9 +266,11 @@ For our project, some of the use cases are listed below,
 * When the toilet is occupied too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
 * Technician fixing the device
 
-# picture shall be added
+#`picture shall be added`
 
 ### ii. Prioritize use cases
+
+Normally the team will have collected many use cases by now. It's important to prioritize the use cases according to three levels: high, medium, low. For use cases with high priority, it is necessary to describe the interaction between the user and the system. 
 
 
 
