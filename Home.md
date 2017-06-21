@@ -161,6 +161,10 @@ Starting with an idea. That could be a problem you want to solve. This will lead
 
 The best way to show your idea is to present it with a schematic drawing. It does not need to contain much details. It may be scratched on one piece of paper, which can be presented conveniently.
 
+As an example, here we present a design of a gaming device install in toilet of shopping malls. Users can play games, such as angry birds through the touch screen. Advertisement is displayed while idle. 
+
+#########picture!!#############
+
 ### iii. Define and tailor the process
 
 Depending on your budget of time and money, you need to find a balance way between how much resource spending on scheduling and how much spending on performing. You may consider skipping part of the procedure presented here, but please note that this should be done with caution, as the procedure is a result based on many professionals' decades of practice. Therefore tailoring the procedure requires extensive experience.
@@ -172,9 +176,16 @@ Sometimes all these three roles can be represented one, but most of the time the
     Customer: purchases the system and prepares for the usage.
     User: actually uses the system.
 
+In our case, the gaming device will be installed in shopping malls,
+    Owner: the vendor
+    Customer: shopping malls
+    User: male adults
+
 ### v. Write a mission statement
 
 Write a mission statement to describe the goal of the project. The statement is expressed by the view of the owner. It should be concise and formal. 
+
+The goal of the above mentioned project is to design a gaming device which is installed in toilets in shopping malls for gaming and advertising purpose. 
 
 ## b) Define the context
 
@@ -184,6 +195,8 @@ For project developed by a team, effective communication is essential. System bo
 1. internal issues, the issues can be handled within the team.
 2. external issues, the issues are not controllable. 
 When a new encounter appears, it is necessary to determine whether it is internal or external. If it is not relevant, then it can be ignored.
+
+Here, the gaming device is installed in toilets. The design is focused on gaming device. Any toilet related modification is not considered here. 
 
 ### ii. Document the context of the system
 
@@ -211,11 +224,21 @@ The sentences generated in the previous section are presented in the table above
 
 ### iii. Study the current context
 
-It is necessary to consider the system in the context in which it will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer into a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task in the process.
+It is necessary to consider the system in the context in which it will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer into a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task in the process. Note that the collected information should be processed afterwards, so that redundant information can be removed.
+
+The environment in our case is shopping malls. Things worth noticed are
+* Children that are under-age may used the toilet.
+* People tends to ware more clothes in winter while less in summer.
 
 ### iv. Collect customer comments
 
-The product you are going to design may be an ideal one and there is no similar product in the market. Customer comments may be a good way to collect information about the context. The comments can be obtained from surveys, error logs, warranty claim of relevant products, even distributing the prototype of your design and getting feedback.
+The product you are going to design may be an ideal one and there is no similar product in the market. Customer comments may be a good source of information. The comments can be obtained from surveys, error logs, warranty claim of relevant products, even distributing the prototype of your design and getting feedback.
+
+Here, customers may concern 
+* if the game is fun
+* measures can be take to prevent users playing the game for too long
+* if the device is robust 
+* may receive and display advertisements properly
 
 ### v. Summarize the project(product) objectives
 
