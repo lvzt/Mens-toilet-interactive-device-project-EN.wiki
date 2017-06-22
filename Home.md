@@ -270,7 +270,51 @@ For our project, some of the use cases are listed below,
 
 ### ii. Prioritize use cases
 
-Normally the team will have collected many use cases by now. It's important to prioritize the use cases according to three levels: high, medium, low. For use cases with high priority, it is necessary to describe the interaction between the user and the system. 
+Normally the team will have collected many use cases by now. It's important to prioritize the use cases according to three levels: high, medium, low. For use cases with high priority, it is necessary to describe the behavior of the system when there is an interaction between the user and the system; For medium priority, the behavior of the system shall be described when possible but not obliged; For low priority, no description is necessary.
+
+In our case, the use cases are summarized and sorted, listed in the table below
+
+#`table to be added`
+
+### iii. Describe use cases behavior
+
+Here, the table contains five parts: the name of use cases, initial state of the system, describe the behavior, ending status and comments. The description of the behavior can start from any stage of the system. The details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system. Note that this information is only for description purpose. The actual design in the later stage may be totally different.
+
+# `table to be added`
+
+Black box illustration made by using IBM Rational Rhapsody
+
+# `picture to be added`
+
+The use case is illustrated in the background matrix table below, with detailed descriptions
+
+# `table to be added`
+
+Body detection, liquid detection and sound detection are related to the inner structure of the system, which may not exist in the future design. Here we keep them for description convenience. 
+
+The bold black line indicates the boundary of the system. Within the boundary functions can be designed, whereas outside the boundary are events that cannot be controlled by the system.
+
+Here we use the same method to analyze other use cases. For concision purpose, system behaviors that have been analyzed before will be neglected.
+
+# `table to be added`
+
+If new information appears during the analysis, it should be added in the background matrix table.
+
+### iv. Summarize function requirements of the system
+
+Based on the analysis, function requirements of the system are listed in the table below
+
+# 'table to be added'
+
+### v. Analysis minor use cases
+
+Besides major use cases, minor use cases, such as the system is being overused, or malfunctioning shall be analyzed and added in the table.
+
+# `table to be added`
+
+Based on the analysis of major and minor use cases, function requirements of the system are listed in the table below
+
+# `table to be added`
 
 
 
