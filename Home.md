@@ -276,7 +276,7 @@ In our case, the use cases are summarized and sorted, listed in the table below
 
 #`table to be added`
 
-### iii. Describe use cases behavior
+### iii. Describe use case behaviors
 
 Here, the table contains five parts: the name of use cases, initial state of the system, describe the behavior, ending status and comments. The description of the behavior can start from any stage of the system. The details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system. Note that this information is only for description purpose. The actual design in the later stage may be totally different.
 
@@ -300,22 +300,34 @@ Here we use the same method to analyze other use cases. For concision purpose, s
 
 If new information appears during the analysis, it should be added in the background matrix table.
 
-### iv. Summarize function requirements of the system
+### iv. Summarize functional requirements from use cases	
 
 Based on the analysis, function requirements of the system are listed in the table below
 
 # 'table to be added'
 
-### v. Analysis minor use cases
+### v. Repeat for secondary use cases
 
 Besides major use cases, minor use cases, such as the system is being overused, or malfunctioning shall be analyzed and added in the table.
 
 # `table to be added`
 
+### vi. Finalize requirements	
+
 Based on the analysis of major and minor use cases, function requirements of the system are listed in the table below
 
 # `table to be added`
 
+# 2. Measurement the need and set targets	
+
+Now is the time to analyze the collected information, such as customer's feedback.
+* Measure the possibility that the product satisfies the requirements
+* Measure the importance of each requirements for the customer
+* Set targets for the product, technically design the product to make it more competitive than similar products on the market
+
+## a) Measure the need	
+
+Effectiveness measurements may provide insights for testing the viability of the designed product.
 
 
 
