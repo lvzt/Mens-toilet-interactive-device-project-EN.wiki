@@ -23,119 +23,119 @@
 ### iv. [[Collect customer comments|https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/wiki#iv-collect-customer-comments-1]]
 ### v. Summarize the project (product) objectives
 ## c) Define functional requirements	
-### i.Collect use cases	
-### ii.Prioritize use cases	
-### iii.Describe use case behaviours	
-### iv.Summarize functional requirements from use cases	
-### v.Repeat for secondary use cases	
-### vi.Finalize requirements	
-# 2.Measurement the need and set targets	
-## a)Measure the need	
-### i.Determine measure of effectiveness	
-#### 1.Identify the goals of the measurement	
-#### 2.Refine the goals with questions	
-#### 3.Specify the metrics	
-#### 4.Develop Data collection methods	
-### ii.Repeat for secondary goals	
-### iii.Weight the product objectives	
-### iv.Benchmark competition on measures of effectiveness	
-## b)Translate to technical requirements	
-### i.The house of quality	
-#### 1.Identify engineering characteristics	
-#### 2.Map engineering characteristics to customer attributes	
-#### 3.Document engineering interrelationships	
-#### 4.Identify units of measure and benchmark competitions	
-#### 5.Determine target technical performance measure	
-### ii.Collect and rationalize system-level requirements	
-## c)Identify the customer value proposition	
-# 3.Explore the design space	
-## a)Discover concepts	
-### i.Clarify the problem and decompose the functions	
-### ii.Brainstorm and research	
-### iii.Organize concept fragments	
-### iv.Prune and expand	
-## b)Explore concepts	
-### i.Combine concept fragments	
-### ii.Generate integrated concepts	
-## c)Identify subsystem	
-# 4.Optimize design choices	
-## a)Select concepts	
-### i.Identify alternatives	
-### ii.Identify attributes	
-### iii.Screen the alternatives	
-### iv.Rate alternatives	
-### v.Weight the attributes	
-### vi.Calculate weight and sort	
-### vii.Score and select alternatives	
-## b)Optimize parameters	
-### i.Define the product family	
-# 5.Develop the architecture	
-## a)Design the behaviour	
-### i.Review use cases, context, and functional requirements	
-### ii.Map behaviours to subsystems	
-### iii.Identify messages, triggers, and interfaces	
-### iv.Identify system states	
-### v.Set targets for behaviour	
-### vi.Extract functional requirements to originating requirements	
-### vii.Trace-derived requirements to originating requirements	
-### viii.The centrality of the operational description template	
-## b)Design the flow and control	
-### i.Identify functional relationships	
-### ii.Summarize state changes	
-## c)Design the structure	
-### i.Identify interfaces and finalize subsystems	
-### ii.Document links	
-### iii.Identify emergent interactions	
-### iv.Sketch a design concept	
-### v.Create a rough-cut bill of materials	
-### vi.Create a rough-cut reliability estimate	
-### vii.Allocate target technical performance measure to subsystem	
-# 6.Validate the design	
-## a)Verify requirements	
-### i.Conduct design reviews	
-#### 1.Determine if entry criteria are met	
-#### 2.Schedule the review meeting	
-#### 3.Present the design	
-#### 4.Collect review panel comments	
-#### 5.Use exit criteria to assess whether the review was passed	
-#### 6.Reschedule if the review did not pass	
-### ii.Develop the test plan	
-#### 1.Identify behavioural test sequence	
-#### 2.Develop behavioural test methodology	
-#### 3.Repeat for nonbehavioural tests	
-#### 4.Map test activities to system requirements	
-## b)Manage risks	
-### i.Conduct failure modes and effects analysis	
-#### 1.Select functions	
-#### 2.identify failure modes	
-#### 3.assess potential impact of failure	
-#### 4.brainstorm possible causes	
-#### 5.suggest corrective actions	
-#### 6.rate the severity of impact	
-#### 7.Rate the likelihood of causal occurrence	
-#### 8.Assess the risks	
-#### 9.Prioritize the action	
-# 7.Execute the design	
-## a)Schedule the project and track progress	
-### i.Develop the task list (work breakdown structure)	
-### ii.Estimate durations	
-### iii.Task percent complete	
-### iv.Identify task inputs, outputs, and deliverables	
-### v.Establish task precedence relationships	
-### vi.Schedule the project	
-### vii.Display a Gantt chart	
-### viii.Adjust the schedule for team availability	
-## b)Conduct management reviews	
-# 8.Iterate the design process	
-## a)Iterate until feasible	
-### i.Backtracking strategies	
-## b)Iterate with improvement	
-## c)Iterate by level	
-### i.Level-by-level decomposition: the Vee diagram	
-#### 1.Detail functions into behaviours	
-#### 2.Allocate nonbehavioural requirements: linked houses of quality	
-#### 3.Maintain hierarchies and traceabilities	
-## d)Dive and surface: a system view	
+### i. Collect use cases	
+### ii. Prioritize use cases	
+### iii. Describe use case behaviors	
+### iv. Summarize functional requirements from use cases	
+### v. Repeat for secondary use cases	
+### vi. Finalize requirements	
+# 2. Measurement the need and set targets	
+## a) Measure the need	
+### i. Determine measure of effectiveness	
+### ii. Apply the Goal-Question-Metric method
+#### 1. Identify the goals of the measurement	
+#### 2. Refine the goals with questions	
+#### 3. Specify the metrics	
+#### 4. Develop Data collection methods	
+### iii. Weigh the product objectives	
+### iv. Benchmark competition on measures of effectiveness	
+## b) Translate to technical requirements	
+### i. The house of quality	
+#### 1. Identify engineering characteristics	
+#### 2. Map engineering characteristics to customer attributes	
+#### 3. Document engineering interrelationships	
+#### 4. Identify units of measure and benchmark competitions	
+#### 5. Determine target technical performance measure	
+### ii. Collect and rationalize system-level requirements	
+## c) Identify the customer value proposition	
+# 3. Explore the design space	
+## a) Discover concepts	
+### i. Clarify the problem and decompose the functions	
+### ii. Brainstorm and research	
+### iii. Organize concept fragments	
+### iv. Prune and expand	
+## b) Explore concepts	
+### i. Combine concept fragments	
+### ii. Generate integrated concepts	
+## c) Identify subsystem	
+# 4. Optimize design choices	
+## a) Select concepts	
+### i. Identify alternatives	
+### ii. Identify attributes	
+### iii. Screen the alternatives	
+### iv. Rate alternatives	
+### v. Weigh the attributes	
+### vi. Calculate weight and sort	
+### vii. Score and select alternatives	
+## b) Optimize parameters	
+### i. Define the product family	
+# 5. Develop the architecture	
+## a) Design the behavior	
+### i. Review use cases, context, and functional requirements	
+### ii. Map behaviors to subsystems	
+### iii. Identify messages, triggers, and interfaces	
+### iv. Identify system states	
+### v. Set targets for behavior	
+### vi. Extract functional requirements to originating requirements	
+### vii. Trace-derived requirements to originating requirements	
+### viii. The centrality of the operational description template	
+## b) Design the flow and control	
+### i. Identify functional relationships	
+### ii. Summarize state changes	
+## c) Design the structure	
+### i. Identify interfaces and finalize subsystems	
+### ii. Document links	
+### iii. Identify emergent interactions	
+### iv. Sketch a design concept	
+### v. Create a rough-cut bill of materials	
+### vi. Create a rough-cut reliability estimate	
+### vii. Allocate target technical performance measure to subsystem	
+# 6. Validate the design	
+## a) Verify requirements	
+### i. Conduct design reviews	
+#### 1. Determine if entry criteria are met	
+#### 2. Schedule the review meeting	
+#### 3. Present the design	
+#### 4. Collect review panel comments	
+#### 5. Use exit criteria to assess whether the review was passed	
+#### 6. Reschedule if the review did not pass	
+### ii. Develop the test plan	
+#### 1. Identify behavioural test sequence	
+#### 2. Develop behavioural test methodology	
+#### 3. Repeat for nonbehavioural tests	
+#### 4. Map test activities to system requirements	
+## b) Manage risks	
+### i. Conduct failure modes and effects analysis	
+#### 1. Select functions	
+#### 2. identify failure modes	
+#### 3. assess potential impact of failure	
+#### 4. brainstorm possible causes	
+#### 5. suggest corrective actions	
+#### 6. rate the severity of impact	
+#### 7. Rate the likelihood of causal occurrence	
+#### 8. Assess the risks	
+#### 9. Prioritize the action	
+# 7. Execute the design	
+## a) Schedule the project and track progress	
+### i. Develop the task list (work breakdown structure)	
+### ii. Estimate durations	
+### iii. Task percent complete	
+### iv. Identify task inputs, outputs, and deliverables	
+### v. Establish task precedence relationships	
+### vi. Schedule the project	
+### vii. Display a Gantt chart	
+### viii. Adjust the schedule for team availability	
+## b) Conduct management reviews	
+# 8. Iterate the design process	
+## a) Iterate until feasible	
+### i. Backtracking strategies	
+## b) Iterate with improvement	
+## c) Iterate by level	
+### i. Level-by-level decomposition: the Vee diagram	
+#### 1. Detail functions into behaviours	
+#### 2. Allocate nonbehavioural requirements: linked houses of quality	
+#### 3. Maintain hierarchies and traceabilities	
+## d) Dive and surface: a system view	
 ### Appendix 1 IBM Rational Rhapsody - Design black box system model	
 ### Appendix 2 IBM Rational Rhapsody - Design white box system model
 
@@ -327,8 +327,154 @@ Now is the time to analyze the collected information, such as customer's feedbac
 
 ## a) Measure the need	
 
-Effectiveness measurements may provide insights for testing the viability of the designed product.
+Effectiveness measurements may provide insights for testing the viability of the designed product. In real practice, quantifying customer's requirements, sorting them in order according to their priorities, or developing measurement graph are useful methods for evaluating how much the product will satisfy customers. 
+
+### i. Determine measure of effectiveness	
+
+As quantitatively measure the effectiveness is not easy, we use Goal-Question-Metric (GQM) method for collecting the data.
+
+### ii. Apply the Goal-Question-Metric method
+
+#### 1. Identify the goals of the measurement	
+
+To identify the goals of the measurement, the first step is to decompose the requirements according to
+* The project or procedure to be measured
+* The goal of the measurement, including understanding, control, study, improvement
+* The perspective of the measurement
+* The context of the measurement
+
+Based on the method described above, we obtain the table below,
+
+# `table to be added`
+
+#### 2. Refine the goals with questions	
+
+This step will be helpful for specifying the requirements. The result after the refinement is presented in the table below,
+
+# `table to be added`
+
+#### 3. Specify the metrics	
+
+Now is time to answer the above mentioned questions. Based on the quality of the information and the efforts required for collecting the data, we get two kinds of metrics, the ideal metrics and the practical metrics. The ideal metrics are the results from directly answering the questions based on the collected data. When that is not possible (due to time, cost, or other issues), practical metrics can be applied. (The results are presented in the table below,
+
+# `table to be added`) (redundant)
+
+#### 4. Develop Data collection methods	
+
+The last step is to develop data collection methods. While general questions can be answered through customer survey, sometimes it might be difficult to collect the data in real practice. Therefore extra efforts on studying the context may be required. The results from different study trip can be presented in a data collection table. 
+
+Following the above mentioned steps, a table as presented below can be obtained,
+
+# `table to be added`
+
+When testing the waterproofness of the device, data collected at different time may be listed in the data collection table showed below,
+
+# `table to be added`
 
 
 
 
+
+
+
+### iii. Weigh the product objectives	
+### iv. Benchmark competition on measures of effectiveness	
+## b) Translate to technical requirements	
+### i. The house of quality	
+#### 1. Identify engineering characteristics	
+#### 2. Map engineering characteristics to customer attributes	
+#### 3. Document engineering interrelationships	
+#### 4. Identify units of measure and benchmark competitions	
+#### 5. Determine target technical performance measure	
+### ii. Collect and rationalize system-level requirements	
+## c) Identify the customer value proposition	
+# 3. Explore the design space	
+## a) Discover concepts	
+### i. Clarify the problem and decompose the functions	
+### ii. Brainstorm and research	
+### iii. Organize concept fragments	
+### iv. Prune and expand	
+## b) Explore concepts	
+### i. Combine concept fragments	
+### ii. Generate integrated concepts	
+## c) Identify subsystem	
+# 4. Optimize design choices	
+## a) Select concepts	
+### i. Identify alternatives	
+### ii. Identify attributes	
+### iii. Screen the alternatives	
+### iv. Rate alternatives	
+### v. Weigh the attributes	
+### vi. Calculate weight and sort	
+### vii. Score and select alternatives	
+## b) Optimize parameters	
+### i. Define the product family	
+# 5. Develop the architecture	
+## a) Design the behavior	
+### i. Review use cases, context, and functional requirements	
+### ii. Map behaviors to subsystems	
+### iii. Identify messages, triggers, and interfaces	
+### iv. Identify system states	
+### v. Set targets for behavior	
+### vi. Extract functional requirements to originating requirements	
+### vii. Trace-derived requirements to originating requirements	
+### viii. The centrality of the operational description template	
+## b) Design the flow and control	
+### i. Identify functional relationships	
+### ii. Summarize state changes	
+## c) Design the structure	
+### i. Identify interfaces and finalize subsystems	
+### ii. Document links	
+### iii. Identify emergent interactions	
+### iv. Sketch a design concept	
+### v. Create a rough-cut bill of materials	
+### vi. Create a rough-cut reliability estimate	
+### vii. Allocate target technical performance measure to subsystem	
+# 6. Validate the design	
+## a) Verify requirements	
+### i. Conduct design reviews	
+#### 1. Determine if entry criteria are met	
+#### 2. Schedule the review meeting	
+#### 3. Present the design	
+#### 4. Collect review panel comments	
+#### 5. Use exit criteria to assess whether the review was passed	
+#### 6. Reschedule if the review did not pass	
+### ii. Develop the test plan	
+#### 1. Identify behavioural test sequence	
+#### 2. Develop behavioural test methodology	
+#### 3. Repeat for nonbehavioural tests	
+#### 4. Map test activities to system requirements	
+## b) Manage risks	
+### i. Conduct failure modes and effects analysis	
+#### 1. Select functions	
+#### 2. identify failure modes	
+#### 3. assess potential impact of failure	
+#### 4. brainstorm possible causes	
+#### 5. suggest corrective actions	
+#### 6. rate the severity of impact	
+#### 7. Rate the likelihood of causal occurrence	
+#### 8. Assess the risks	
+#### 9. Prioritize the action	
+# 7. Execute the design	
+## a) Schedule the project and track progress	
+### i. Develop the task list (work breakdown structure)	
+### ii. Estimate durations	
+### iii. Task percent complete	
+### iv. Identify task inputs, outputs, and deliverables	
+### v. Establish task precedence relationships	
+### vi. Schedule the project	
+### vii. Display a Gantt chart	
+### viii. Adjust the schedule for team availability	
+## b) Conduct management reviews	
+# 8. Iterate the design process	
+## a) Iterate until feasible	
+### i. Backtracking strategies	
+## b) Iterate with improvement	
+## c) Iterate by level	
+### i. Level-by-level decomposition: the Vee diagram	
+#### 1. Detail functions into behaviours	
+#### 2. Allocate nonbehavioural requirements: linked houses of quality	
+#### 3. Maintain hierarchies and traceabilities	
+## d) Dive and surface: a system view	
+### Appendix 1 IBM Rational Rhapsody - Design black box system model	
+### Appendix 2 IBM Rational Rhapsody - Design white box system model
