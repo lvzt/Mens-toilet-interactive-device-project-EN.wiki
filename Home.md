@@ -270,15 +270,15 @@ For our project, some of the use cases are listed below,
 
 ### ii. Prioritize use cases
 
-Normally the team will have collected many use cases by now. It's important to prioritize the use cases according to three levels: high, medium, low. For use cases with high priority, it is necessary to describe the behavior of the system when there is an interaction between the user and the system; For medium priority, the behavior of the system shall be described when possible but not obliged; For low priority, no description is necessary.
+Normally the team will have collected many use cases by now. It's important to prioritize the use cases according to three levels: high, medium, low. For use cases with high priority, it is necessary to describe the behaviour of the system when there is an interaction between the user and the system; For medium priority, the behaviour of the system shall be described when possible but not obliged; For low priority, no description is necessary.
 
 In our case, the use cases are summarized and sorted, listed in the table below
 
 #`table to be added`
 
-### iii. Describe use case behaviors
+### iii. Describe use case behaviours
 
-Here, the table contains five parts: the name of use cases, initial state of the system, describe the behavior, ending status and comments. The description of the behavior can start from any stage of the system. The details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system. Note that this information is only for description purpose. The actual design in the later stage may be totally different.
+Here, the table contains five parts: the name of use cases, initial state of the system, describe the behaviour, ending status and comments. The description of the behaviour can start from any stage of the system. The details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system. Note that this information is only for description purpose. The actual design in the later stage may be totally different.
 
 # `table to be added`
 
@@ -371,13 +371,42 @@ When testing the waterproofness of the device, data collected at different time 
 
 # `table to be added`
 
-
-
-
-
-
-
 ### iii. Weigh the product objectives	
+
+Now it's time to figure out which properties are the most important for customers. As we haven't developed a specific design of the product yet, only a rough estimation can be provided at the moment. When sorting out the product objectives based on their priorities, following issues need to be concerned,
+* Is it useful to sort out the product objectives based on their priorities? Is it possible to reach the final decision if results based on quantitative analysis are available?
+* Who will perform the sorting? Base on the perspective of which group? The owner? The customer? The user?
+* Some of the comparisons are contradictory. Is it necessary to perform comparison based on safety and cost-effectiveness?
+* How accurate does the survey reflect the preferences of the respondents? Do the preferences of the respondents correspond to the product goal developed by the team? 
+
+Here the procedure takes four steps: 
+1. Sort the product goals to different categories according to their similarities
+
+# `table to be added`
+For our project, there is no similarity between different product goals, therefore each goal takes its own category
+
+2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the property
+3. Multiply the priority with the weighing factor
+
+# `table to be added`
+
+4. Sort the result according to descending order
+
+# `table to be added`
+
+The pie chart of the results
+
+# `pic to be added`
+
+
+
+
+
+
+
+
+
+
 ### iv. Benchmark competition on measures of effectiveness	
 ## b) Translate to technical requirements	
 ### i. The house of quality	
