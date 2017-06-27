@@ -398,18 +398,41 @@ The pie chart of the results
 
 # `pic to be added`
 
-
-
-
-
-
-
-
-
-
 ### iv. Benchmark competition on measures of effectiveness	
+
+Now is time to compare with the existing product on the market. The product developed by SEGA, by companies in India and London are displayed,
+
+# `3 pics to be added`
+
+In the table below an evaluation of the three products are presented
+
+# `3 tables to be added`
+
 ## b) Translate to technical requirements	
+
+The next step is to translate the product goals to technical designs and measure the technical requirements. As there might be a mismatch between customer's anticipation and technical design, extensive communication is necessary. 
+
 ### i. The house of quality	
+
+One effective tool for assisting the communication is the house of quality, which is a form of a matrix for determining the relation between the customer's anticipation and the technical design. This matrix reveals all the questions that worth discussing between designers and engineers.
+
+# `matrix to be added`
+
+The aim of using house of quality is to present all the related information in a clear way, rather than establish goals or making decisions. It is constructed through the following steps:
+1. Sort out the requirements of customers
+2. Weigh the product goals from customers perspective
+3. Benchmark competition on measures of effectiveness
+4. Identify engineering characteristics	
+5. Map engineering characteristics to customer attributes	
+6. Document engineering interrelationships	
+7. Identify units of measure and benchmark competitions	
+8. Determine target technical performance measure	
+
+As the first three steps have been done, we will continue with the fourth step
+
+
+
+
 #### 1. Identify engineering characteristics	
 #### 2. Map engineering characteristics to customer attributes	
 #### 3. Document engineering interrelationships	
