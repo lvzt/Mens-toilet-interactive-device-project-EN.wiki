@@ -404,8 +404,6 @@ Now is time to compare with the existing product on the market. The product deve
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/three%20product.jpg)
 
-# `3 pics to be added`
-
 In the table below an evaluation of the three products are presented
 
 # `3 tables to be added`
@@ -430,13 +428,36 @@ The aim of using house of quality is to present all the related information in a
 7. Identify units of measure and benchmark competitions	
 8. Determine target technical performance measure	
 
-As the first three steps have been done, we will continue with the fourth step
-
-
-
+As the first three steps have been done, we will continue with the fourth step.
 
 #### 1. Identify engineering characteristics	
+
+This step requires the performer to have engineer knowledge. It's also important that designers and engineers communicate extensively. For our project the identified engineering characteristics are
+
+* The choices waterproof materials and the related technology to process them.
+* The choices of detectors
+* The effective area of the detector
+* The amount of detectors required
+* The maximum volume of the sound system
+* The waiting time for starting the game
+* The time waiting for the result of the game
+* The maximum time the same player can use the device
+* The maximum times the same player can play the game
+* The integration of all the units of the device
+* The set time for automatically shut down/turn on the device
+
 #### 2. Map engineering characteristics to customer attributes	
+
+Here we created a table. The columns are the identified engineering characteristics, the rows are the customer attributes. Here we can clearly see how the engineering characteristics influence the customer attributes. If for engineering characteristics there is no influence on the customer attributes, then the engineering characteristics should not be listed in the table.
+
+# `table to be added`
+
+For example, the more detectors are implemented, the larger the effective area, hence the higher the sensitivity of the device. However, this requires an additional work for modifying the existing structure. It is more difficult to manufacture, reduce the waterproofness and requires more effort for cleaning after installed in the toilet.
+
+
+
+
+
 #### 3. Document engineering interrelationships	
 #### 4. Identify units of measure and benchmark competitions	
 #### 5. Determine target technical performance measure	
