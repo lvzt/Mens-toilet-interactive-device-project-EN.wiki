@@ -402,6 +402,8 @@ The pie chart of the results
 
 Now is time to compare with the existing product on the market. The product developed by SEGA, by companies in India and London are displayed,
 
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/three%20product.jpg)
+
 # `3 pics to be added`
 
 In the table below an evaluation of the three products are presented
