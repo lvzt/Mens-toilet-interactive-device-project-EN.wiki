@@ -454,11 +454,30 @@ Here we created a table. The columns are the identified engineering characterist
 
 For example, the more detectors are implemented, the larger the effective area, hence the higher the sensitivity of the device. However, this requires an additional work for modifying the existing structure. It is more difficult to manufacture, reduce the waterproofness and requires more effort for cleaning after installed in the toilet.
 
-
-
-
-
 #### 3. Document engineering interrelationships	
+
+As the engineering characteristics may influence each other as well, we present their relationships in the table below,
+
+# table to be added
+
+For example, if the area for detection is increased, more detector are required in the device, the wait time will be reduced.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #### 4. Identify units of measure and benchmark competitions	
 #### 5. Determine target technical performance measure	
 ### ii. Collect and rationalize system-level requirements	
