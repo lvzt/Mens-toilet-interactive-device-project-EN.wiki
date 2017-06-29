@@ -462,24 +462,33 @@ As the engineering characteristics may influence each other as well, we present 
 
 For example, if the area for detection is increased, more detector are required in the device, the wait time will be reduced.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #### 4. Identify units of measure and benchmark competitions	
+
+In the bottom of the house of quality, the detailed measures for products from different vendors are presented. It is worth to note that none of the three products is superior to the others in all measured features.
+
+# `table to be added`
+
 #### 5. Determine target technical performance measure	
+
+Before determine target technical performance measure, it's necessary to add three rows in the bottom of the house of quality: technical viability, evaluated value, evaluated cost. Technical viability describes how difficult to realize a designed device feature, which is also related to the evaluated cost. Evaluated value shows how important is the designed feature for customers. This evaluation is achieved from the following analysis, 
+
+    Evaluated value = product goal X identification (√√) + product goal X identification (XX)
+
+After the analysis, target technical performance measure can be determined. With the assist of the house of quality, it's time for the team to discuss the final decisions. Note that the contents of the house of quality are interrelated in different dimensions, special attention should be paid not falling into endless discussions in a circle. The complete house of quality for our project is shown below
+
+# `table to be added`
+
+After analyzing the house of quality, the resulting primary requirements are listed in the table below
+
+# `table to be added`
+
+ 
+
+
+
+
+
+
 ### ii. Collect and rationalize system-level requirements	
 ## c) Identify the customer value proposition	
 # 3. Explore the design space	
