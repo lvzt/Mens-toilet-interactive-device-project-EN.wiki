@@ -482,16 +482,44 @@ After analyzing the house of quality, the resulting primary requirements are lis
 
 # `table to be added`
 
- 
-
-
-
-
-
-
 ### ii. Collect and rationalize system-level requirements	
+
+Through the analysis of the use case, we get the functional requirements. Through the analysis of the house of quality, we get the primary requirements. Now is time to combine the two. Requirements that are duplicated, unclear or limits the design should be removed from the final list. The result is showing below
+
+# `table to be added`
+
+Requirement 11, 12 and 23 are duplicated, requirement 20 limits the design, they are removed from the list.
+
 ## c) Identify the customer value proposition	
+
+The next step is to reinspect the product from the perspective of customers. It is similar to the analysis of task list. Customer proposals are more than a simple list of system characteristics. They clearly indicate the advantage of the to be designed product over the existing products on the market. If no advantage can be established, the project should be stopped. The product concept, functional requirements and technical performance measure should be redone. The customer proposal for our project is,
+
+#### Customer proposal for toilet interactive gaming project
+* Comparing to SEGA, we will implement more detectors, design the device with a larger effective area, hence improve the user experience. 
+* Comparing to the Indian vendor, we will implement less detectors to reduce the difficulty for manufacture. 
+* Comparing to the British vendor, the functions are similar. However, we will choose different material with a different appearance. 
+What's more, our product aims to provide better user experience, such as more interesting games, better waterproofness, better responsibility and possible voice recognition.
+Note that till now we haven't estimated the cost. As the quantity of the tailored product is small, the cost can be estimated after receiving customer's orders.
+
 # 3. Explore the design space	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## a) Discover concepts	
 ### i. Clarify the problem and decompose the functions	
 ### ii. Brainstorm and research	
