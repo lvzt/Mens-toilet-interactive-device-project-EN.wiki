@@ -503,6 +503,8 @@ Note that till now we haven't estimated the cost. As the quantity of the tailore
 
 # 3. Explore the design space	
 
+During the design stage, there are many pitfalls the team may encounter. For example, the team only has one backup plan, the design is dominated by the most confident person in the team, only one or two members participate in the design while the rest are excluded from the process, can't find other useful concept, failed to scrutinize the solution as a whole subject, failed to integrate plans that are promising. In a nutshell, these pitfalls appeared because not all the team members participated in the process, to be creative, to complete the whole design concept.
+
 
 
 
