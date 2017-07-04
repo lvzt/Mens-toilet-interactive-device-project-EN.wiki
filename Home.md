@@ -505,25 +505,30 @@ Note that till now we haven't estimated the cost. As the quantity of the tailore
 
 During the design stage, there are many pitfalls the team may encounter. For example, the team only has one backup plan, the design is dominated by the most confident person in the team, only one or two members participate in the design while the rest are excluded from the process, can't find other useful concept, failed to scrutinize the solution as a whole subject, failed to integrate plans that are promising. In a nutshell, these pitfalls appeared because not all the team members participated in the process, to be creative, to complete the whole design concept.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+The key point here is that the team should spend enough time on a variety of possible designs, with all the members involved in the process. 
 
 ## a) Discover concepts	
+
 ### i. Clarify the problem and decompose the functions	
+
+Before being creative on looking for solutions, first we need to analyze the problems. As we have already analyzed the main functions and come up with the functional requirements list, this will be a good point for starting the exploration. We should be careful not confusing main functions with constraints. Main functions are those the system should perform to accomplish the task. While constraints are requirements for how the system perform the main functions. Starting with the analysis of the behaviour description is proven to be a useful method. We copy the table of the behaviour description here. As time for development is limited, more efforts should be spend on being creative and satisfying customer's requirements. 
+
+# `table to be added`
+
+Now we specify the table base on the user's behaviour. Sentences with bold letters indicates where we can potentially be creative. 
+
+# `table to be added`
+
+
+
+
+
+
+
+
+
+
+
 ### ii. Brainstorm and research	
 ### iii. Organize concept fragments	
 ### iv. Prune and expand	
