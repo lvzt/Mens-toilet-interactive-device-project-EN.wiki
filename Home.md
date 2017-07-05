@@ -519,17 +519,18 @@ Now we specify the table base on the user's behaviour. Sentences with bold lette
 
 # `table to be added`
 
-
-
-
-
-
-
-
-
-
-
 ### ii. Brainstorm and research	
+
+Now the team should look for backup plans. As far as a problem can be solved by a backup plan, it doesn't matter if the plan has defect or not practically viable. The team should be more creative than being realistic. The team can try different methods such as brainstorm, looking for opinions from experts, web search, patent search etc. The team should look for as many solutions as possible. Table below presents possible solutions for our project.
+
+# `table to be added`
+
+
+
+
+
+
+
 ### iii. Organize concept fragments	
 ### iv. Prune and expand	
 ## b) Explore concepts	
