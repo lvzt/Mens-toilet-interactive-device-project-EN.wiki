@@ -525,14 +525,31 @@ Now the team should look for backup plans. As far as a problem can be solved by 
 
 # `table to be added`
 
-
-
-
-
-
-
 ### iii. Organize concept fragments	
+
+The next step is to sort out the solutions, prepare them in order and form a concept category tree. Here we present the tree using the table below
+
+# `table to be added`
+
 ### iv. Prune and expand	
+
+One advantage of using the tree structure is that the categories can be extended or cut off. For example, if a category is not environmentally friendly, it can be considered removed from the tree. The resulting table is listed below
+
+# `table to be added`
+
+We cut off the following elements in the table:
+- the motion detection device, because it is too expensive. 
+- gravity sensitive device, because it is difficult to install.
+- photoelectric sensor, because its sensitivity will be largely reduced when blocking by other objects.
+- 3D multiple points detector, because it is difficult to manufacture due to its special shape.
+- acceleration detector, because it is not commercial available at the moment.
+- temperature detector, because its responding time is too long, and it is subjective to the environment.
+- 
+
+
+
+
+
 ## b) Explore concepts	
 ### i. Combine concept fragments	
 ### ii. Generate integrated concepts	
