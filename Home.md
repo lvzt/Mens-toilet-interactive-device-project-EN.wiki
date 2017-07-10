@@ -542,17 +542,40 @@ We cut off the following elements in the table:
 - gravity sensitive device, because it is difficult to install.
 - photoelectric sensor, because its sensitivity will be largely reduced when blocking by other objects.
 - 3D multiple points detector, because it is difficult to manufacture due to its special shape.
-- acceleration detector, because it is not commercial available at the moment.
-- temperature detector, because its responding time is too long, and it is subjective to the environment.
-- 
-
-
-
-
+- acceleration detector, because it is not commercially available at the moment.
+- temperature detector, because its responding time is too long, and it is subject to the environment.
+- CRT display, because it is out of date.
+- normal PC, because it is not easy to control the hardware.
+- embed system, because it's video capability is not good enough.
+- Java, because no java programmer in the company.
 
 ## b) Explore concepts	
+
 ### i. Combine concept fragments	
+
+Through the above analysis we get possible resolutions through combinations of the remaining elements in the table.
+We list some of the combinations in the table below.
+
 ### ii. Generate integrated concepts	
+
+From the above combinations, we can choose the best solution to complete the design. The choices for each module are presented below.
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/detect%20people.jpg)
+
+Body detectors: 
+Ultrasonic transducer and Passive infrared sensor
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/ultrasonic%20and%20infrared.jpg)
+
+Microphone and voice recognition module
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/microphone%20and%20voice%20.jpg)
+
+
+
+
+
+
+
+
 ## c) Identify subsystem	
 # 4. Optimize design choices	
 ## a) Select concepts	
