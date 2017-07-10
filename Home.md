@@ -569,6 +569,8 @@ Ultrasonic transducer and Passive infrared sensor
 Microphone and voice recognition module
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/microphone%20and%20voice%20.jpg)
 
+Liquid detectors 
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/liquid%20detector.jpg)
 
 
 
