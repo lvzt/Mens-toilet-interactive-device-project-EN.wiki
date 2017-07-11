@@ -562,18 +562,37 @@ From the above combinations, we can choose the best solution to complete the des
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/detect%20people.jpg)
 
-Body detectors: 
-Ultrasonic transducer and Passive infrared sensor
+Body detectors: Ultrasonic transducer and Passive infrared sensor
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/ultrasonic%20and%20infrared.jpg)
 
 Microphone and voice recognition module
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/microphone%20and%20voice%20.jpg)
 
 Liquid detectors 
+
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/liquid%20detector.jpg)
 
+Liquid pressure sensors
 
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/liquid%20pressure%20sensor.jpg)
 
+Liquid volume detectors
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/liquid%20volumn%20detector.jpg)
+
+Liquid speed detector
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/%E8%B6%85%E5%A3%B0%E6%B3%A2%E6%B6%B2%E4%BD%93%E6%B5%81%E9%80%9F%E4%BC%A0%E6%84%9F%E5%99%A8TCF1M-20TR2.jpg)
+
+LCD
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/8%E5%AF%B8%E5%BD%A9%E8%89%B2%E6%B6%B2%E6%99%B6%E6%98%BE%E7%A4%BA%E5%99%A8L8008.jpg)
+
+Data processing unit: Raspberry Pi, Pcduino, Arduino + PC
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/computer.jpg)
 
 
 
