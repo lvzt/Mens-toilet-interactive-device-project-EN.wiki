@@ -594,11 +594,31 @@ Data processing unit: Raspberry Pi, Pcduino, Arduino + PC
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/computer.jpg)
 
-
-
-
 ## c) Identify subsystem	
+
+Now we have done enough analysis to generate a complete solution. Before that, we shall summarize all the remaining solutions. Here subsystems are identified by grouping components with same functions together (See the table below). Note that if we had done this at an early stage, we might be limited on the first design when doing the analysis. Now we have produced enough possible solutions, we can combine different components to see if we can get creative results. 
+
+# `table to be added`
+
+The subsystems are identified as follows
+
+- Body detection
+- Sound detection
+- Liquid detection
+- Display
+- Data processing
+- Game
+
 # 4. Optimize design choices	
+
+The team shall decide on the final design. As there are many influencing factors, it's common that the discussion falling into a circle, plan A is better than plan B, plan B is better than plan C, plan C is better than plan A. Considering all the factors at the same time is rather difficult.
+
+Weighing analysis is an effective way, as it combine different factors to find the optimal solution based on reasonable analysis. 
+
+
+
+
+
 ## a) Select concepts	
 ### i. Identify alternatives	
 ### ii. Identify attributes	
