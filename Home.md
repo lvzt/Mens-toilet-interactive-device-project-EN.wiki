@@ -377,13 +377,13 @@ Now it's time to figure out which properties are the most important for customer
 * Is it useful to sort out the product objectives based on their priorities? Is it possible to reach the final decision if results based on quantitative analysis are available?
 * Who will perform the sorting? Base on the perspective of which group? The owner? The customer? The user?
 * Some of the comparisons are contradictory. Is it necessary to perform comparison based on safety and cost-effectiveness?
-* How accurate does the survey reflect the preferences of the respondents? Do the preferences of the respondents correspond to the product goal developed by the team? 
+* How accurate does the survey reflect the preferences of the respondents? Do the preferences of the respondents correspond to the product objectives developed by the team? 
 
 Here the procedure takes four steps: 
-1. Sort the product goals to different categories according to their similarities
+1. Sort the product objectives to different categories according to their similarities
 
 # `table to be added`
-For our project, there is no similarity between different product goals, therefore each goal takes its own category
+For our project, there is no similarity between different product objectives, therefore each goal takes its own category
 
 2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the property
 3. Multiply the priority with the weighing factor
@@ -410,7 +410,7 @@ In the table below an evaluation of the three products are presented
 
 ## b) Translate to technical requirements	
 
-The next step is to translate the product goals to technical designs and measure the technical requirements. As there might be a mismatch between customer's anticipation and technical design, extensive communication is necessary. 
+The next step is to translate the product objectives to technical designs and measure the technical requirements. As there might be a mismatch between customer's anticipation and technical design, extensive communication is necessary. 
 
 ### i. The house of quality	
 
@@ -420,7 +420,7 @@ One effective tool for assisting the communication is the house of quality, whic
 
 The aim of using house of quality is to present all the related information in a clear way, rather than establish goals or making decisions. It is constructed through the following steps:
 1. Sort out the requirements of customers
-2. Weigh the product goals from customers perspective
+2. Weigh the product objectives from customers perspective
 3. Benchmark competition on measures of effectiveness
 4. Identify engineering characteristics	
 5. Map engineering characteristics to customer attributes	
@@ -472,7 +472,7 @@ In the bottom of the house of quality, the detailed measures for products from d
 
 Before determine target technical performance measure, it's necessary to add three rows in the bottom of the house of quality: technical viability, evaluated value, evaluated cost. Technical viability describes how difficult to realize a designed device feature, which is also related to the evaluated cost. Evaluated value shows how important is the designed feature for customers. This evaluation is achieved from the following analysis, 
 
-    Evaluated value = product goal X identification (√√) + product goal X identification (XX)
+    Evaluated value = product objective X identification (√√) + product objective X identification (XX)
 
 After the analysis, target technical performance measure can be determined. With the assist of the house of quality, it's time for the team to discuss the final decisions. Note that the contents of the house of quality are interrelated in different dimensions, special attention should be paid not falling into endless discussions in a circle. The complete house of quality for our project is shown below
 
@@ -613,15 +613,24 @@ The subsystems are identified as follows
 
 The team shall decide on the final design. As there are many influencing factors, it's common that the discussion falling into a circle, plan A is better than plan B, plan B is better than plan C, plan C is better than plan A. Considering all the factors at the same time is rather difficult.
 
-Weighing analysis is an effective way, as it combine different factors to find the optimal solution based on reasonable analysis. 
-
-
-
-
+Weighing analysis is an effective way, as it combine different factors to find the optimal solution based on convincible reasons. Problem illustration and primary data table can be used as input for setting the baseline for choosing the optimum design. The progress of the weighing analysis should be documented, therefore the plan can be modified when environment or situation changes.
 
 ## a) Select concepts	
+
 ### i. Identify alternatives	
+
+First we copy the table of all possible solutions here.
+
 ### ii. Identify attributes	
+
+Base on the product objectives we obtained previously, we can start the weighing analysis. Product objectives are product decision attributes. Not all the product objectives will be covered by the final complete design. 
+
+When qualifying either of the two conditions, the product attribute can be neglected.
+
+
+
+
+
 ### iii. Screen the alternatives	
 ### iv. Rate alternatives	
 ### v. Weigh the attributes	
