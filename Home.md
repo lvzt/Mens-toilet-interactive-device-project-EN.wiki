@@ -235,7 +235,7 @@ The environment in our case is shopping malls. Things worth noticed are
 The product you are going to design may be an ideal one and there is no similar product in the market. Customer comments may be a good source of information. The comments can be obtained from surveys, error logs, warranty claim of relevant products, even distributing the prototype of your design and getting feedback.
 
 Here, customers may concern 
-* if the game is fun
+* if the game is fun to play
 * measures can be take to prevent users playing the game for too long
 * if the device is robust 
 * may receive and display advertisements properly
@@ -626,6 +626,16 @@ First we copy the table of all possible solutions here.
 Base on the product objectives we obtained previously, we can start the weighing analysis. Product objectives are product decision attributes. Not all the product objectives will be covered by the final complete design. 
 
 When qualifying either of the two conditions, the product attribute can be neglected.
+
+* the product attribute is the same in different possible solutions.
+
+* the product attribute is different in different possible solutions, but it is strongly related to other product attributes.
+
+Below is the table of product attributes we developed previously. 
+
+# `table to be added`
+
+First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game design, which can be considered later), 
 
 
 
