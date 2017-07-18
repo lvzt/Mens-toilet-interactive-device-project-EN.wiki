@@ -635,13 +635,25 @@ Below is the table of product attributes we developed previously.
 
 # `table to be added`
 
-First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game design, which can be considered later), 
+First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game design, which can be considered later), send out an alarm to tell the user who occupy the device for too long (this is strongly related to other functions such as the sensitivity of the device), combine the before and post game sensitivity as one - game sensitivity, combine auto-switch off during night and auto-switch on during the day as one - energy saving, and energy saving is removed because it is not among the primary objectives which will be added at a later stage. After the modification, the remaining product objectives are,
 
-
-
-
+* Waterproof
+* Easiness to manufacture
+* Game sensitivity
+* Modification to the environment
+* Easiness to clean
+* Robustness
+* Easiness to maintain 
 
 ### iii. Screen the alternatives	
+
+As we have many different solutions for the final design, we are in the selection phase. The selection is based on the value assignment and comparing method. First an arbitrary solution is chosen as reference, with its value setting as 0. Solutions are marked as + if they are better than reference, - if they are worse, 0 if they are comparable with the reference. The result for our project is presented in the table below
+
+# `table to be added`
+
+
+
+
 ### iv. Rate alternatives	
 ### v. Weigh the attributes	
 ### vi. Calculate weight and sort	
