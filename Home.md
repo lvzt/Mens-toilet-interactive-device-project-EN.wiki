@@ -651,10 +651,16 @@ As we have many different solutions for the final design, we are in the selectio
 
 # `table to be added`
 
-
-
+From the analysis we conclude that, the performance of ultrasonic and infrared detectors are comparable; flat multi-points detector is better in the following aspects: waterproof, ease of manufacture, ease of cleaning, robustness, but is less sensitive and less easy to maintain comparing to the ball shape detector; over all liquid pressure sensor are better than liquid speed detector and liquid volume detector; mini PC is better to maintain comparing to Arduino + PC; games designed by using Unity3D has a better quality, but usually they require more resource and hence less sensitive, therefore C# or Python will be selected in this stage. 
 
 ### iv. Rate alternatives	
+
+After the rough selection in the previous step, now we will perform more elaborated analysis. Here we evaluate the alternatives with a score system: score 5 indicates that the alternative is much better than the reference, score 3 represents the same, score 1 indicates that the alternative is much worse than the reference.
+
+
+
+
+
 ### v. Weigh the attributes	
 ### vi. Calculate weight and sort	
 ### vii. Score and select alternatives	
