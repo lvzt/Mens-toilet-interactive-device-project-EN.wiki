@@ -655,14 +655,21 @@ From the analysis we conclude that, the performance of ultrasonic and infrared d
 
 ### iv. Rate alternatives	
 
-After the rough selection in the previous step, now we will perform more elaborated analysis. Here we evaluate the alternatives with a score system: score 5 indicates that the alternative is much better than the reference, score 3 represents the same, score 1 indicates that the alternative is much worse than the reference.
+After the rough selection in the previous step, now we will perform more elaborated analysis. Here we evaluate the alternatives with a score system: score 5 indicates that the alternative is much better than the reference, score 3 represents the same, score 1 indicates that the alternative is much worse than the reference. The results are presented in the table below
 
-
-
-
+# `table to be added`
 
 ### v. Weigh the attributes	
+
+First we copy the results from the second chapter to here. As we can see, the sum of the factors does not equal to 100%, because they are just part of the over all project targets. We adjust the results a bit by combining the during game sensitivity and after game sensitivity to one subject, game sensitivity. 
+
 ### vi. Calculate weight and sort	
+
+
+
+
+
+
 ### vii. Score and select alternatives	
 ## b) Optimize parameters	
 ### i. Define the product family	
