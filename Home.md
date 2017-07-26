@@ -661,7 +661,7 @@ After the rough selection in the previous step, now we will perform more elabora
 
 ### v. Weigh the attributes	
 
-First we copy the results from the second chapter to here. As we can see, the sum of the factors does not equal to 100%, because they are just part of the over allase office-space. He does a detailed survey of the offices and corporate complexes in the area, and tries to quantify a l project targets. We adjust the results a bit by combining the during game sensitivity and after game sensitivity to one subject, game sensitivity. 
+First we copy the results from the second chapter to here. As we can see, the sum of the factors does not equal to 100%, because they are just part of the over all project targets. We adjust the results a bit by combining the during game sensitivity and after game sensitivity to one subject, game sensitivity. 
 
 ### vi. Calculate weight and sort	
 
@@ -669,10 +669,16 @@ Finally, we place the weighed attributes and alternatives in one table to form a
 
 # `table to be added`
 
-After analyzing the above matrix, we conclude that, we will choose the flat multi-point detector over the ball shape multi-point detector; choosing between ultra-sonic and infrared detector requires more analysis, or maybe we will try them both; choosing between mini pc + Arduino and normal pc also requires more analysis; we choose python over C# because python is more flexible. 
-
+After analyzing the above matrix, we conclude that, we will choose the flat multi-point detector over the ball shape multi-point detector; choosing between ultra-sonic and infrared detector requires more analysis, or maybe we will try them both; choosing between mini pc and Arduino + pc also requires more analysis; we choose python over C# because python is more flexible. 
 
 ### vii. Score and select alternatives	
+
+
+
+
+
+
+
 ## b) Optimize parameters	
 ### i. Define the product family	
 # 5. Develop the architecture	
