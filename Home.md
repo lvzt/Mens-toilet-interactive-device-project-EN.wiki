@@ -673,13 +673,18 @@ After analyzing the above matrix, we conclude that, we will choose the flat mult
 
 ### vii. Score and select alternatives	
 
-
-
-
-
-
+# vi and vii need to be fixed!!
 
 ## b) Optimize parameters	
+
+Usually this step is performed in the design revision circle. Because our project here is relatively simple, instead of using discrete analysis like before, we analyze the alternatives continuously, i.e., for each alternative we study the design for every engineering characteristics and optimize the parameters. In chapter 2 we already worked out the technical requirements,
+
+# `table to be added`
+
+
+
+
+
 ### i. Define the product family	
 # 5. Develop the architecture	
 ## a) Design the behavior	
