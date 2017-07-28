@@ -681,6 +681,10 @@ Usually this step is performed in the design revision circle. Because our projec
 
 # `table to be added`
 
+From the house of quality we get the system variable and place them together with the subsystem variable in the new house of quality matrix. The new matrix has the same column vector as the old one, but the row vector consist of all the alternatives, instead of the technical performance measure. Same as before, √√ represents the two elements are strongly positively related, √ positively related, X negatively related, XX strongly negatively related. For our project, as the selection sound detector has been fixed with no other alternatives, the requirements 16, 21 and 23 are removed from the knew house of quality matrix. The results are in the table below
+
+# `table to be added` 
+
 
 
 
