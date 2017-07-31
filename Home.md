@@ -685,11 +685,16 @@ From the house of quality we get the system variable and place them together wit
 
 # `table to be added` 
 
+Now is time to discuss with experts extensively on specific designs, such as 3D modeling, finite element method analysis, estimating the amount of code to be written by developers. When the prospected value during design (the design variable) is lager than the value of requirement, the difference between the two is called design freedom. Therefore, when setting one design variable, other design variables can be adjusted correspondingly according to time, cost etc. What's more, it's necessary to optimize different design variables according to certain constraints or limits. For some demos can be built to test the viability and extent of the design.
 
-
-
+For our project, comparing to a mini PC, a normal PC has better performance. In the case of designing the game using an advanced game engine, normal PC is a better choice. On the other hand, there are many highly developed python libraries for gaming development. 
 
 ### i. Define the product family	
+
+Now we have collected many alternatives. Through the previous optimization steps, we get different combinations which composite the product family. Different product in the product family suits different market. They are all originated from the same platform, share many components, facilities and even producing process. 
+
+
+
 # 5. Develop the architecture	
 ## a) Design the behavior	
 ### i. Review use cases, context, and functional requirements	
