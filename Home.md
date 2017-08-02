@@ -697,11 +697,26 @@ Now we have collected many alternatives. Through the previous optimization steps
 
 For a simple project whole designing task can be finished by one person. While for a complicated project with multiple people or even multiple teams involved in the task, communication between different parties is more than important. This chapter will focus on describing the system language, i.e., separate the product into subsystem and comprehensively describe the relation between them. The most important part is the interface of the subsystems. Here we use the behaviour-function-structure method. 
 
-
-
-
 ## a) Design the behavior	
+
+The analysis performed previously is mainly focused on the system structure. Now we will describe the system behavior, because function analysis, control and verification are all rely on the system behavior. 
+
 ### i. Review use cases, context, and functional requirements	
+
+The use cases summarized in the first chapter is presented below
+
+# `table to be added`
+
+The context has also been analyzed in the first chapter, which contains the relation between the system and the context, the system range, and the interface between the system and context. The table is presented below
+
+# `table to be added`
+
+
+
+
+
+
+
 ### ii. Map behaviors to subsystems	
 ### iii. Identify messages, triggers, and interfaces	
 ### iv. Identify system states	
