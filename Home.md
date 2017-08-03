@@ -717,6 +717,7 @@ The context has also been analyzed in the first chapter, which contains the rela
 
 
 
+
 ### ii. Map behaviors to subsystems	
 ### iii. Identify messages, triggers, and interfaces	
 ### iv. Identify system states	
