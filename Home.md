@@ -711,7 +711,11 @@ The context has also been analyzed in the first chapter, which contains the rela
 
 # `table to be added`
 
+What's more, in the first chapter we have worked out the functional requirements too. The table is presented below. Note that it is necessary to satisfy the requirements, but that is not adequate. Even if all the requirements are satisfied, it is not guaranteed that the project will be successful. It's important to combine all the features, run the system and check its behavior. 
 
+# `table to be added`
+
+Through the analysis of   
 
 
 
