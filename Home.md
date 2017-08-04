@@ -715,14 +715,25 @@ What's more, in the first chapter we have worked out the functional requirements
 
 # `table to be added`
 
-Through the analysis of   
+Through the analysis of the house of quality we obtained technical performance measures. They are neglected here, because they have no influence on the description of system behavior. In chapter three we have figured out all the subsystems, which are listed below,
 
+- Body detection
+- Sound detection
+- Liquid detection
+- Display
+- Data processing
+- Game
 
-
-
-
+Till now we have gathered all we need for the next step.
 
 ### ii. Map behaviors to subsystems	
+
+
+
+
+
+
+
 ### iii. Identify messages, triggers, and interfaces	
 ### iv. Identify system states	
 ### v. Set targets for behavior	
