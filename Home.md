@@ -728,13 +728,19 @@ Till now we have gathered all we need for the next step.
 
 ### ii. Map behaviors to subsystems	
 
+The first step of behavior design is to describe behaviors at the system level. As we have analyzed behaviors in chapter 1, here we perform more detailed analysis. We use running description template to describe the system behavior, from the beginning of the interaction between the user and the device to the end state of the system. The input information generate from the user is listed on the left of the template, the response of the device system is on the right. If the interaction process involves more than one subsystem, it will be analyzed one by one according to the signal flow. The template contains three parts: initial state, behavior analysis, end state. 
 
-
-
-
-
+# `table to be added`
 
 ### iii. Identify messages, triggers, and interfaces	
+
+Different subsystems are response for different functions, which are triggered by different activities or events, therefore we insert interfaces in the above template. 
+
+
+
+
+
+
 ### iv. Identify system states	
 ### v. Set targets for behavior	
 ### vi. Extract functional requirements to originating requirements	
