@@ -734,7 +734,9 @@ The first step of behavior design is to describe behaviors at the system level. 
 
 ### iii. Identify messages, triggers, and interfaces	
 
-Different subsystems are response for different functions, which are triggered by different activities or events, therefore we insert interfaces in the above template. 
+Different subsystems are response for different functions, which are triggered by different activities or events, therefore we add interfaces (between a subsystem and the context, or different subsystems) in the above template. All the interfaces are marked as grey in the template. The updated template is presented below.
+
+# `table to be added`
 
 
 
