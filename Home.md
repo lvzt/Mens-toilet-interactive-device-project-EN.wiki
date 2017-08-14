@@ -738,13 +738,34 @@ Different subsystems are response for different functions, which are triggered b
 
 # `table to be added`
 
+To prevent the interaction device fall in deadlock, two extra functions are added in the above table, which are marked yellow:
+* After repeatedly displaying the hint message without getting any response, the interaction device will quit the current process and show the advertisement.
+* If no liquid is detected in a certain time span, the interaction device will quit the current process and show the advertisement.
 
+Below is a graph produced using IBM Rational Rhapsody,
 
+# `graph to be added`
 
-
+More related graphs are in the supplementary 
 
 ### iv. Identify system states	
+
+Another way to analyze system behavior is to identify system states. When transfering from one state to another, we keep track how the system changes. This step is useful for finding unstable states during the process. The result is shown in the table below
+
+# `table to be added`
+
+The corresponding graph made by using IBM Rational Rhapsody is presented below
+
+# `graph to be added`
+
 ### v. Set targets for behavior	
+
+
+
+
+
+
+
 ### vi. Extract functional requirements to originating requirements	
 ### vii. Trace-derived requirements to originating requirements	
 ### viii. The centrality of the operational description template	
