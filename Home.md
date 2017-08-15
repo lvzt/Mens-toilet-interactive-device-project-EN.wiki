@@ -760,13 +760,19 @@ The corresponding graph made by using IBM Rational Rhapsody is presented below
 
 ### v. Set targets for behavior	
 
+The template is also useful for collecting other information, for example time related events or actions. It is updated and shown below
 
-
-
-
-
+# `table to be added`
 
 ### vi. Extract functional requirements to originating requirements	
+
+The running description template may help the team focus on the whole system, instead of a single subsystem. We made different templates for different use cases. After combining all the templates, we get function requirements. The requirements are goal-oriented, as each of them corresponds to one or multiple functions. The summarized function requirements are listed in the table below.
+
+# `table to be added`
+
+
+
+
 ### vii. Trace-derived requirements to originating requirements	
 ### viii. The centrality of the operational description template	
 ## b) Design the flow and control	
