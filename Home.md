@@ -786,7 +786,7 @@ From the matrix above we can find the original requirements that do no have a co
 
 ### viii. The centrality of the operational description template	
 
-Now we switch back to the running description template. 
+Now we switch back to the running description template. On the left side is the user. Based on the user behavior we can define the norm of the user interface, which can be used for editing the user manual. 
 
 
 
