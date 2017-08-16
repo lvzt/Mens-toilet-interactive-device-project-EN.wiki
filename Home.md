@@ -770,11 +770,28 @@ The running description template may help the team focus on the whole system, in
 
 # `table to be added`
 
+### vii. Trace derived requirements to original requirements	
 
+Through the previously analysis, we have a better understanding of the requirements. During this process, many derived requirements may appear. Here we trace the derived requirements to original requirements, check if there are conflicts and solve them by modifying the functional requirements. The result is listed in the table below
 
+# `table to be added (only one is enough)`
 
-### vii. Trace-derived requirements to originating requirements	
+Base on the table above, we can construct the tracing matrix
+
+#  `table to be added`
+
+From the matrix above we can find the original requirements that do no have a corresponding derived requirement. They are converted directly to derived requirements and listed in the table below
+
+# `table to be added`
+
 ### viii. The centrality of the operational description template	
+
+Now we switch back to the running description template. 
+
+
+
+
+
 ## b) Design the flow and control	
 ### i. Identify functional relationships	
 ### ii. Summarize state changes	
