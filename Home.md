@@ -786,15 +786,32 @@ From the matrix above we can find the original requirements that do no have a co
 
 ### viii. The centrality of the operational description template	
 
-Now we switch back to the running description template. On the left side is the user. Based on the user behavior we can define the norm of the user interface, which can be used for editing the user manual. 
+Now we switch back to the running description template. On the left side is the user. Based on the user behavior we can define the norm for the user interface, which can be used for editing the user manual. Base on the behavior description of each subsystem, the requirement norm for each subsystem are defined. What's more, through analyzing the template, norm for test and interface requirement can also be defined.
 
-
-
-
+# `table to be added`
 
 ## b) Design the flow and control	
+
+To avoid lost in details during function analysis, here we perform two different method, one based on functions, the other based on state changes. 
+
 ### i. Identify functional relationships	
+
+System behaviors can be seen as interactions between different subsystems to realize different functions. We describe the behaviors using the function matrix, which is generated from function requirements. 
+
+# `table to be added`
+
+Note that contents below the diagonal are empty, otherwise the device will fall in deadlock.
+
 ### ii. Summarize state changes	
+
+Here we focus on state changes and event triggers. Through analyzing the function matrix, we have a good understanding of system behaviors. Through the analysis of state change matrix, we can double-check if any system states are omitted in the previous step. As we can see from the table below, there are contents appears below the diagonal, which suggests that the system might be in abnormal states. 
+
+# `table to be added`
+
+In the table above a deadlock state is marked with bold borders. 
+
+
+
 ## c) Design the structure	
 ### i. Identify interfaces and finalize subsystems	
 ### ii. Document links	
