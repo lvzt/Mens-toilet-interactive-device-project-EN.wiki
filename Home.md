@@ -808,12 +808,24 @@ Here we focus on state changes and event triggers. Through analyzing the functio
 
 # `table to be added`
 
-In the table above a deadlock state is marked with bold borders. 
-
-
+In the table above a deadlock state is marked with bold borders. Below is the state change graph. Within the square is the system state. Lines represent paths, with events indicated above them. 
 
 ## c) Design the structure	
+
 ### i. Identify interfaces and finalize subsystems	
+
+Here we use interface matrix to identify and analyze interfaces. Outside entities and inside components are listed in the top row and left column of the matrix. The other units are interfaces, which describe messages or events transferred between subsystems. The identified interfaces are recorded in the interface control document. 
+
+# `table to be added`
+
+If we remove outside entities from the above matrix, we will get design structure matrix. This is very useful for multiple teams to cooperate and accomplish the task. Usually different team works on different subsystem. It's very important that all the teams have the same definition for every interface. 
+
+# `table to be added`
+
+The above matrix can be rearranged to have most of the contents above the diagonal. 
+
+
+
 ### ii. Document links	
 ### iii. Identify emergent interactions	
 ### iv. Sketch a design concept	
