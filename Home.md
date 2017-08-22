@@ -822,11 +822,15 @@ If we remove outside entities from the above matrix, we will get design structur
 
 # `table to be added`
 
-The above matrix can be rearranged to have most of the contents above the diagonal. 
-
-
+The above matrix is arranged to have most of the contents above the diagonal, and most of the messages or events are in the column of data processing system. The matrix suggest that game system, data processing system and display system are closely related. To reduce system errors, it's better to develop these three systems at the same time. Therefore, we combine them as one, namely display, game and data processing system.
 
 ### ii. Document links	
+
+
+
+
+
+
 ### iii. Identify emergent interactions	
 ### iv. Sketch a design concept	
 ### v. Create a rough-cut bill of materials	
