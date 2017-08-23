@@ -826,12 +826,18 @@ The above matrix is arranged to have most of the contents above the diagonal, an
 
 ### ii. Document links	
 
+This step is to analyze the way that different subsystems communicate and interact with each other through their interfaces. Here links may refer to RS232, Ethernet, Wi-Fi, USB etc.
 
-
-
-
+# `table to be added`
 
 ### iii. Identify emergent interactions	
+
+We use matrix to display all kinds of relationships. These analysis are follow the procedure from use cases to function analysis. Now we need to consider some unexpected side-effects which might rise from different subsystems. These emergent interactions may occur due to friction, vibration, heat, etc., which are common among mechanical systems but rare among software systems. 
+
+
+
+
+
 ### iv. Sketch a design concept	
 ### v. Create a rough-cut bill of materials	
 ### vi. Create a rough-cut reliability estimate	
