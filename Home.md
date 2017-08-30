@@ -832,14 +832,21 @@ This step is to analyze the way that different subsystems communicate and intera
 
 ### iii. Identify emergent interactions	
 
-We use matrix to display all kinds of relationships. These analysis are follow the procedure from use cases to function analysis. Now we need to consider some unexpected side-effects which might rise from different subsystems. These emergent interactions may occur due to friction, vibration, heat, etc., which are common among mechanical systems but rare among software systems. 
+We use matrix to display all kinds of relationships. These analysis are follow the procedure from use cases to function analysis. Now we need to consider some unexpected side-effects which might rise from different subsystems. These emergent interactions may occur due to friction, vibration, heat, etc., which are common among mechanical systems but rare among software systems. We use interaction matrix to analyze these side-effects. Afterwards, we may consider to add new requirements or even subsystems to control the side-effects. 
 
-
-
-
+# `table to be added`
 
 ### iv. Sketch a design concept	
+
+Before substantiating the design of subsystems, we will sketch a design concept, which will be very useful later on. 
+
 ### v. Create a rough-cut bill of materials	
+
+
+
+
+
+
 ### vi. Create a rough-cut reliability estimate	
 ### vii. Allocate target technical performance measure to subsystem	
 # 6. Validate the design	
