@@ -842,13 +842,20 @@ Before substantiating the design of subsystems, we will sketch a design concept,
 
 ### v. Create a rough-cut bill of materials	
 
+From the design concept we can estimate types and quantities of raw materials we need, and their cost. We list them in an table, in the order of descending system or subsystem levels. Note that this step is necessary for estimating the cost, however, it does not mean that the design is fixed. Estimating the total cost at an early stage is rather important. A large part of the cost is from the materials. 
+
+# `table to be added`
+
+From the table above, we present the cost in the table below. The viability analysis and professional knowledge are omitted here. 
+
+# `table to be added`
+
+### vi. Allocate target technical performance measure to subsystem	
 
 
 
 
 
-### vi. Create a rough-cut reliability estimate	
-### vii. Allocate target technical performance measure to subsystem	
 # 6. Validate the design	
 ## a) Verify requirements	
 ### i. Conduct design reviews	
