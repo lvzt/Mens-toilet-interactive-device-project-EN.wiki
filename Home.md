@@ -800,11 +800,11 @@ System behaviors can be seen as interactions between different subsystems to rea
 
 # `table to be added`
 
-Note that contents below the diagonal are empty, otherwise the device will fall in deadlock.
+Note that entries below the diagonal are empty, otherwise the device will fall in deadlock.
 
 ### ii. Summarize state changes	
 
-Here we focus on state changes and event triggers. Through analyzing the function matrix, we have a good understanding of system behaviors. Through the analysis of state change matrix, we can double-check if any system states are omitted in the previous step. As we can see from the table below, there are contents appears below the diagonal, which suggests that the system might be in abnormal states. 
+Here we focus on state changes and event triggers. Through analyzing the function matrix, we have a good understanding of system behaviors. Through the analysis of state change matrix, we can double-check if any system states are omitted in the previous step. As we can see from the table below, there are non-empty entries below the diagonal, which suggests that the system might be in abnormal states. 
 
 # `table to be added`
 
@@ -852,11 +852,15 @@ From the table above, we present the cost in the table below. The viability anal
 
 ### vi. Allocate target technical performance measure to subsystem	
 
-
-
-
+Through analyzing the house of quality we have gotten the initial requirements, including cost and liability. These targets should be allocated to subsystems, hence to guarantee that the requirements are satisfied in the end. Correspondingly, target technical performance measure should also be allocated to each subsystem. If the estimated cost is higher than expectation, the cutting of the cost of each subsystem should be calculated. Here we skip this step. 
 
 # 6. Validate the design	
+
+
+
+
+
+
 ## a) Verify requirements	
 ### i. Conduct design reviews	
 #### 1. Determine if entry criteria are met	
