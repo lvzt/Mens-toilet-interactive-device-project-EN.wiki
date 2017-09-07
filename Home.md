@@ -856,12 +856,14 @@ Through analyzing the house of quality we have gotten the initial requirements, 
 
 # 6. Validate the design	
 
-
-
-
-
+As suggested by the V-model, design and test are related. Here we do not focus on the design-manufacture-test procedure, but on the steps before and after.
 
 ## a) Verify requirements	
+
+
+
+
+
 ### i. Conduct design reviews	
 #### 1. Determine if entry criteria are met	
 #### 2. Schedule the review meeting	
