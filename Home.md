@@ -860,7 +860,7 @@ As suggested by the V-model, design and test are related. Here we do not focus o
 
 ## a) Verify requirements	
 
-
+There are two types of requirements verifications: customer verification and internal verification. Through customer verification we can make sure the product is designed as customer requested, in the mean time, previously uncleared requirements may appear during the discussion. 
 
 
 
