@@ -860,16 +860,34 @@ As suggested by the V-model, design and test are related. Here we do not focus o
 
 ## a) Verify requirements	
 
-There are two types of requirements verifications: customer verification and internal verification. Through customer verification we can make sure the product is designed as customer requested, in the mean time, ambiguities in the requirements may be clarified during the discussion. These requirements are mainly behaviour related. The purpose of the verification is to figure out how to fabricate the product. It should satisfy customer's requirement but not violate any regulation. The regulation related requirements are generally non-behaviour related. Anyway, the focus of the verification should be on behaviour, instead of structure.
-
-
-
-
 ### i. Conduct design reviews	
+
+There are two types of requirements verifications: customer verification and internal verification. Through customer verification we can make sure the product is designed as customer requested, in the mean time, ambiguities in the requirements may be clarified during the discussion. These requirements are mainly behaviour related. The purpose of the verification is to figure out how to fabricate the product. It should satisfy customer's requirement but not violate any regulation. The regulation related requirements are generally non-behaviour related. Anyway, the focus of the verification should be on behaviours, instead of structures.
+
+For systems that are very complecated, there will be more than one verifications, some for sub-systems, some for the whole system. Different verifications emphasis on different aspects. The status of design are also different at different stages. One thing for sure, the previous behaviour description template will be the main tool for verifications.
+
 #### 1. Determine if entry criteria are met	
+
+To avoid wasting participants' time, evaluation on design works should be done before the verification, to decide if entry criteria are met. Listed below are criteria for evaluation.
+
+# `table to be added` 
+
 #### 2. Schedule the review meeting	
+
+For internal verifications, invitations should be sent out to experts in the field. For customer verifications, it's necessary to find customer deputies to form a group. They can present customer opinions properly. 
+ 
 #### 3. Present the design	
+
+Product design can be described from high to low levels, i.e., integrated product concept → function interaction matrix → status exchange matrix → interface, connection and interaction matrix. To guide the verification group to express their opinions effectively, it's better to present them the running description too, therefore they could have a better understanding of the task procedure.
+
 #### 4. Collect review panel comments	
+
+Collect opinions of the verification group on different parts of the design, such as on the fuction requirements or the procedure. After processing, they can be written in the verification reports. 
+
+
+
+
+
 #### 5. Use exit criteria to assess whether the review was passed	
 #### 6. Reschedule if the review did not pass	
 ### ii. Develop the test plan	
