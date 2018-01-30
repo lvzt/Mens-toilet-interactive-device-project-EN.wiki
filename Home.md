@@ -884,13 +884,19 @@ Product design can be described from high to low levels, i.e., integrated produc
 
 Collect opinions of the verification group on different parts of the design, such as on the fuction requirements or the procedure. After processing, they can be written in the verification reports. 
 
-
-
-
-
 #### 5. Use exit criteria to assess whether the review was passed	
+
+Before the verification meeting, exit criteria should be distributed to group members. It includes: the satisfaction of the customer requirements; the technical viability of the design; the risk of the project etc. As a result, group members can assess whether the review is passed. 
+
 #### 6. Reschedule if the review did not pass	
+
+If the review does not pass the verification, it can be modified based on the advices in the report, and reschedule the time for the next verification. 
+
 ### ii. Develop the test plan	
+
+
+
+
 #### 1. Identify behavioural test sequence	
 #### 2. Develop behavioural test methodology	
 #### 3. Repeat for nonbehavioural tests	
