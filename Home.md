@@ -894,11 +894,22 @@ If the review does not pass the verification, it can be modified based on the ad
 
 ### ii. Develop the test plan	
 
+Usually the test plan will be worked out at a rather late stage. In that case, the content of the test plan will be based on the product design instead of requirements. On the other hand, if the test plan is worked out at an early stage, original requirements won't be omitted during the test.#### 1. Identify behavioural test sequence	
 
+For test, running description template is very useful tool for designing test procedure. Two columns should be added in the template: the expected result and the real result. The real result should be filled in by the test engineer.  What's more, the template should also involve the special setups required for the test, such as equipments, costumes.
 
+For our project, the test procedure is as follows,
 
-#### 1. Identify behavioural test sequence	
+# `table to be added`
+# `table to be added`
+# `table to be added`
+
 #### 2. Develop behavioural test methodology	
+
+Through behaviour analysis we have gotten the original requirements. 
+
+
+
 #### 3. Repeat for nonbehavioural tests	
 #### 4. Map test activities to system requirements	
 ## b) Manage risks	
