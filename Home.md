@@ -882,7 +882,7 @@ Product design can be described from high to low levels, i.e., integrated produc
 
 #### 4. Collect review panel comments	
 
-Collect opinions of the verification group on different parts of the design, such as on the fuction requirements or the procedure. After processing, they can be written in the verification reports. 
+Collect opinions of the verification group on different parts of the design, such as on the function requirements or the procedure. After processing, they can be written in the verification reports. 
 
 #### 5. Use exit criteria to assess whether the review was passed	
 
@@ -896,7 +896,7 @@ If the review does not pass the verification, it can be modified based on the ad
 
 Usually the test plan will be worked out at a rather late stage. In that case, the content of the test plan will be based on the product design instead of requirements. On the other hand, if the test plan is worked out at an early stage, original requirements won't be omitted during the test.#### 1. Identify behavioural test sequence	
 
-For test, running description template is very useful tool for designing test procedure. Two columns should be added in the template: the expected result and the real result. The real result should be filled in by the test engineer.  What's more, the template should also involve the special setups required for the test, such as equipments, costumes.
+For test, running description template is very useful tool for designing test procedure. Two columns should be added in the template: the expected result and the real result. The real result should be filled in by the test engineer.  What's more, the template should also involve the special set-ups required for the test, such as equipments, costumes.
 
 For our project, the test procedure is as follows,
 
@@ -906,19 +906,27 @@ For our project, the test procedure is as follows,
 
 #### 2. Develop behavioural test methodology	
 
-Through behaviour analysis we have gotten the original requirements. There should be a test plan for every system behaviour. Usually test plans are presented in tables, listed with test schudules, test equipments, entrance and exit conditions. Entrance condition infers the requirements to be satisfied before the test; exit condition is the minimum requirements for passing the test. 
+Through behaviour analysis we have gotten the original requirements. There should be a test plan for every system behaviour. Usually test plans are presented in tables, listed with test schedules, test equipments, entrance and exit conditions. Entrance condition infers the requirements to be satisfied before the test; exit condition is the minimum requirements for passing the test. 
 
-For some tests it's not necessary to wait until the prototype system is fully developed, if only certain parts are required. The ealier a test is started, the earlier defects in the design can be detected and fixed. The test stage can easily become the bottleneck of the project. It's better to start tests at an earlier stage, to avoid accumulating too many test tasks and cause a delay.
+For some tests it's not necessary to wait until the prototype system is fully developed, if only certain parts are required. The earlier a test is started, the earlier defects in the design can be detected and fixed. The test stage can easily become the bottleneck of the project. It's better to start tests at an earlier stage, to avoid accumulating too many test tasks and cause a delay.
 
-The exit conditions should have much flexibility. They should be aproved by customers, owners and rule makers. Tests should be repeated and analyzed using statistics methods. When developing the test plan, a requirements list with complete structures, clear descriptions can be very beneficial. For the ideal case, test plans should be drawn out from the requirements list. Therefore, test plans shoudl be considered during the preparition of the requirements. 
+The exit conditions should have much flexibility. They should be approved by customers, owners and rule makers. Tests should be repeated and analysed using statistics methods. When developing the test plan, a requirements list with complete structures, clear descriptions can be very beneficial. For the ideal case, test plans should be drawn out from the requirements list. Therefore, test plans should be considered during the preparation of the requirements. 
 
-For our project, behaviour test plan is analyzed as follows,
+For our project, behaviour test plan is analysed as follows,
 
 # `table to be added`
 
+#### 3. Repeat for non-behavioural tests	
+
+Most of the non-behavioural request are obtained during the analysis of the quality house. The rest are usually from the review. Test are required for every request. 
+
+For our project, non-behavioural tests are listed in the table below,
+
+# `table to be added`
+
+After finishing the plan for non-behavioural tests, a table for real test should be designed based on statistic methods. For example, after 10 tests, based on six sigma the average value and standard deviance can be used for evaluating if the design has pass the test or not.
 
 
-#### 3. Repeat for nonbehavioural tests	
 #### 4. Map test activities to system requirements	
 ## b) Manage risks	
 ### i. Conduct failure modes and effects analysis	
