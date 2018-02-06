@@ -924,7 +924,7 @@ For our project, non-behavioural tests are listed in the table below,
 
 # `table to be added`
 
-After finishing the plan for non-behavioural tests, a table for real test should be designed based on statistic methods. For example, after 10 tests, based on six sigma the average value and standard deviance can be used for evaluating if the design has pass the test or not.
+After finishing the plan for non-behavioural tests, a table for real test should be designed based on statistic methods. For example, after 10 tests, based on six sigma the average value and standard deviance can be used for evaluating if the design has passed the test or not.
 
 
 #### 4. Map test activities to system requirements	
