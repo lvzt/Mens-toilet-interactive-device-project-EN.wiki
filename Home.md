@@ -926,8 +926,29 @@ For our project, non-behavioural tests are listed in the table below,
 
 After finishing the plan for non-behavioural tests, a table for real test should be designed based on statistic methods. For example, after 10 tests, based on six sigma the average value and standard deviance can be used for evaluating if the design has passed the test or not.
 
-
 #### 4. Map test activities to system requirements	
+
+After finishing all the tests, it's important to check if they are complete. Now we should map test activities to system requirements, to make sure that there is a test activity for every original request. The result will be presented in a reference matrix. Any omitted tests should be added now.
+
+For our project, the result of checking the test plan for behavioural requests is presented in the table below,
+
+# `table to be added`
+
+The result of checking the test plan for non-behavioural requests is presented in the table below
+
+# 'table to be added'
+
+Develop the reference matrix to check the completeness of the tests.
+
+# 'table to be added'
+
+Here we figured that OR2 (the interactive device should be able to receive instructions and display commercials) hasn't scheduled for test, which should be added.
+
+# `table to be added`
+
+
+
+
 ## b) Manage risks	
 ### i. Conduct failure modes and effects analysis	
 #### 1. Select functions	
