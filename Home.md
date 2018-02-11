@@ -946,10 +946,12 @@ Here we figured that OR2 (the interactive device should be able to receive instr
 
 # `table to be added`
 
-
-
-
 ## b) Manage risks	
+
+Risk management is of great importance and has been considered during the preparation of the quality house. There are two ways to manage risks: one is from bottom to top -- the failure mode and effects analysis(FMEA); the other is from top to bottom -- fault tree analysis(FTA). For our project, we choose FMEA. Behaviours that minimize risks are called rectification behaviours, aiming to reduce probabilities of malfunctions, or the damage caused by it if malfunctions occur. 
+
+
+
 ### i. Conduct failure modes and effects analysis	
 #### 1. Select functions	
 #### 2. identify failure modes	
