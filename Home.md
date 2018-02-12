@@ -950,12 +950,29 @@ Here we figured that OR2 (the interactive device should be able to receive instr
 
 Risk management is of great importance and has been considered during the preparation of the quality house. There are two ways to manage risks: one is from bottom to top -- the failure mode and effects analysis(FMEA); the other is from top to bottom -- fault tree analysis(FTA). For our project, we choose FMEA. Behaviours that minimize risks are called rectification behaviours, aiming to reduce probabilities of malfunctions, or the damage caused by it if malfunctions occur. 
 
-
-
 ### i. Conduct failure modes and effects analysis	
+
 #### 1. Select functions	
+
+As mentioned above, the FMEA procedure is to preform analysis from bottom to top, starting with basic components or subsystems. Note that analysis start with functions may discover same risks. For our project we start with subsystem.
+
+# `table to be added`
+
 #### 2. identify failure modes	
+
+Here we identified failure modes for every subsystem. Note some subsystems may have more than one failure modes.
+
+# `table to be added`
+
 #### 3. assess potential impact of failure	
+
+According to their impact, failure modes are classified in three levels, 1. local -- direct impacts caused by the malfunction; 2. system -- the damage on the whole system; 3. task -- the impact on the environment and surrounding people. 
+
+# `table to be added`
+
+
+
+
 #### 4. brainstorm possible causes	
 #### 5. suggest corrective actions	
 #### 6. rate the severity of impact	
