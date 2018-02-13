@@ -970,14 +970,38 @@ According to their impact, failure modes are classified in three levels, 1. loca
 
 # `table to be added`
 
-
-
-
 #### 4. brainstorm possible causes	
+
+Now is time to analyse every failure mode and find out the reason. There are many different causes. Most of them fall into four categories: human, machine(such as components failure), method(such as software error), and material. 
+
+# `table to be added`
+
 #### 5. suggest corrective actions	
+
+After finding out the causes of failures, it's time to look for corrective actions to reduce the chance of malfunctions occur. It's important to consider the timing for corrective actions. The three windows are: during design, manufacture and running. 
+
+# `table to be added`
+
+Although we have gotten the result of the analysis, it doesn't mean the related systems have to be modified. We need to estimate the cost and evaluate the benefit of the modifications.
+
 #### 6. rate the severity of impact	
+
+Next we need to estimate the probabilities of the failures occur and the damage they may cause. The table below shows the rate of the severity of impact.
+
+# `table to be added`
+
 #### 7. Rate the likelihood of causal occurrence	
+
+To rate the likelihood of causal occurrence, we use the table below. Here MTTF is mean time between failures. 
+
+# `table to be added`
+
 #### 8. Assess the risks	
+
+
+
+
+
 #### 9. Prioritize the action	
 # 7. Execute the design	
 ## a) Schedule the project and track progress	
