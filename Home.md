@@ -998,12 +998,22 @@ To rate the likelihood of causal occurrence, we use the table below. Here MTTF i
 
 #### 8. Assess the risks	
 
+For a simple project, risks can be analysed using using a two dimensional table, one dimensional corresponds to likelihood; the other corresponds to severity. To assess the risks, simply multiply the values along the two axis gives the risk priority number(RPN), i.e., likelihood * severity = RPN.
 
-
-
+# `table to be added` 
 
 #### 9. Prioritize the action	
+
+The last step is to prioritize the action. It's better to find solutions for risks with high priorities as quickly as possible. It worth to note that some risks may cause severe damage, but it is very unlikely to occur. Therefore, it has a very low RPN. Such ricks should be re-evaluated as derived requirements. 
+
+For our project, the priorities are listed in the table below
+
+# `table to be added`
+
 # 7. Execute the design	
+
+From now on, we will shift the focus towards project managements. 
+
 ## a) Schedule the project and track progress	
 ### i. Develop the task list (work breakdown structure)	
 ### ii. Estimate durations	
