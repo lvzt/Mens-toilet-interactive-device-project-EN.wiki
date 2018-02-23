@@ -1012,10 +1012,22 @@ For our project, the priorities are listed in the table below
 
 # 7. Execute the design	
 
-From now on, we will shift the focus towards project managements. 
+From now on, we will shift the focus towards project managements. In reality, no matter how perfect the design is, there will be many unexpected obstacles appear in practice. It's important to have a well organised team that can react to the changing of the environment promptly. It's necessary to carefully ponder the interaction between different subjects base on the view of the whole system.
 
 ## a) Schedule the project and track progress	
 ### i. Develop the task list (work breakdown structure)	
+
+The main task of the project manager is to define the project category, and identify all the tasks to be done within the category. If the estimated cost exceeds the budget, it's necessary to find a way to reduce the cost, or negotiate with the investor to increase the budget. 
+
+Here the first step is to develop a task list for all tasks within the category. Tasks can be decomposed and sorted base on their ranks. 
+
+# `table to be added`
+
+We list all the low rank activities in a new table and give each of them a number.
+
+# `table to be added`
+
+
 ### ii. Estimate durations	
 ### iii. Task percent complete	
 ### iv. Identify task inputs, outputs, and deliverables	
