@@ -1027,10 +1027,31 @@ We list all the low rank activities in a new table and give each of them a numbe
 
 # `table to be added`
 
-
 ### ii. Estimate durations	
+
+To work out the schedule, it's necessary to estimate the time for each task. This estimation is based on experience, which can be modified during the action. For our project the estimation is listed in the table below.
+
+# `table to be added`
+
 ### iii. Task percent complete	
+
+The project manager should follow each task and make sure none of them is overdue. If the project requires collaboration of different teams, leaders of the teams should report to the project manager about their progress. These informations are added in the same table.
+
+# `table to be added`
+
 ### iv. Identify task inputs, outputs, and deliverables	
+
+It's important to be aware of the relation between different tasks. This relation can be presented in a task input-output matrix, which describe the order of design, manufacture and test of all tasks. 
+
+For our project, the matrix is composed of 26 design and manufacture activities, and 14 test activities. For simplicity here we show part of the matrix as an example. The complete matrix can be found in the excel file "task input-output matrix". For example, the A.01 subsystem requirement will define the interfaces, norms and requirements of the body and sound detection subsystems, which should be worked out before purchase. 
+
+# `table to be added`
+
+The summary of the task input-output matrix
+
+# `table to be added`
+
+
 ### v. Establish task precedence relationships	
 ### vi. Schedule the project	
 ### vii. Display a Gantt chart	
