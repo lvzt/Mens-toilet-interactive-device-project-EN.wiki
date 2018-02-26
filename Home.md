@@ -1051,9 +1051,22 @@ The summary of the task input-output matrix
 
 # `table to be added`
 
-
 ### v. Establish task precedence relationships	
+
+After working out the task input-output matrix, it's easy to generate the establish the task precedence matrix. Each cell marked as "1" in the matrix indicates that the task labelled in the row should be finished prior to that labelled in the column. For our project, only part of the matrix is presented here. The complete matrix can be found in the excel file -- "task precedence matrix".
+
+# `table to be added`
+
+In the above matrix, some of the cells under the diagonal are labelled as "1", indicating that the order of the tasks should be adjusted. This work can be done by using computer programs. The adjusted tasks are listed in the table below based on their priorities. 
+
+# `table to be added`
+
 ### vi. Schedule the project	
+
+
+
+
+
 ### vii. Display a Gantt chart	
 ### viii. Adjust the schedule for team availability	
 ## b) Conduct management reviews	
