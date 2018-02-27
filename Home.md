@@ -1063,12 +1063,26 @@ In the above matrix, some of the cells under the diagonal are labelled as "1", i
 
 ### vi. Schedule the project	
 
+The next step is to work out the schedule, which presents the start and end time of each task. 
 
+# `table to be added`
 
-
+Note that the start time is assigned as the earliest time the task may be started. For example, the activity A.21 "integrate the body detection system and the data processing system" can be started after the accomplishment of A.04 "test body detection system" and A.14 "test data processing system". Therefore, the start time of A.21 should be the later time between the end times of A.04 and A.14.   
 
 ### vii. Display a Gantt chart	
+
+The schedule can be visualized using Gantt chart. Here we use MS Project to produce the Gantt chart. 
+
+# `image to be added`
+
+Note that many tasks are parallel. Here we do not consider the competition of resources. For example, we only have one data process system. The integration of the data process system with other systems, such as body detection system, sound detection system, liquid detection system, etc, has to be done one by one. Therefore, the schedule should be adjusted according to the availability of resources.
+
 ### viii. Adjust the schedule for team availability	
+
+
+
+
+
 ## b) Conduct management reviews	
 # 8. Iterate the design process	
 ## a) Iterate until feasible	
