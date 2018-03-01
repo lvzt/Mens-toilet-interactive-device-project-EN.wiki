@@ -1073,15 +1073,22 @@ Note that the start time is assigned as the earliest time the task may be starte
 
 The schedule can be visualized using Gantt chart. Here we use MS Project to produce the Gantt chart. 
 
-# `image to be added`
+# `ms project to be added`
 
 Note that many tasks are parallel. Here we do not consider the competition of resources. For example, we only have one data process system. The integration of the data process system with other systems, such as body detection system, sound detection system, liquid detection system, etc, has to be done one by one. Therefore, the schedule should be adjusted according to the availability of resources.
 
 ### viii. Adjust the schedule for team availability	
 
+For a small project, adjustment of the schedule can be done by using the test for error method and add delay in the schedule. For big projects, this step can be done by using computer programs. For our project, the result of the adjustment is displayed in the table below.
 
+# `ms project to be added`
 
+In the previous MS project table, a column of "Levelling Delay" is added. Next, we need to assign tasks to each team member, based on his/her availability. 
 
+# `table` to be added
+# `ms project` to be added
+
+Team members are added in the Gantt chart. We should go through each member  and check if there is any time conflict between different tasks. If yes, a delay should be added in schedule. 
 
 ## b) Conduct management reviews	
 # 8. Iterate the design process	
