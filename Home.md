@@ -1091,7 +1091,29 @@ In the previous MS project table, a column of "Levelling Delay" is added. Next, 
 Team members are added in the Gantt chart. We should go through each member  and check if there is any time conflict between different tasks. If yes, a delay should be added in schedule. 
 
 ## b) Conduct management reviews	
+
+By conducting management reviews, we can check if the project progresses according to the schedule. In this step, all the team leaders should report to the project manager. For efficiency, normally the report is presented in one A4 paper, which contains the following contents:
+
+- achievements; works have been done since last review
+- plan; works should be done before next review
+- metric; a practical and objective way to evaluate the result
+- obstacles; problems the teams encountered, which may cause delay or cost exceeds budget
+
+For our project, the result is presented in the table below
+
+# `table to be added`
+
+During the review, based on the information from all the team leaders, the project manager should judge the situation and draw following conclusions if necessary,
+
+- stop the project. If the target is not reachable, stop the project may save cost
+- allocate more resources. This may help the project progress faster
+- modify the target or the requirements. If the cost is too high, it's better to negotiate with the customer and see if it's possible to reduce the quality or cut some functions, and therefore reduce the total cost
+
 # 8. Iterate the design process	
+
+All the above mentioned steps are in the same mode, from one start point, going through all the analysis steps, and reach the end. 
+
+
 ## a) Iterate until feasible	
 ### i. Backtracking strategies	
 ## b) Iterate with improvement	
