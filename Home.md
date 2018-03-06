@@ -1111,11 +1111,20 @@ During the review, based on the information from all the team leaders, the proje
 
 # 8. Iterate the design process	
 
-All the above mentioned steps are in the same mode, from one start point, going through all the analysis steps, and reach the end. 
-
-
 ## a) Iterate until feasible	
+
+All the above mentioned steps are in the same mode, from one start point, going through all the analysis steps, and reach the end. However, when errors occur during the development process, or it turns out that the design cannot satisfy all the requirements, or some components fail the tests, it's necessary to backtrack and iterate the design process.
+
 ### i. Backtracking strategies	
+
+- terminate or modify the project
+- modify the requirements, narrow down the project, or increase the investment
+- improve the quality of the related components or subsystems. Sometimes it is due to the quality, not the design.
+- adjust the parameters. Maybe the design is viable, but the parameters are far from optimized. 
+- backtrack to the selection phase, try the second solution, evaluate the viability. 
+
+
+
 ## b) Iterate with improvement	
 ## c) Iterate by level	
 ### i. Level-by-level decomposition: the Vee diagram	
