@@ -1119,11 +1119,15 @@ All the above mentioned steps are in the same mode, from one start point, going 
 
 - terminate or modify the project
 - modify the requirements, narrow down the project, or increase the investment
+- lower the exit standards. If some modules cannot pass the test, it might be OK to consider to lower the standard for acceptance 
 - improve the quality of the related components or subsystems. Sometimes it is due to the quality, not the design.
 - adjust the parameters. Maybe the design is viable, but the parameters are far from optimized. 
 - backtrack to the selection phase, try the second solution, evaluate the viability. 
+- backtrack to the concept category tree and look for other possible solutions. 
+- merge functions. Sometimes extending functions of one component may make other components with similar functions redundant. 
+- before summarizing the functions or problems more abstractly, restrict the descriptions and redefine the functions or problems, see if new solutions can be found. 
 
-
+ 
 
 ## b) Iterate with improvement	
 ## c) Iterate by level	
