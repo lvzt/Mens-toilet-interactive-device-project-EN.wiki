@@ -1125,11 +1125,18 @@ All the above mentioned steps are in the same mode, from one start point, going 
 - backtrack to the selection phase, try the second solution, evaluate the viability. 
 - backtrack to the concept category tree and look for other possible solutions. 
 - merge functions. Sometimes extending functions of one component may make other components with similar functions redundant. 
-- before summarizing the functions or problems more abstractly, restrict the descriptions and redefine the functions or problems, see if new solutions can be found. 
-
+- describe functions or problems more abstractly. Maybe there are too much restrictions on descriptions. Redefining them during the abstraction may be helpful for finding new solutions. 
+- add new functions, tasks or parameters. Maybe the current design does not have enough freedom to satisfy all the requirements. Adding new sub-functions may provide more design freedom.
  
+For our project, the backtracking strategy is shown in the table below
+
+# `table to be added`
 
 ## b) Iterate with improvement	
+
+This document follows the procedure described in the book -- Getting Design Right, which combines the constantly improving concept in quality management with system engineering. Among the eight steps we mentioned above, the first six 
+
+
 ## c) Iterate by level	
 ### i. Level-by-level decomposition: the Vee diagram	
 #### 1. Detail functions into behaviours	
