@@ -1134,7 +1134,15 @@ For our project, the backtracking strategy is shown in the table below
 
 ## b) Iterate with improvement	
 
-This document follows the procedure described in the book -- Getting Design Right, which combines the constantly improving concept in quality management with system engineering. Among the eight steps we mentioned above, the first six 
+This document follows the procedure described in the book -- Getting Design Right, which combines the constantly improving concept in quality management with system engineering. Among the eight steps we mentioned above, the first six steps (define, measure, explore, optimize, develop, validate) are corresponding to three steps (plan, perform and check) in quality management. Data collected during validation in one iteration can be used during measurement in the next iteration. In this case, the last two steps (execute and iterate) are corresponding to the action step in quality management. 
+
+Not all iterations result successful. It's important to learn and improve during each iteration. 
+
+- tailor the procedure. Before starting to iterate, it's important to have a clear idea on the fundamental of the design, the actions to be taken, how far you should go along the path etc.
+- develop standards for effectiveness measurements and competitions. 
+- track the performance, be clear about the time consuming activities, have a better estimation on timing. 
+- collect feedback, communication with each team, discuss the result of the iteration, find pros and cons in the procedure, improve the performance. 
+
 
 
 ## c) Iterate by level	
