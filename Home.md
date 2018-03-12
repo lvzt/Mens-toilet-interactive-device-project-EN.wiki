@@ -1141,12 +1141,20 @@ Not all iterations result successful. It's important to learn and improve during
 - tailor the procedure. Before starting to iterate, it's important to have a clear idea on the fundamental of the design, the actions to be taken, how far you should go along the path etc.
 - develop standards for effectiveness measurements and competitions. 
 - track the performance, be clear about the time consuming activities, have a better estimation on timing. 
-- collect feedback, communication with each team, discuss the result of the iteration, find pros and cons in the procedure, improve the performance. 
-
-
+- collect feedback, communication with each team, discuss the result of the iteration, weigh the pros and cons, improve the performance. 
 
 ## c) Iterate by level	
+
+Iteration by level is in the nested form, which is different from the previous analysis. 
+
 ### i. Level-by-level decomposition: the Vee diagram	
+
+According to system engineering, we describe a system through its context, behaviour and subsystems. The whole system is decomposed into many subsystems, which can be divided again and again, forms V shape design procedure -- the system engineering procedure. The above mentioned eight steps are applied to different levels. 
+
+# `V shape pic to be added`
+
+
+
 #### 1. Detail functions into behaviours	
 #### 2. Allocate nonbehavioural requirements: linked houses of quality	
 #### 3. Maintain hierarchies and traceabilities	
