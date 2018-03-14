@@ -1153,7 +1153,7 @@ According to system engineering, we describe a system through its context, behav
 
 # `V shape pic to be added`
 
-
+Figure above shows that the left side is 
 
 #### 1. Detail functions into behaviours	
 #### 2. Allocate nonbehavioural requirements: linked houses of quality	
