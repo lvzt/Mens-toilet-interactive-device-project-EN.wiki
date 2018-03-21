@@ -1169,6 +1169,8 @@ Just like the behavioural requirements, nonbehavioural requirements should be al
 
 # 'pic to be added'
 
+Here we only show three levels of quality house. Ideally it should be applied on every subsystem level, and every procedure, such as manufacture, installation, running, uninstallation etc.
+
 #### 3. Maintain hierarchies and traceabilities	
 ## d) Dive and surface: a system view	
 ### Appendix 1 IBM Rational Rhapsody - Design black box system model	
