@@ -1184,7 +1184,7 @@ Previously we have used simple templates to illustrate systems and their relatio
 - decomposed work structure
 - work schedule
 
-Listed above are mostly datum with 
+Listed above are mostly datum with level structures. For example, through the material manifest we can find out a component belongs to which module, 
 
 ## d) Dive and surface: a system view	
 ### Appendix 1 IBM Rational Rhapsody - Design black box system model	
