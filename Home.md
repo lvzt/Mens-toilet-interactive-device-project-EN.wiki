@@ -1172,6 +1172,20 @@ Just like the behavioural requirements, nonbehavioural requirements should be al
 Here we only show three levels of quality house. Ideally it should be applied on every subsystem level, and every procedure, such as manufacture, installation, running, uninstallation etc.
 
 #### 3. Maintain hierarchies and traceabilities	
+
+Previously we have used simple templates to illustrate systems and their relations. For a more complicated system, it's necessary to keep track of the data, such as,
+
+- requirement traceability (trace the requirements in different system levels)
+- material manifest (including subsystem, components, module etc)
+- from behaviour to function and vice versa
+- the physical relation between subsystems
+- data and data stream
+- test plan
+- decomposed work structure
+- work schedule
+
+Listed above are mostly datum with 
+
 ## d) Dive and surface: a system view	
 ### Appendix 1 IBM Rational Rhapsody - Design black box system model	
 ### Appendix 2 IBM Rational Rhapsody - Design white box system model
