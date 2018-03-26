@@ -1184,8 +1184,13 @@ Previously we have used simple templates to illustrate systems and their relatio
 - decomposed work structure
 - work schedule
 
-Listed above are mostly datum with level structures. For example, through the material manifest we can find out a component belongs to which module, 
+Listed above are mostly datum with level structures. For example, through the material manifest we can find out a component belongs to which module in which subsystem. 
 
 ## d) Dive and surface: a system view	
+
+Dive is to analyze the questions in details, while surface is to summarize those details. During surface, we should focus on analyzing the questions and environments in the system level. To determine the viability of the analysis, we should switch to dive and be more specific. The following table is used for the analysis.
+
+# `table to be added`
+
 ### Appendix 1 IBM Rational Rhapsody - Design black box system model	
 ### Appendix 2 IBM Rational Rhapsody - Design white box system model
