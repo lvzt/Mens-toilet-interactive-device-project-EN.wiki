@@ -164,7 +164,7 @@ The best way to show your idea is to present it with a schematic drawing. It may
 
 The gaming device we are designing can be installed in toilets in shopping malls. Game will start when a costumer is using the toilet. Advertisement will be displayed when it is idle. 
 
-![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/upload/master/Image)
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/Toilet.jpg)
 
 ### iii. Define and tailor the process
 
