@@ -140,34 +140,41 @@
 ### Appendix 2 IBM Rational Rhapsody - Design white box system model
 
 # Preface
-This project is based on the process described in the book - Getting Design Right. The author of the book is Dr. Peter L. Jackson, who is a professor in School of Operations Research and Information Engineering in Cornell University. 
-This project uses similar terminology as  in the book. Readers should focus on the essence of the design, in stead of specific terms. In the book many tables are made by using Excel for analysis purpose. Here some diagrams are made by using IBM Rational Rhapsody and Microsoft Project. 
+This project is based on the process described in the book - Getting Design Right. The author of the book, Dr. Peter L. Jackson, is the professor in School of Operations Research and Information Engineering in Cornell University. This project uses similar terminology as in the book. Readers should focus on the essence of the design, rather than specific terms. 
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/preface.jpg)
 
-This project process involves eight stages – define, measurement, explore, optimize, develop, validate, execute and iterate.
+This project involves eight stages – define, measurement, explore, optimize, develop, validate, execute and iterate.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/8steps.jpg)
 
-The presented template shows the process of product design and project management. As an example, it may not represent a delicate engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. As indicated in the traditional “Vee” model clearly indicates two parts of the procedure, the design stage and manufacturing stage and the assembly and test stage. According to the Vee model, when the project is moving from the upper left towards the bottom, the design becomes optimized with its details completed. When moving from the bottom towards the upper right, tests are preformed to verify the design at different stages.
+The presented template shows the process of product design and management. As an example, it may not represent a delicate engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. The traditional “Vee” model clearly indicates two parts of the procedure, the design stage, the manufacture stage, and the assembly and test stage. According to the Vee model, while the project is progressing from the upper left towards the bottom, the design becomes optimized with its details completed. When it progressing further from the bottom towards the upper right, tests are preformed to verify the design at different stages.
 
 # 1. Define the problem
 ## a) Define the project
 ### i. Select the project
 
-Starting with an idea. That could be a problem you want to solve. This will lead you to look for possible solutions. The idea can be a solution as well. Then you should think about the problem that the solution can solve, and think about other possible solutions. Alternatively, it can be an idea of making something interesting. In this case, appealing is the issue to be considered through the process.
+Starting with an idea. That could be a problem you want to solve. It will lead you to look for possible solutions. The idea can be a solution as well. Then you should think about the problem that the solution can solve, and think about other possible solutions. Alternatively, it can be an idea of making something interesting. In this case, appealing is the feature to be considered through the process. 
+
+To illustrate the procedure with an example, here we develop a toilet-interactive equipment. 
 
 ### ii. Sketch the concept
 
-The best way to show your idea is to present it with a schematic drawing. It does not need to contain much details. It may be scratched on one piece of paper, which can be presented conveniently.
+The best way to show your idea is to present it with a schematic drawing. It may be scratched on one piece of paper, which does not contain much details and can be presented conveniently.
 
-As an example, here we present a design of a gaming device install in toilet of shopping malls. Users can play games, such as angry birds through the touch screen. Advertisement is displayed while idle. 
+The gaming device we are designing can be installed in toilets in shopping malls. Game will start when a costumer is using the toilet. Advertisement will be displayed when it is idle. 
 
-#########picture!!#############
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/upload/master/Image)
 
 ### iii. Define and tailor the process
 
-Depending on your budget of time and money, you need to find a balance way between how much resource spending on scheduling and how much spending on performing. You may consider skipping part of the procedure presented here, but please note that this should be done with caution, as the procedure is a result based on many professionals' decades of practice. Therefore tailoring the procedure requires extensive experience.
+Depending on your time and budget, you need to find the balance between how much resource spending on scheduling, and how much on performing. You may consider skipping part of the procedure presented here, but please note that it should be done with caution. This procedure is developed by many professionals based on decades of practice. Therefore tailoring the procedure requires extensive experience.
+
+
+
+
+
+
 
 ### iv. Define the owner, the customer and the user
 
