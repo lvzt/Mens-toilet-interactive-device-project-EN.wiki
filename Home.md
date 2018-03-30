@@ -170,15 +170,9 @@ The gaming device we are designing can be installed in toilets in shopping malls
 
 Depending on your time and budget, you need to find the balance between how much resource spending on scheduling, and how much on performing. You may consider skipping part of the procedure presented here, but please note that it should be done with caution. This procedure is developed by many professionals based on decades of practice. Therefore tailoring the procedure requires extensive experience.
 
-
-
-
-
-
-
 ### iv. Define the owner, the customer and the user
 
-Sometimes all these three roles can be represented one, but most of the time they are different. 
+Base on the relation to the system, there are three type of roles: owner, customer and user. Sometimes these three roles can be represented by the same person, but generally they are different. 
     Owner: sets design goals and authorizes major design decision.
     Customer: purchases the system and prepares for the usage.
     User: actually uses the system.
@@ -190,20 +184,21 @@ In our case, the gaming device will be installed in shopping malls,
 
 ### v. Write a mission statement
 
-Write a mission statement to describe the goal of the project. The statement is expressed by the view of the owner. It should be concise and formal. 
+As the project may be complicated, involving many subsystems, at the beginning it's necessary to write a mission statement to describe the goal of the project. The statement should be expressed in the view of the owner. It should be concise and formal. 
 
-The goal of the above mentioned project is to design a gaming device which is installed in toilets in shopping malls for gaming and advertising purpose. 
+The goal of our project is to design a gaming device installed in toilets in shopping malls for gaming and advertising purpose. 
 
 ## b) Define the context
 
 ### i. Define the system boundary
 
-For project developed by a team, effective communication is essential. System boundary should be defined at the beginning of the process, which defines 
-1. internal issues, the issues can be handled within the team.
-2. external issues, the issues are not controllable. 
-When a new encounter appears, it is necessary to determine whether it is internal or external. If it is not relevant, then it can be ignored.
+Different persons may have different views on the same project, especially the designers. For a project developed by a team, effective communications are essential. For a project developed by many teams, communications may become more difficult. Therefore system boundaries should be defined at the beginning of the process. Within the boundary are internal issues which can be handled by the team; Outside the boundary are external issues which are out of control of the team. If an external issue is related to the project, the team should evaluate its impact; otherwise the team should neglect the issue. When a new event appears, it is necessary to determine whether it is internal, external irrelevant, or external relevant.
 
-Here, the gaming device is installed in toilets. The design is focused on gaming device. Any toilet related modification is not considered here. 
+For our project the gaming device is installed in toilets. The design is focused on the gaming device. Any toilet related modification is not considered here. 
+
+
+
+
 
 ### ii. Document the context of the system
 
