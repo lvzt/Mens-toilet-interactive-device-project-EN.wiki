@@ -196,23 +196,19 @@ Different persons may have different views on the same project, especially the d
 
 For our project the gaming device is installed in toilets. The design is focused on the gaming device. Any toilet related modification is not considered here. 
 
-
-
-
-
 ### ii. Document the context of the system
 
 Now it’s time to think about the relationships between the system we are going to design and the external entities.
 
 #### 1. Context diagram
 
-
+Using context diagram is a concise way to show the relation between the system and the surroundings. 
 
 #`the diagram is to be added`
 
 
 
-The system we are going to design is placed in the center of the drawing and it is surrounded by external entities. Those external entities are linked to the center by lines. Due to their external attribute, there are few things we can do about them. As indicated in the diagram, a sentence can be formed by combining the words in the external entity, on the line, in the system. The sentence expresses the relationship between the external entity and the system.
+The system we are going to design is placed in the center of the drawing. It is surrounded by external entities. Those external entities are linked to the center by lines. Along the line, a sentence is formed by combining the words in the external entity with those in the system. The sentence expresses the relation between the external entity and the system.
 
 #### 2. Context matrices
 
