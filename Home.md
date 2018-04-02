@@ -206,23 +206,22 @@ Using context diagram is a concise way to show the relation between the system a
 
 #`the diagram is to be added`
 
-
-
 The system we are going to design is placed in the center of the drawing. It is surrounded by external entities. Those external entities are linked to the center by lines. Along the line, a sentence is formed by combining the words in the external entity with those in the system. The sentence expresses the relation between the external entity and the system.
 
 #### 2. Context matrices
 
-
-
 #`table to be added`
-
-
 
 The sentences generated in the previous section are presented in the table above. For convenience, here we use capital letters such as A, B, C to represent different external entities.
 
 ### iii. Study the current context
 
-It is necessary to consider the system in the context in which it will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer into a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task in the process. Note that the collected information should be processed afterwards, so that redundant information can be removed.
+
+
+It is necessary to consider the context in which the system will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer into a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task in the process. Note that the collected information should be processed afterwards, so that redundant information can be removed.
+
+
+
 
 The environment in our case is shopping malls. Things worth noticed are
 * Children that are under-age may used the toilet.
