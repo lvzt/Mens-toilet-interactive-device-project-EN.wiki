@@ -204,13 +204,15 @@ Now it’s time to think about the relationships between the system we are going
 
 Using context diagram is a concise way to show the relation between the system and the surroundings. 
 
-#`the diagram is to be added`
+# `the diagram is to be added`
 
 The system we are going to design is placed in the center of the drawing. It is surrounded by external entities. Those external entities are linked to the center by lines. Along the line, a sentence is formed by combining the words in the external entity with those in the system. The sentence expresses the relation between the external entity and the system.
 
 #### 2. Context matrices
 
-#`table to be added`
+# `table to be added`
+
+
 
 The sentences generated in the previous section are presented in the table above. For convenience, here we use capital letters such as A, B, C to represent different external entities.
 
@@ -218,12 +220,12 @@ The sentences generated in the previous section are presented in the table above
 
 
 
-It is necessary to consider the context in which the system will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer into a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task in the process. Note that the collected information should be processed afterwards, so that redundant information can be removed.
+It is necessary to consider the context in which the system will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer to a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task. Note that the collected information should be processed afterwards, so that redundant information can be removed.
 
 
 
 
-The environment in our case is shopping malls. Things worth noticed are
+In our case, the environment is shopping malls. Things worth noticing are
 * Children that are under-age may used the toilet.
 * People tends to ware more clothes in winter while less in summer.
 
@@ -232,14 +234,18 @@ The environment in our case is shopping malls. Things worth noticed are
 The product you are going to design may be an ideal one and there is no similar product in the market. Customer comments may be a good source of information. The comments can be obtained from surveys, error logs, warranty claim of relevant products, even distributing the prototype of your design and getting feedback.
 
 Here, customers may concern 
-* if the game is fun to play
-* measures can be take to prevent users playing the game for too long
-* if the device is robust 
-* may receive and display advertisements properly
+* are the device has good sensitivity?
+* is the game fun to play?
+* can measures be taken to prevent users playing the game for too long?
+* is the device robust? Is it easy to maintenance? 
+* can the device receive and display advertisements properly?
 
 ### v. Summarize the project(product) objectives
 
-After collecting many comments from customers, it’s necessary to extract a statement of project objectives. The way of extracting can be diving and surfacing. Diving means developing the details of the system. Surfacing means developing an abstract idea of the system. More practice way to apply the concept is separated into two steps. The first one is to put relevant comments in one group. Then write down a name or sentence above those comments.
+After collecting enough comments from customers, it’s necessary to extract a statement of project objectives. The methods are diving and surfacing. Diving is to focus on details. Surfacing is to summarize the details into an abstract concept. In practice it's better to put related subjects together, then combine and summarize them. 
+
+
+way to apply the concept is to separate  into two steps. The first one is to put relevant comments in one group. Then write down a name or sentence above those comments.
 
 #`pic to be added`
 
