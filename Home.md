@@ -1,5 +1,5 @@
 
-# **_Mens Toilet Interactive Device Project_**
+# **_Interactive Urinal Device Project_**
 
 **_Author： Zhentao Lu_**
 
@@ -156,13 +156,13 @@ The presented template shows the process of product design and management. As an
 
 Starting with an idea. That could be a problem you want to solve. It will lead you to look for possible solutions. The idea can be a solution as well. Then you should think about the problem that the solution can solve, and think about other possible solutions. Alternatively, it can be an idea of making something interesting. In this case, appealing is the feature to be considered through the process. 
 
-To illustrate the procedure with an example, here we develop a toilet-interactive equipment. 
+To illustrate the procedure with an example, here we develop a Interactive urinal device. 
 
 ### ii. Sketch the concept
 
 The best way to show your idea is to present it with a schematic drawing. It may be scratched on one piece of paper, which does not contain much details and can be presented conveniently.
 
-The gaming device we are designing can be installed in toilets in shopping malls. Game will start when a costumer is using the toilet. Advertisement will be displayed when it is idle. 
+The gaming device we are designing can be installed in toilets in shopping malls. Game will start when a costumer is using the urinal. Advertisement will be displayed when it is idle. 
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/Toilet.jpg)
 
@@ -204,17 +204,23 @@ Now it’s time to think about the relationships between the system we are going
 
 Using context diagram is a concise way to show the relation between the system and the surroundings. 
 
-# `the diagram is to be added`
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/Context%20diagram.png)
 
 The system we are going to design is placed in the center of the drawing. It is surrounded by external entities. Those external entities are linked to the center by lines. Along the line, a sentence is formed by combining the words in the external entity with those in the system. The sentence expresses the relation between the external entity and the system.
 
 #### 2. Context matrices
 
-# `table to be added`
 
+The sentences generated in the previous section are presented in the table below.
 
+| | Adult Male | Shopping mall | Interactive urinal device | Installation personnel | cleaner |
+| --- | --- | --- | --- | --- | --- |
+| Adult Male | | | use | | |
+| Shopping mall | | | display ad on | | |
+| Interactive urinal device | used by | ad displayed on | | installed by | cleaned by |
+| Installation personnel | | | install | | |
+| Cleaner | | | clean | | | 
 
-The sentences generated in the previous section are presented in the table above. For convenience, here we use capital letters such as A, B, C to represent different external entities.
 
 ### iii. Study the current context
 
