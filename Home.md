@@ -221,26 +221,20 @@ The sentences generated in the previous section are presented in the table below
 | Installation personnel | | | install | | |
 | Cleaner | | | clean | | | 
 
-
 ### iii. Study the current context
 
-
-
-It is necessary to consider the context in which the system will be used. So it's necessary to visit the customer, examine the environment, and collect information. When studying the environment, the operator should act as the following roles: observer, apprentice and partner. An observer is to watch the process without changing anything. An apprentice is to learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer to a questioner. A partner is to get involved in the process a little deeper and look for alternative ways to complete the same task. Note that the collected information should be processed afterwards, so that redundant information can be removed.
-
-
-
+It is important to consider the context in which the system will be used. Therefore it's necessary to visit customers, examine the environment, and collect information. When studying the environment, we should act as the following roles: observer, apprentice and partner. As an observer we just watch the process without changing anything. As an apprentice we should learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer to a questioner. As a partner we need to get involved in the process a little deeper and look for alternative ways to complete the same task. Note that the collected information should be processed afterwards, so that redundant information can be removed.
 
 In our case, the environment is shopping malls. Things worth noticing are
 * Children that are under-age may used the toilet.
-* People tends to ware more clothes in winter while less in summer.
+* People tends to ware more clothes in winter than in summer.
 
 ### iv. Collect customer comments
 
-The product you are going to design may be an ideal one and there is no similar product in the market. Customer comments may be a good source of information. The comments can be obtained from surveys, error logs, warranty claim of relevant products, even distributing the prototype of your design and getting feedback.
+Customer comments may be a good source of information, which can be obtained from surveys, error logs, warranty clauses etc.
 
-Here, customers may concern 
-* are the device has good sensitivity?
+For our project customers may concern 
+* does the device have good sensitivity?
 * is the game fun to play?
 * can measures be taken to prevent users playing the game for too long?
 * is the device robust? Is it easy to maintenance? 
@@ -248,7 +242,11 @@ Here, customers may concern
 
 ### v. Summarize the project(product) objectives
 
-After collecting enough comments from customers, it’s necessary to extract a statement of project objectives. The methods are diving and surfacing. Diving is to focus on details. Surfacing is to summarize the details into an abstract concept. In practice it's better to put related subjects together, then combine and summarize them. 
+After receiving enough feedback from customers, it’s necessary to process the information and summarize the project objectives. The methods are diving and surfacing. To dive is to focus on details; To Surface is to summarize the details and form an abstract concept. In practice it's better to put related subjects together, combine and summarize them. 
+
+
+
+***
 
 
 way to apply the concept is to separate  into two steps. The first one is to put relevant comments in one group. Then write down a name or sentence above those comments.
@@ -256,8 +254,10 @@ way to apply the concept is to separate  into two steps. The first one is to put
 #`pic to be added`
 
 Finally, the result of summary should be a table showing all concerns from customers.
+***
 
-Here, the goal of our project is to design a gaming device installed in toilets in shopping malls, with minimum modification to the environment during the installation. The game should be fun to play. The device should be robust, water-proof, easy to clean and maintenance. Measures can be taken to prevent long time occupation of the toilet.
+
+The goal of our project is to design a gaming device installed on toilets in shopping malls, with minimum modification to the environment during the installation. The game should be fun to play. The device should be robust, water-proof, easy to clean and maintenance, having good sensitivity. Measures can be taken to prevent long time occupation of the toilet.
 
 ## c) Define functional requirements
 
