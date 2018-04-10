@@ -261,21 +261,21 @@ The goal of our project is to design a gaming device installed on toilets in sho
 
 ## c) Define functional requirements
 
-Now it’s time to list functional requirements of the system. The list shows what kind of functions the system should have. The requirements should be stated using “shall” instead of “should”. When writing requirements, pay more attention to not restricting the design. At the same time, try not to miss important requirements. “Diving-and-surfacing” method is especially useful for the people who don’t have much experience on writing requirements.
+Now it's time to document functional requirements of the system. Here we need to figure out what functions the system **shall have**. Note that the requirements are stated using “shall have” instead of “should have”. When defining requirements, we should pay attention not to restrict the design; On the other hand, we should not miss any requirements. “Diving-and-surfacing” method is especially useful here. Collecting low level requirements is not a waste of time, as they can be used in later stages. 
 
 ### i. Collect use cases
 
-Use case represents examples of different users interacting with the system. Different perspective results in different use cases. Some of them are very obvious but some are not. It's a good time for the team to brainstorm more practical use cases
+Use case are examples of different users interacting with the system. Different perspective results in different use cases. It's a good time for the team to brainstorm more use cases
 
-For our project, some of the use cases are listed below,
-* Adult male playing the game
-* Technician installing the device in the toilet
-* Cleaner cleaning the toilet
-* Stuff from the shopping mall displaying advertisements 
-* When the toilet is occupied too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
-* Technician fixing the device
+For our project, use cases are listed below,
+* an adult male plays the game
+* a technician installs the device on the toilet
+* a cleaner cleans the toilet
+* a shopping mall staff displays advertisements 
+* when the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
+* a technician fixes the device
 
-#`picture shall be added`
+#`picture to be added`
 
 ### ii. Prioritize use cases
 
