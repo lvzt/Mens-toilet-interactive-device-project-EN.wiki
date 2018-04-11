@@ -279,17 +279,47 @@ For our project, use cases are listed below,
 
 ### ii. Prioritize use cases
 
-Normally the team will have collected many use cases by now. It's important to prioritize the use cases according to three levels: high, medium, low. For use cases with high priority, it is necessary to describe the behaviour of the system when there is an interaction between the user and the system; For medium priority, the behaviour of the system shall be described when possible but not obliged; For low priority, no description is necessary.
+Normally the team will collect many use cases. It's important to prioritize the use cases according to three levels: high: system behaviours should be described; medium: if time allows, system behaviours should be described; low: no description is necessary.
 
 In our case, the use cases are summarized and sorted, listed in the table below
 
-#`table to be added`
+| Use cases | Priority |
+| --- | --- |
+| An adult male plays the game | High |
+| A technician installs the device on the toilet | Low |
+| A cleaner cleans the toilet | Low |
+| A shopping mall staff displays advertisements | Medium |
+| When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible | High |
+| A technician fixes the device | Medium |
 
 ### iii. Describe use case behaviours
 
-Here, the table contains five parts: the name of use cases, initial state of the system, describe the behaviour, ending status and comments. The description of the behaviour can start from any stage of the system. The details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system. Note that this information is only for description purpose. The actual design in the later stage may be totally different.
+The table describing use case behaviours contains five parts: name of use cases, initial state of the system, behaviour description, ending status and remarks. Behaviour description can be started from any stage of the system. Details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system, which is only for description purpose. The structure in the actual design may be totally different.
 
 # `table to be added`
+
+| Name: an adult male plays the game |
+|--- |
+| Initial state: the system is idle and displays ad |
+| --- |
+| An adult male will use the toilet (operator) | Interactive urinal device (system) |
+| --- | --- |
+| The adult male approaches the toilet | |
+| | The system detects human being nearby |
+| | The system displays instructions |
+| The adult male confirms readiness by sound | |
+| | The system detects the sound |
+| | The system counts down to start the game |
+| The adult male starts to use the toilet | |
+| | The system detects fluid |
+| | The system starts the game, detects the pressure of the fluid, count the time |
+| The adult male finishes using the toilet | |
+| | The system shows the result |
+| The adult male leaves | |
+| | The system displays messages indicating the adult male to leave |
+| --- |
+| End state: the system is idle and displays ad |
+
 
 Black box illustration made by using IBM Rational Rhapsody
 
