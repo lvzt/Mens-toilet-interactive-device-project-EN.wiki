@@ -296,14 +296,13 @@ In our case, the use cases are summarized and sorted, listed in the table below
 
 The table describing use case behaviours contains five parts: name of use cases, initial state of the system, behaviour description, ending status and remarks. Behaviour description can be started from any stage of the system. Details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system, which is only for description purpose. The structure in the actual design may be totally different.
 
-# `table to be added`
+**Name: an adult male plays the game**
 
-| Name: an adult male plays the game |
-|--- |
-| Initial state: the system is idle and displays ad |
-| --- |
-| An adult male will use the toilet (operator) | Interactive urinal device (system) |
-| --- | --- |
+**Initial state: the system is idle and displays ad**
+
+| Operator | System |
+| --- | --- | 
+| An adult male will use the toilet | Interactive urinal device |
 | The adult male approaches the toilet | |
 | | The system detects human being nearby |
 | | The system displays instructions |
@@ -317,17 +316,26 @@ The table describing use case behaviours contains five parts: name of use cases,
 | | The system shows the result |
 | The adult male leaves | |
 | | The system displays messages indicating the adult male to leave |
-| --- |
-| End state: the system is idle and displays ad |
 
+**End state: the system is idle and displays ad** 
 
-Black box illustration made by using IBM Rational Rhapsody
+The flow diagram designed by using IBM Rational Rhapsody is shown below
 
 # `picture to be added`
 
-The use case is illustrated in the background matrix table below, with detailed descriptions
+The details of use cases are illustrated in the background matrix table below
 
-# `table to be added`
+| Is related to | Adult male | Gaming device | Body detector | Sound detector | Fluid detector | Result of the game |
+| --- | --- | --- | --- | --- | --- | --- |
+| Adult male | | use | is detected by | is detected by | is detected by | sees |
+| Gaming device | is used by | | includes | includes | includes |  includes |
+| Body detector | detects | is inside | | | | |
+| Sound detector | detects | is inside | | | | |
+| Fluid detector | detects | is inside | | | | |
+| Result of the game | is seen by | is inside | | | | |
+
+
+
 
 Body detection, liquid detection and sound detection are related to the inner structure of the system, which may not exist in the future design. Here we keep them for description convenience. 
 
