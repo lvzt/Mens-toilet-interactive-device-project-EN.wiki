@@ -328,36 +328,67 @@ The details of use cases are illustrated in the background matrix table below
 | Is related to | Adult male | Gaming device | Body detector | Sound detector | Fluid detector | Result of the game |
 | --- | --- | --- | --- | --- | --- | --- |
 | Adult male | | use | is detected by | is detected by | is detected by | sees |
-| Gaming device | is used by | | includes | includes | includes |  includes |
-| Body detector | detects | is inside | | | | |
-| Sound detector | detects | is inside | | | | |
-| Fluid detector | detects | is inside | | | | |
-| Result of the game | is seen by | is inside | | | | |
+| Gaming device | `is used by` | | `includes` | `includes` | `includes` | `includes` |
+| Body detector | `detects` | `is inside` | | | | |
+| Sound detector | `detects` | `is inside` | | | | |
+| Fluid detector | `detects` | `is inside` | | | | |
+| Result of the game | `is seen by` | `is inside` | | | | |
 
+Body, fluid and sound detections are different components of the system. They are here just for description purpose, which may not exist in the actual design.
 
+Cells marked with shadow indicates actions within the system, which can be designed. The rests are out of control of the system.
 
+Similarly we can work out the rest of use cases. System behaviours that have been analyzed will be neglected.
 
-Body detection, liquid detection and sound detection are related to the inner structure of the system, which may not exist in the future design. Here we keep them for description convenience. 
+**Name: When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible **
 
-The bold black line indicates the boundary of the system. Within the boundary functions can be designed, whereas outside the boundary are events that cannot be controlled by the system.
+**Initial state: the system shows the result of the game**
 
-Here we use the same method to analyze other use cases. For concision purpose, system behaviors that have been analyzed before will be neglected.
+| Operator | System |
+| --- | --- | 
+| An adult is using the toilet | Interactive urinal device |
+| The adult male continues occupying the toilet after finish using it | |
+| | The system detects that the same person occupying the toilet |
+| | The system displays displays a message that suggests the adult male should leave |
 
-# `table to be added`
+**End state: the system is idle and displays ad** 
 
-If new information appears during the analysis, it should be added in the background matrix table.
+If new information appears during the analysis, it should be added in the background matrix table. For our case, it remains the same. 
 
 ### iv. Summarize functional requirements from use cases	
 
-Based on the analysis, function requirements of the system are listed in the table below
+Based on the analysis, system function requirements are listed below
 
-# 'table to be added'
+* The device can display ad when idling
+* The device can receive the ad to be displayed
+* The device can detect approaching human being
+* The device can display game instructions
+* The device can detect the sound of human being
+* The device can count down to start the game
+* The device can detect fluid
+* The device can interact with the user based on the pressure and direction of the fluid
+* The device can calculate and display the result of the game
+* The device can display the message to suggest that the user shall finish using the toilet as soon as possible
 
 ### v. Repeat for secondary use cases
 
-Besides major use cases, minor use cases, such as the system is being overused, or malfunctioning shall be analyzed and added in the table.
+We have analyzed primary use cases. Secondary use cases, such as the system is overused or malfunctioning shall be analyzed and added in the table.
 
 # `table to be added`
+
+| Use case | Priority |
+| --- | --- |
+| Primary use case | |
+| An adult male plays the game | High |
+| A technician installs the device on the toilet | Low |
+| A cleaner cleans the toilet | Low |
+| A shopping mall staff displays advertisements | Medium |
+| When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible | High |
+| A technician fixes the device | Medium |
+| Secondary use case | |
+| The system switches to a power saving mode during night | High |
+| The system can wake up automatic in the morning | High |
+
 
 ### vi. Finalize requirements	
 
