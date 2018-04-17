@@ -374,8 +374,6 @@ Based on the analysis, system function requirements are listed below
 
 We have analyzed primary use cases. Secondary use cases, such as the system is overused or malfunctioning shall be analyzed and added in the table.
 
-# `table to be added`
-
 | Use case | Priority |
 | --- | --- |
 | Primary use case | |
@@ -387,14 +385,30 @@ We have analyzed primary use cases. Secondary use cases, such as the system is o
 | A technician fixes the device | Medium |
 | Secondary use case | |
 | The system switches to a power saving mode during night | High |
-| The system can wake up automatic in the morning | High |
-
+| The system can wake up automatically in the morning | High |
 
 ### vi. Finalize requirements	
 
 Based on the analysis of major and minor use cases, function requirements of the system are listed in the table below
 
-# `table to be added`
+| No. | Requirements | Function name |
+| --- | --- |
+| OR1 | The device can display ad when idling | Ad display |
+| OR2 | The device can receive the ad to be displayed | Message receiving |
+| OR3 | The device can detect approaching human being | Body detection |
+| OR4 | The device can display game instructions | Instruction display |
+| OR5 | The device can detect the sound of human being | Sound detection |
+| OR6 | The device can count down to start the game | Counting Down |
+| OR7 | The device can detect fluid | Fluid detection |
+| OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
+| OR9 | The device can calculate and display the result of the game | Result display |
+| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
+| OR11 | The system switches to a power saving mode during night | Power saving mode |
+| OR12 | The system can wake up automatically in the morning | Automatically waking up |
+
+
+
+
 
 # 2. Measurement the need and set targets	
 
