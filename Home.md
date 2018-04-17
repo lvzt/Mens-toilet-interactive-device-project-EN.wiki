@@ -392,7 +392,7 @@ We have analyzed primary use cases. Secondary use cases, such as the system is o
 Based on the analysis of major and minor use cases, function requirements of the system are listed in the table below
 
 | No. | Requirements | Function name |
-| --- | --- |
+| --- | --- | --- |
 | OR1 | The device can display ad when idling | Ad display |
 | OR2 | The device can receive the ad to be displayed | Message receiving |
 | OR3 | The device can detect approaching human being | Body detection |
