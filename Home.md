@@ -406,20 +406,19 @@ Based on the analysis of major and minor use cases, function requirements of the
 | OR11 | The system switches to a power saving mode during night | Power saving mode |
 | OR12 | The system can wake up automatically in the morning | Automatically waking up |
 
-
-
-
-
 # 2. Measurement the need and set targets	
 
-Now is the time to analyze the collected information, such as customer's feedback.
-* Measure the possibility that the product satisfies the requirements
-* Measure the importance of each requirements for the customer
-* Set targets for the product, technically design the product to make it more competitive than similar products on the market
+In this stage, based on the previous analysis, such as customer's feedback, we need to
+* measure how well the product satisfying the requirements
+* measure the importance of each requirement for the customer
+* set technical targets for the product, which can make it more competitive than similar products in the market
 
 ## a) Measure the need	
 
-Effectiveness measurements may provide insights for testing the viability of the designed product. In real practice, quantifying customer's requirements, sorting them in order according to their priorities, or developing measurement graph are useful methods for evaluating how much the product will satisfy customers. 
+Measure of effectiveness 
+
+
+ may provide insights for testing the viability of the designed product. In real practice, quantifying customer's requirements, sorting them in order according to their priorities, or developing measurement graph are useful methods for evaluating how much the product will satisfy customers. 
 
 ### i. Determine measure of effectiveness	
 
