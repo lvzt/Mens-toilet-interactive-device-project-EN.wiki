@@ -415,26 +415,29 @@ In this stage, based on the previous analysis, such as customer's feedback, we n
 
 ## a) Measure the need	
 
-Measure of effectiveness 
-
-
- may provide insights for testing the viability of the designed product. In real practice, quantifying customer's requirements, sorting them in order according to their priorities, or developing measurement graph are useful methods for evaluating how much the product will satisfy customers. 
+Measure of effectiveness is to evaluate how much the product satisfies the targets. In practice, methods can be used for the evaluation are quantifying customer's requirements, sorting them in order according to their priorities, and developing measurement graph.
 
 ### i. Determine measure of effectiveness	
 
-As quantitatively measure the effectiveness is not easy, we use Goal-Question-Metric (GQM) method for collecting the data.
+There are many ways to collect data, such as costumer survey. But quantitatively measure the effectiveness is not easy, we use Goal-Question-Metric (GQM) method for gathering the information.
 
 ### ii. Apply the Goal-Question-Metric method
 
 #### 1. Identify the goals of the measurement	
 
-To identify the goals of the measurement, the first step is to decompose the requirements according to
-* The project or procedure to be measured
-* The goal of the measurement, including understanding, control, study, improvement
-* The perspective of the measurement
-* The context of the measurement
+To identify the goals of the measurement, we need to work out the following subjects
+* the project or procedure to be measured
+* the goal of the measurement, such as to understand, control, design or improve
+* the perspective of the measurement
+* the context of the measurement
 
-Based on the method described above, we obtain the table below,
+Based on the feedback of customers, the goals for our gaming device are summarized as follows
+* how much modification should be done to the existing toilet
+
+
+
+
+
 
 # `table to be added`
 
