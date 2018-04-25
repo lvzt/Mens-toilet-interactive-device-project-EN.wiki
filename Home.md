@@ -427,19 +427,37 @@ There are many ways to collect data, such as costumer survey. But quantitatively
 
 To identify the goals of the measurement, we need to work out the following subjects
 * the project or procedure to be measured
-* the goal of the measurement, such as to understand, control, design or improve
+* the goal of the measurement, such as to understand, control, design or improve 
+* the measurement quality of the project or procedure
 * the perspective of the measurement
 * the context of the measurement
 
 Based on the feedback of customers, the goals for our gaming device are summarized as follows
-* how much modification should be done to the existing toilet
+* the modification to the existing toilet shall not be very large
+* the device shall be sensitive
+* the game shall be interesting 
+* the device shall be waterproof
+* it shall be easy to clean the device
+* the device shall display the message to suggest that the user shall finish using the toilet as soon as possible 
+* the device shall be able to switch to power saving mode and wake up automatically
+* it shall be easy to maintain the device
+
+Finally, we get the table below
+
+| | Analysis (the project or procedure to be measured) | the goal of the measurement (understand, control, design or improve) | Is related to (Measure the quality of the product) | Perspective (the personal to evaluate the quality or measure the goals) | Context |
+| --- | --- | --- | --- | --- | --- |
+| the modification to the existing toilet | the interactive urinal device | control | structure | installation personal | men's toilet |
+| the device shall be sensitive | the interactive urinal device | design | sensitivity | user (adult male) | men's toilet |
+| the game shall be interesting  | the interactive urinal device | design | interest | user (adult male) | men's toilet |
+| the device shall be waterproof | the interactive urinal device | control | waterproof | installation personal | men's toilet |
+| it shall be easy to clean the device | the interactive urinal device | control | cleaning | cleaner | men's toilet |
+| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | control | usage rate | user (adult male) | men's toilet |
+| the device shall be able to switch to power saving mode and wake up automatically | the interactive urinal device | design | power saving | customer | men's toilet |
+| it shall be easy to maintain the device | the interactive urinal device | design | structure | customer | men's toilet |
 
 
 
 
-
-
-# `table to be added`
 
 #### 2. Refine the goals with questions	
 
