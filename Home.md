@@ -455,15 +455,25 @@ Finally, we get the table below
 | the device shall be able to switch to power saving mode and wake up automatically | the interactive urinal device | design | power saving | customer | men's toilet |
 | it shall be easy to maintain the device | the interactive urinal device | design | structure | customer | men's toilet |
 
-
-
-
-
 #### 2. Refine the goals with questions	
 
-This step will be helpful for specifying the requirements. The result after the refinement is presented in the table below,
+Here we interpret the targets into specific questions. In this way it's very helpful to get a feeling on the mission to be accomplished. 
 
-# `table to be added`
+| Targets | Questions |
+| --- | --- |
+| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How many holes to be drilled? <br /> How big is the area affected? |
+| the device shall be sensitive | When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? |
+| the game shall be interesting | Does the user enjoy the game? <br /> Does he want to play it again? |
+| the device shall be waterproof | How long can the device stay in the water while functioning? |
+| it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? |
+| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupy the toilet? |
+| the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? |
+| it shall be easy to maintain the device | How long it takes to fix the device? |
+
+
+
+
+
 
 #### 3. Specify the metrics	
 
