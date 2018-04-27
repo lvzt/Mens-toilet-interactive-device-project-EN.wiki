@@ -461,8 +461,8 @@ Here we interpret the targets into specific questions. In this way it's very hel
 
 | Targets | Questions |
 | --- | --- |
-| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How many holes to be drilled? <br /> How big is the area affected? |
-| the device shall be sensitive | When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? |
+| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How many holes to be drilled? <br /> How big is the affected area? |
+| the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? |
 | the game shall be interesting | Does the user enjoy the game? <br /> Does he want to play it again? |
 | the device shall be waterproof | How long can the device stay in the water while functioning? |
 | it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? |
@@ -470,16 +470,17 @@ Here we interpret the targets into specific questions. In this way it's very hel
 | the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? |
 | it shall be easy to maintain the device | How long it takes to fix the device? |
 
-
-
-
-
-
 #### 3. Specify the metrics	
 
-Now is time to answer the above mentioned questions. Based on the quality of the information and the efforts required for collecting the data, we get two kinds of metrics, the ideal metrics and the practical metrics. The ideal metrics are the results from directly answering the questions based on the collected data. When that is not possible (due to time, cost, or other issues), practical metrics can be applied. (The results are presented in the table below,
+Considering the trade off between the quality of the information and the required efforts for collecting the data, we have two kinds of metrics for the above questions, the ideal metrics and the practical metrics. The ideal metrics are the results from directly answering the questions based on the collected data. When that is not possible (due to time, cost, or other issues), practical metrics can be applied. Due to the cost, time and viability, sometimes we use rough metrics. 
 
-# `table to be added`) (redundant)
+| Targets | Questions | Ideal metrics | Rough metrics | 
+| --- | --- | --- |
+| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet |
+| the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | |
+
+
+
 
 #### 4. Develop Data collection methods	
 
