@@ -466,7 +466,7 @@ Here we interpret the targets into specific questions. In this way it's very hel
 | the game shall be interesting | Does the user enjoy the game? <br /> Does he want to play it again? |
 | the device shall be waterproof | How long can the device stay in the water while functioning? |
 | it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? |
-| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupy the toilet? |
+| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupies the toilet? |
 | the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? |
 | it shall be easy to maintain the device | How long it takes to fix the device? |
 
@@ -475,16 +475,25 @@ Here we interpret the targets into specific questions. In this way it's very hel
 Considering the trade off between the quality of the information and the required efforts for collecting the data, we have two kinds of metrics for the above questions, the ideal metrics and the practical metrics. The ideal metrics are the results from directly answering the questions based on the collected data. When that is not possible (due to time, cost, or other issues), practical metrics can be applied. Due to the cost, time and viability, sometimes we use rough metrics. 
 
 | Targets | Questions | Ideal metrics | Rough metrics | 
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet |
 | the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | |
-
-
-
+| the game shall be interesting | Does the user want to play it again? | The times a user plays the game | The average times 3-5 users play the game |
+| the device shall be waterproof | How long can the device stay in the water while functioning? | The time the device can stay in water while functioning | |
+| it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? | The time it takes to clean the device <br /> The amount of cleaning agents that may damage the device | |
+| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupies the toilet? | The average time a user occupies the toilet during a day | The average time of 3-5 users occupy the toilet |
+| the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? | The time the device switches to power saving mode <br /> The time the device wakes up | |
+| it shall be easy to maintain the device | How long it takes to fix the device? | The time it takes to fix the device | The time it take to fix mechanical failures <br /> The time it takes to fix electronic failures |
 
 #### 4. Develop Data collection methods	
 
-The last step is to develop data collection methods. While general questions can be answered through customer survey, sometimes it might be difficult to collect the data in real practice. Therefore extra efforts on studying the context may be required. The results from different study trip can be presented in a data collection table. 
+According to the target-question-metric method, the last step is to develop data collection methods. If it is difficult to collect data, we might consider repeat the previous step and redesign the rough metrics. There are two ways to collect date: costumer survey, for general question, and data collection table, for 
+
+
+
+
+
+While general questions can be answered through customer survey, sometimes it might be difficult to collect the data in real practice. Therefore extra efforts on studying the context may be required. The results from different study trip can be presented in a data collection table. 
 
 Following the above mentioned steps, a table as presented below can be obtained,
 
