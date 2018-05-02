@@ -487,25 +487,37 @@ Considering the trade off between the quality of the information and the require
 
 #### 4. Develop Data collection methods	
 
-According to the target-question-metric method, the last step is to develop data collection methods. If it is difficult to collect data, we might consider repeat the previous step and redesign the rough metrics. There are two ways to collect date: costumer survey, for general question, and data collection table, for 
+According to the target-question-metric method, the last step is to develop data collection methods. If it is difficult to collect data, we might consider repeat the previous step and redesign the rough metrics. There are two ways to collect date: for general questions we use costumer survey; and for data requires repeatedly observation, we use the data collection table.
 
+| Targets | Questions | Ideal metrics | Rough metrics | Data collection method |
+| --- | --- | --- | --- | --- |
+| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet | Estimated from the design <br /> Estimated from the design <br /> Estimated from the design |
+| the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | | Customer survey <br /> Customer survey <br /> Customer survey |
+| the game shall be interesting | Does the user want to play it again? | The times a user plays the game | The average times 3-5 users play the game | | Customer survey |
+| the device shall be waterproof | How long can the device stay in the water while functioning? | The time the device can stay in water while functioning | | Data collection table |
+| it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? | The time it takes to clean the device <br /> The amount of cleaning agents that may damage the device | | Customer survey <br /> Estimated from the design |
+| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupies the toilet? | The average time a user occupies the toilet during a day | The average time of 3-5 users occupy the toilet | Data collection table |
+| the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? | The time the device switches to power saving mode <br /> The time the device wakes up | | Customer survey <br /> Customer survey |
+| it shall be easy to maintain the device | How long it takes to fix the device? | The time it takes to fix the device | The time it take to fix mechanical failures <br /> The time it takes to fix electronic failures | Estimated from the design <br /> Estimated from the design |
 
+When testing the waterproofness of the device, data collected at different time may be listed in the data collection table below,
 
-
-
-While general questions can be answered through customer survey, sometimes it might be difficult to collect the data in real practice. Therefore extra efforts on studying the context may be required. The results from different study trip can be presented in a data collection table. 
-
-Following the above mentioned steps, a table as presented below can be obtained,
-
-# `table to be added`
-
-When testing the waterproofness of the device, data collected at different time may be listed in the data collection table showed below,
-
-# `table to be added`
+* Product name:
+* Observer's name:
+* Time: from _ till _
+* Location: 
+| No. | Time | Result | Remark |
+| --- | --- | --- | --- |
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
 
 ### iii. Weigh the product objectives	
 
-Now it's time to figure out which properties are the most important for customers. As we haven't developed a specific design of the product yet, only a rough estimation can be provided at the moment. When sorting out the product objectives based on their priorities, following issues need to be concerned,
+Now it's time to figure out which properties are the most important for customers. As we haven't developed a specific design of the product yet, only the qualitative analysis can be provided at the moment, while the quantitative analysis will be conducted later. When sorting out the product objectives based on their priorities, following issues need to be concerned,
+
+
+
 * Is it useful to sort out the product objectives based on their priorities? Is it possible to reach the final decision if results based on quantitative analysis are available?
 * Who will perform the sorting? Base on the perspective of which group? The owner? The customer? The user?
 * Some of the comparisons are contradictory. Is it necessary to perform comparison based on safety and cost-effectiveness?
