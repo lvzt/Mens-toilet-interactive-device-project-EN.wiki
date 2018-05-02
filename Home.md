@@ -506,6 +506,7 @@ When testing the waterproofness of the device, data collected at different time 
 * Observer's name:
 * Time: from _ till _
 * Location: 
+
 | No. | Time | Result | Remark |
 | --- | --- | --- | --- |
 | 1 | | | |
