@@ -517,18 +517,22 @@ When testing the waterproofness of the device, data collected at different time 
 
 Now it's time to figure out which properties are the most important for customers. As we haven't developed a specific design of the product yet, only the qualitative analysis can be provided at the moment, while the quantitative analysis will be conducted later. When sorting out the product objectives based on their priorities, following issues need to be concerned,
 
-
-
 * Is it useful to sort out the product objectives based on their priorities? Is it possible to reach the final decision if results based on quantitative analysis are available?
 * Who will perform the sorting? Base on the perspective of which group? The owner? The customer? The user?
 * Some of the comparisons are contradictory. Is it necessary to perform comparison based on safety and cost-effectiveness?
-* How accurate does the survey reflect the preferences of the respondents? Do the preferences of the respondents correspond to the product objectives developed by the team? 
+* How accurate does the survey reflect the preferences of the respondents? Are the preferences of the respondents in accordance to the product objectives developed by the team? 
 
-Here the procedure takes four steps: 
+The procedure consist of four steps: 
 1. Sort the product objectives to different categories according to their similarities
 
-# `table to be added`
 For our project, there is no similarity between different product objectives, therefore each goal takes its own category
+
+| Modification to the existing structure | Sensitivity | Fun | Waterproof | Easy to clean | Alert message | Power saving | Easy to maintain |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 
+
+
+
 
 2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the property
 3. Multiply the priority with the weighing factor
