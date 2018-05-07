@@ -528,16 +528,25 @@ The procedure consist of four steps:
 For our project, there is no similarity between different product objectives, therefore each goal takes its own category
 
 | Modification to the existing structure | Sensitivity | Fun | Waterproof | Easy to clean | Alert message | Power saving | Easy to maintain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | The degree of modification to the existing structure | The device is sensitive and may respond to instructions promptly | The game is fun to play | The device is waterproof | The device is easy to clean | The device may display message to suggest that the user shall finish using the toilet as soon as possible | The device can switch to power-saving mode and wake up automatically | The device is easy to maintain |
 
 2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the product objective
 
 | 1 | Modification to the existing structure | Sensitivity | Fun | Waterproof | Easy to clean | Alert message | Power saving | Easy to maintain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | 0.15 | 0.25 | 0.1 | 0.2 | 0.1 | 0.1 | 0.05 | 0.05 |
 
-| 2 | The area of modification to the existing structure | The effort to modify the structure | 
+| 2 | The area of modification to the existing structure | The effort to modify the structure | Pregame sensitivity | During the game sensitivity | Postgame sensitivity | Game is fun to play | Waterproof | The time it takes to clean the device | The robustness of the device against cleaning agents | Display alert message when game is over | Switch to power saving mode during the night automatically | Wake up during the day automatically | Easy to maintain |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
+| | | | | | | | | | | | | | |
 
 
 
