@@ -537,8 +537,8 @@ For our project, there is no similarity between different product objectives, th
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | 0.15 | 0.25 | 0.1 | 0.2 | 0.1 | 0.1 | 0.05 | 0.05 |
 
-| 2 | The area of modification to the existing structure | The effort to modify the structure | Pregame sensitivity | During the game sensitivity | Postgame sensitivity | Game is fun to play | Waterproof | The time it takes to clean the device | The robustness of the device against cleaning agents | Display alert message when game is over | Switch to power saving mode during the night automatically | Wake up during the day automatically | Easy to maintain |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | The area of modification to the existing structure | The effort required to modify the structure | Pregame sensitivity | During the game sensitivity | Postgame sensitivity | Game is fun to play | Waterproof | The time it takes to clean the device | The robustness of the device against cleaning agents | Display alert message when the game is over | Switch to power saving mode during the night automatically | Wake up during the day automatically | Easy to maintain |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | 0.333 | 0.667 | | | | | | | | | | | |
 | | | | 0.3 | 0.4 | 0.3 | | | | | | | | |
 | | | | | | | 1 | | | | | | | |
@@ -549,8 +549,23 @@ For our project, there is no similarity between different product objectives, th
 | | | | | | | | | | | | | | 1 |
 | 3 | 0.15*0.333=0.05 | 0.15*0.667=0.1 | 0.25*0.3=0.075 | 0.25*0.4=0.1 | 0.25*0.3=0.075 | 0.1*1=0.1 | 0.2*1=0.2 | 0.1*0.6=0.06 | 0.1*0.4=0.04 | 0.1*1=0.1 | 0.05*0.5=0.025 | 0.05*0.5=0.025 | 0.05*1=0.05 |
 
+The sorted product targets are
 
-
+| Product target | Priority | Level |
+| --- | --- | --- |
+| Waterproof | 0.2 | 1 |
+| The effort required to modify the structure | 0.1 | 2 |
+| During the game sensitivity | 0.1 | 2 |
+| It's fun to play the game | 0.1 | 2 | 
+| Display alert message when the game is over | 0.1 | 2 | 
+| Pregame sensitivity | 0.075 | 6 | 
+| Postgame sensitivity | 0.075 | 6 |
+| The time it takes to clean the device | 0.06 | 8 | 
+| The area of modification to the existing structure | 0.05 | 9 |
+| Easy to maintain | 0.05 | 9 |
+| The robustness of the device against cleaning agents | 0.04 | 11 |
+| Switch to power saving mode during the night automatically | 0.025 | 12 |
+| Wake up during the day automatically | 0.025 | 12 |
 
 
 
