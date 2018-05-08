@@ -593,6 +593,7 @@ In the table below an evaluation of the three products are presented
 Evaluation of the three products (1-5, higher score represents better performance)
 
 | | SEGA | India | London |
+| --- | --- | --- | --- |
 | Appearance | 4 | 2 | 4 |
 | Touch control | 3 | 5 | 4 |
 | Game | 3 | 2 | 4 |
