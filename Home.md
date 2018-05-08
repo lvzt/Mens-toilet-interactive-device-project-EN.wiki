@@ -524,6 +524,9 @@ Now it's time to figure out which properties are the most important for customer
 
 The procedure consist of four steps: 
 1. Sort the product objectives to different categories according to their similarities
+2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the product objective
+3. Multiply the priority with the weighing factor
+4. Sort the result according to descending order
 
 For our project, there is no similarity between different product objectives, therefore each goal takes its own category
 
@@ -531,7 +534,6 @@ For our project, there is no similarity between different product objectives, th
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | The degree of modification to the existing structure | The device is sensitive and may respond to instructions promptly | The game is fun to play | The device is waterproof | The device is easy to clean | The device may display message to suggest that the user shall finish using the toilet as soon as possible | The device can switch to power-saving mode and wake up automatically | The device is easy to maintain |
 
-2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the product objective
 
 | 1 | Modification to the existing structure | Sensitivity | Fun | Waterproof | Easy to clean | Alert message | Power saving | Easy to maintain |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,31 +569,43 @@ The sorted product targets are
 | Switch to power saving mode during the night automatically | 0.025 | 12 |
 | Wake up during the day automatically | 0.025 | 12 |
 
-
-
-
-
-3. Multiply the priority with the weighing factor
-
-# `table to be added`
-
-4. Sort the result according to descending order
-
-# `table to be added`
-
 The pie chart of the results
 
 # `pic to be added`
 
 ### iv. Benchmark competition on measures of effectiveness	
 
-Now is time to compare with the existing product on the market. The product developed by SEGA, by companies in India and London are displayed,
+Next we study the existing product in the market. The product developed by SEGA, by companies in India and London are displayed,
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/three%20product.jpg)
 
 In the table below an evaluation of the three products are presented
 
-# `3 tables to be added`
+| | SEGA | India | London |
+| --- | --- | --- | --- |
+| Price | Hardware 140,000 Yen <br /> Sotware 10,000 Yen | Unknown | Unknown |
+| Recommended user age | Older than 10 years | Adult | Adult |
+| Material | Ceramic | Ceramic | Ceramic | 
+| Touch control | Single point | Half urinal | Multiple points |
+| Game | 2D games | Unknown | 2D and 3D games | 
+| Date of the report released | Oct 2011 | Jan 2014 | Nov 2011 |
+
+Evaluation of the three products (1-5, higher score represents better performance)
+
+| | SEGA | India | London |
+| Appearance | 4 | 2 | 4 |
+| Touch control | 3 | 5 | 4 |
+| Game | 3 | 2 | 4 |
+| Modification to the existing structure | 4 | 2 | 3 |
+| Price | 4 | 3 | 2 |
+
+Displayed in chart
+
+# `pic to be added`
+
+
+
+
 
 ## b) Translate to technical requirements	
 
