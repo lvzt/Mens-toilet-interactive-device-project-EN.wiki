@@ -604,31 +604,37 @@ Displayed in chart
 
 # `pic to be added`
 
-
-
-
-
 ## b) Translate to technical requirements	
 
-The next step is to translate the product objectives to technical designs and measure the technical requirements. As there might be a mismatch between customer's anticipation and technical design, extensive communication is necessary. 
+The next step is to translate the product objectives to engineering characteristics, and set norms to evaluate those characteristics. As there might be mismatches between the perspective of customers and engineers, extensive communication is more than important. 
 
 ### i. The house of quality	
 
-One effective tool for assisting the communication is the house of quality, which is a form of a matrix for determining the relation between the customer's anticipation and the technical design. This matrix reveals all the questions that worth discussing between designers and engineers.
+One way to facilitate effective communication is use the house of quality. It is a matrix which determines the relation between customer's anticipations and engineering characteristics. This matrix reveals all the questions that worth to be discussed by designers and engineers.
 
 # `matrix to be added`
 
-The aim of using house of quality is to present all the related information in a clear way, rather than establish goals or making decisions. It is constructed through the following steps:
-1. Sort out the requirements of customers
-2. Weigh the product objectives from customers perspective
+
+The aim of using house of quality is to determine target technical performance measure rather than set targets or make decisions. The goal is to make sure that the product objectives matches customer anticipations. 
+
+It is constructed through the following steps:
+1. Identify and classify the product objectives
+2. Sort out the product objectives based on customer requirements
+3. Weigh the product objectives from customers perspective
 3. Benchmark competition on measures of effectiveness
 4. Identify engineering characteristics	
 5. Map engineering characteristics to customer attributes	
 6. Document engineering interrelationships	
-7. Identify units of measure and benchmark competitions	
-8. Determine target technical performance measure	
+7. Identify units of measure, cost, difficulties and other engineering characteristics
+8. Benchmark competitions on engineering characteristics
+9. Determine target technical performance measure	
 
 As the first three steps have been done, we will continue with the fourth step.
+
+
+
+
+
 
 #### 1. Identify engineering characteristics	
 
