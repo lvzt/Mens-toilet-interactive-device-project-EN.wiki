@@ -619,8 +619,7 @@ The aim of using house of quality is to determine target technical performance m
 
 It is constructed through the following steps:
 1. Identify and classify the product objectives
-2. Sort out the product objectives based on customer requirements
-3. Weigh the product objectives from customers perspective
+2. Weigh the product objectives from customers perspective
 3. Benchmark competition on measures of effectiveness
 4. Identify engineering characteristics	
 5. Map engineering characteristics to customer attributes	
