@@ -614,7 +614,6 @@ One way to facilitate effective communication is use the house of quality. It is
 
 # `matrix to be added`
 
-
 The aim of using house of quality is to determine target technical performance measure rather than set targets or make decisions. The goal is to make sure that the product objectives matches customer anticipations. 
 
 It is constructed through the following steps:
@@ -630,14 +629,15 @@ It is constructed through the following steps:
 
 As the first three steps have been done, we will continue with the fourth step.
 
-
-
-
-
-
 #### 1. Identify engineering characteristics	
 
-This step requires the performer to have engineer knowledge. It's also important that designers and engineers communicate extensively. For our project the identified engineering characteristics are
+The purpose of identifying engineering characteristics is to figure out measurable product attributes, which are directly related to customer attributes. This step requires some engineering knowledge. It's important that designers and engineers communicate extensively.
+
+For our project, the identified characteristics are,
+
+
+
+
 
 * The choices waterproof materials and the related technology to process them.
 * The choices of detectors
