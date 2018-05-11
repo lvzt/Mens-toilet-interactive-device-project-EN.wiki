@@ -635,25 +635,27 @@ The purpose of identifying engineering characteristics is to figure out measurab
 
 For our project, the identified characteristics are,
 
-
-
-
-
-* The choices waterproof materials and the related technology to process them.
-* The choices of detectors
-* The effective area of the detector
-* The amount of detectors required
-* The maximum volume of the sound system
-* The waiting time for starting the game
-* The time waiting for the result of the game
-* The maximum time the same player can use the device
-* The maximum times the same player can play the game
-* The integration of all the units of the device
-* The set time for automatically shut down/turn on the device
+* The choices of waterproof materials and the related techniques to process them
+* The choices of materials around the region of detectors
+* The effective area of the detectors
+* The maximum amount of detectors required
+* The maximum sound volume required for activating the device
+* The maximum time it takes for starting the game
+* The time it takes to display the result of the game
+* The time between displaying the result of the game and displaying the alarm message to indicate the user should leave
+* The times a player willing to play the same game
+* The integration of all the components of the device
+* The time for automatically switching off and turning on the device
 
 #### 2. Map engineering characteristics to customer attributes	
 
-Here we created a table. The columns are the identified engineering characteristics, the rows are the customer attributes. Here we can clearly see how the engineering characteristics influence the customer attributes. If for engineering characteristics there is no influence on the customer attributes, then the engineering characteristics should not be listed in the table.
+Below is the house of quality. The columns are the identified engineering characteristics, the rows are the customer attributes. Here we can clearly see how the engineering characteristics influence the customer attributes. If a engineering characteristic has no influence on customer attributes, it should not be listed in the table.
+
+| | | | Waterproof materials and the related techniques to process them | The effective area of the detectors | The maximum amount of detectors required | The maximum sound volume required for activating the device | The maximum time it takes for starting the game | The time it takes to display the result of the game | The times a player willing to play the same game | The choices of materials around the region of detectors | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave | The integration of all the components of the device | The time for automatically switching off and turning on the device |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | &#x2191; | &#x2191; | &#x2191; | 
+
+
 
 # `table to be added`
 
