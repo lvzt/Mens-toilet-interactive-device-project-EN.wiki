@@ -668,13 +668,13 @@ Below is the house of quality. The columns are the identified engineering charac
 | Power saving | Switch off during the night | 0.025 | | | | | | | | | | | &#x2713;&#x2713; |
 | | Turn on during the day | 0.025 | | | | | | | | | | | &#x2713;&#x2713; |
 
-&#x2713;&#x2713; represent 
+&#x2713;&#x2713; stands for strong relevance; &#x2713; stands for relevance; X stands for weak relevance; XX stands for no relevance; &#x2191; stands for ascend; &#x2193; stands for descend. 
+
+For example, the more detectors are implemented, the larger the effective area, hence the higher the sensitivity of the device. However, this requires an additional work for modifying the existing structure. It is more difficult to manufacture, reduces the waterproofness and requires more effort for cleaning after installed in the toilet.
 
 
 
-# `table to be added`
 
-For example, the more detectors are implemented, the larger the effective area, hence the higher the sensitivity of the device. However, this requires an additional work for modifying the existing structure. It is more difficult to manufacture, reduce the waterproofness and requires more effort for cleaning after installed in the toilet.
 
 #### 3. Document engineering interrelationships	
 
@@ -873,7 +873,7 @@ As we have many different solutions for the final design, we are in the selectio
 
 # `table to be added`
 
-From the analysis we conclude that, the performance of ultrasonic and infrared detectors are comparable; flat multi-points detector is better in the following aspects: waterproof, ease of manufacture, ease of cleaning, robustness, but is less sensitive and less easy to maintain comparing to the ball shape detector; over all liquid pressure sensor are better than liquid speed detector and liquid volume detector; mini PC is better to maintain comparing to Arduino + PC; games designed by using Unity3D has a better quality, but usually they require more resource and hence less sensitive, therefore C# or Python will be selected in this stage. 
+From the analysis we conclude that, the performance of ultrasonic and infrared detectors are comparable; flat multiple-points detector is better in the following aspects: waterproof, ease of manufacture, ease of cleaning, robustness, but is less sensitive and less easy to maintain comparing to the ball shape detector; over all liquid pressure sensor are better than liquid speed detector and liquid volume detector; mini PC is better to maintain comparing to Arduino + PC; games designed by using Unity3D has a better quality, but usually they require more resource and hence less sensitive, therefore C# or Python will be selected in this stage. 
 
 ### iv. Rate alternatives	
 
