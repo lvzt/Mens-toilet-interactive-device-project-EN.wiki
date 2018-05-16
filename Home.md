@@ -651,7 +651,7 @@ For our project, the identified characteristics are,
 
 Below is the house of quality. The columns are the identified engineering characteristics, the rows are the customer attributes. Here we can clearly see how the engineering characteristics influence the customer attributes. If a engineering characteristic has no influence on customer attributes, it should not be listed in the table.
 
-| | | | Waterproof materials and the related techniques to process them | The effective area of the detectors | The maximum amount of detectors required | The maximum sound volume required for activating the device | The maximum time it takes for starting the game | The time it takes to display the result of the game | The times a player willing to play the same game | The choices of materials around the region of detectors | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave | The integration of all the components of the device | The time for automatically switching off and turning on the device |
+| | | | Waterproof materials and the related processing techniques | The effective area of the detectors | The maximum amount of detectors required | The maximum sound volume required for activating the device | The maximum time it takes for starting the game | The time it takes to display the result of the game | The times a player willing to play the same game | The choices of materials around the region of detectors | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave | The integration of all the components of the device | The time for automatically switching off and turning on the device |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | | &#x2191; | &#x2191; | &#x2191; | &#x2193; | &#x2193; | &#x2193; | &#x2191; | &#x2191; | &#x2193; | &#x2191; | &#x2191; |
 | Modification to the existing structure | Modification to the existing structure | 0.05 | XX | XX | XX | | | | | | | &#x2713;&#x2713; | |
@@ -672,13 +672,23 @@ Below is the house of quality. The columns are the identified engineering charac
 
 For example, the more detectors are implemented, the larger the effective area, hence the higher the sensitivity of the device. However, this requires an additional work for modifying the existing structure. It is more difficult to manufacture, reduces the waterproofness and requires more effort for cleaning after installed in the toilet.
 
-
-
-
-
 #### 3. Document engineering interrelationships	
 
 As the engineering characteristics may influence each other as well, we present their relationships in the table below,
+
+
+
+
+| | | | | | | | | | | | Waterproof material and related processing techniques |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| &#x2713;&#x2713; | | | | | | | | | | | The effective area of the detectors |
+| &#x2713;&#x2713; | &#x2713;&#x2713; | | | | | | | | | | The maximum amount of detectors required |
+| | | | | | | | | | | | The maximum sound volume required for activating the device |
+| | | | XX | | | | | | | | The maximum time it takes for starting the game |
+| | XX | &#x2713;&#x2713; | | | | | | | | | The time it takes to display the result of the game |
+| | | &#x2713; | X | | | | | | | | 
+
+
 
 # table to be added
 
