@@ -693,13 +693,21 @@ As the engineering characteristics may influence each other as well, we present 
 
 &#x2713;&#x2713; stands for strong relevance; &#x2713; stands for relevance; X stands for weak relevance; XX stands for no relevance; &#x2191; stands for ascend; &#x2193; stands for descend. 
 
-
-
-For example, if the area for detection is increased, more detector are required in the device, the wait time will be reduced.
+For example, if the area for detection is increased, more detector can be installed, the waiting time can be reduced.
 
 #### 4. Identify units of measure and benchmark competitions	
 
-In the bottom of the house of quality, the detailed measures for products from different vendors are presented. It is worth to note that none of the three products is superior to the others in all measured features.
+In the bottom of the house of quality, detailed product measures from different vendors are presented. First we identify units of measure, then analyze the product from each competitor. It is worth noting that none of the three products is superior than the other two in all measured features. 
+
+| | | Waterproof material and related processing techniques | The effective area of the detectors | The maximum amount of detectors required | The maximum sound volume required for activating the device | The maximum time it takes for starting the game | The time it takes to display the result of the game | The times a player willing to play the same game | The choices of materials around the region of detectors | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave | The integration of all the components of the device | The time for automatically switching off and turning on the device |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | &#x2191; | &#x2191; | &#x2191; | &#x2193; | &#x2193; | &#x2193; | &#x2191; | &#x2191; | &#x2193; | &#x2191; | &#x2191; |
+| target measurement | Units of measure | mm<sup>2</sup> | mm<sup>2</sup> | Piece | dB | second | second | times | material | second | box | time |
+| | Sega | Unknown | 28.27 | 1 | None | Unknown | 0.1 | Unknown | Plastic | Unknown | Unknown | Unknown | 
+| | Indian | Unknown | 603.19 | 192 | None | Unknown | Unknown | Unknown | Plastic | Unknown | Unknown | Unknown | 
+| | London | Unknown | 51.41 | 3 | None | Unknown | 0.1 | Unknown | Metal | Unknown | Unknown | Unknown | 
+
+
 
 # `table to be added`
 
