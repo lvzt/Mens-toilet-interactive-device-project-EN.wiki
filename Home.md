@@ -707,17 +707,24 @@ In the bottom of the house of quality, detailed product measures from different 
 | | Indian | Unknown | 603.19 | 192 | None | Unknown | Unknown | Unknown | Plastic | Unknown | Unknown | Unknown | 
 | | London | Unknown | 51.41 | 3 | None | Unknown | 0.1 | Unknown | Metal | Unknown | Unknown | Unknown | 
 
-
-
-# `table to be added`
-
 #### 5. Determine target technical performance measure	
 
-Before determine target technical performance measure, it's necessary to add three rows in the bottom of the house of quality: technical viability, evaluated value, evaluated cost. Technical viability describes how difficult to realize a designed device feature, which is also related to the evaluated cost. Evaluated value shows how important is the designed feature for customers. This evaluation is achieved from the following analysis, 
+Before determining target technical performance measure, it's necessary to add three rows in the bottom of the house of quality: technical viability, evaluated value, evaluated cost. Technical viability is a subjective estimation of how difficult it is to realize the designed device features; Evaluated cost is also a subjective estimation, which is related to technical viability; Evaluated value represents how important are the designed features for customers. This evaluation is achieved from the following analysis, 
 
     Evaluated value = product objective X identification (√√) + product objective X identification (XX)
 
-After the analysis, target technical performance measure can be determined. With the assist of the house of quality, it's time for the team to discuss the final decisions. Note that the contents of the house of quality are interrelated in different dimensions, special attention should be paid not falling into endless discussions in a circle. The complete house of quality for our project is shown below
+After the analysis, target technical performance measure can be determined. Note that the house of quality is just a tool for collecting information. The final decisions should be made by the team after extensive discussions. Note that the contents of the house of quality are interrelated in different dimensions, special attention should be paid on not falling into endless iterated discussions. 
+
+# `table to be added`
+
+
+
+The complete house of quality for our project is shown below
+
+
+
+
+
 
 # `table to be added`
 
