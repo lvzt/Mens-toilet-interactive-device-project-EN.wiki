@@ -755,14 +755,25 @@ The complete house of quality for our project is shown below
 | Estimated cost (1-lowest, 5-highest) | | 5 | 3 | 3 | 2 | 4 | 4 | 3 | 4 | 2 | 2 | 1 | | |
 | Target | | 50 | 120 | 5 | 40 | 3 | 0.1 | 3 | Plastic | 8 | 3 | 7:00 AM <br /> 1:00 AM | | |
 
-
-
-
-# `table to be added`
-
 After analyzing the house of quality, the resulting primary requirements are listed in the table below
 
-# `table to be added`
+| | |
+| --- | --- |
+| OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
+| OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
+| OR15 | The maximum number of detectors should be at least 5 |
+| OR16 | The maximum sound volume required for activating the device should be at most 40dB |
+| OR17 | The maximum time it takes for starting the game should be no more than 3 seconds |
+| OR18 | The time it takes to display the result of the game should be at most 0.1 second | 
+| OR19 | The times a player willing to play the same game is 3 | 
+| OR20 | The material around the region of detectors should be plastic |
+| OR21 | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave should be 8 seconds |
+| OR22 | The integrated components of the device should be no more than 3 boxes |
+| OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
+
+
+
+
 
 ### ii. Collect and rationalize system-level requirements	
 
