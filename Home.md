@@ -771,17 +771,40 @@ After analyzing the house of quality, the resulting primary requirements are lis
 | OR22 | The integrated components of the device should be no more than 3 boxes |
 | OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
 
-
-
-
-
 ### ii. Collect and rationalize system-level requirements	
 
-Through the analysis of the use case, we get the functional requirements. Through the analysis of the house of quality, we get the primary requirements. Now is time to combine the two. Requirements that are duplicated, unclear or limits the design should be removed from the final list. The result is showing below
+Through the analysis of the use cases, we get the functional requirements. Through the analysis of the house of quality, we get the primary requirements. Now is time to combine the two. Requirements that are duplicated, unclear or limits the design should be removed from the final list. The result is presented below
 
-# `table to be added`
+| No. | Requirements | Function name |
+| --- | --- | --- |
+| OR1 | The device can display ad when idling | Ad display |
+| OR2 | The device can receive the ad to be displayed | Message receiving |
+| OR3 | The device can detect approaching human being | Body detection |
+| OR4 | The device can display game instructions | Instruction display |
+| OR5 | The device can detect the sound of human being | Sound detection |
+| OR6 | The device can count down to start the game | Counting Down |
+| OR7 | The device can detect fluid | Fluid detection |
+| OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
+| OR9 | The device can calculate and display the result of the game | Result display |
+| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
+| <s> OR11 </s> | <s> The system switches to a power saving mode during night | Power saving mode </s> |
+| <s> OR12 </s> | <s> The system can wake up automatically in the morning | Automatically waking up </s> |
+| OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
+| OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
+| OR15 | The maximum number of detectors should be at least 5 |
+| OR16 | The maximum sound volume required for activating the device should be at most 40dB |
+| OR17 | The maximum time it takes for starting the game should be no more than 3 seconds |
+| OR18 | The time it takes to display the result of the game should be at most 0.1 second | 
+| OR19 | The times a player willing to play the same game is 3 | 
+| <s> OR20 </s> | <s> The material around the region of detectors should be plastic </s> |
+| OR21 | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave should be 8 seconds |
+| OR22 | The integrated components of the device should be no more than 3 boxes |
+| OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
 
-Requirement 11, 12 and 23 are duplicated, requirement 20 limits the design, they are removed from the list.
+Requirement 11, 12 and 23 are duplicated, requirement 20 limits the design, therefore some of them are removed from the list.
+
+
+
 
 ## c) Identify the customer value proposition	
 
