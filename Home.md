@@ -727,9 +727,6 @@ After the analysis, target technical performance measure can be determined. Note
 | Estimated cost (1-lowest, 5-highest) | | 5 | 3 | 3 | 2 | 4 | 4 | 3 | 4 | 2 | 2 | 1 |
 | Target | | 50 | 120 | 5 | 40 | 3 | 0.1 | 3 | Plastic | 8 | 3 | 7:00 AM <br /> 1:00 AM | 
 
-
-
-
 The complete house of quality for our project is shown below
 
 | | | | | | | | | | | | | | | Waterproof material and related processing techniques |
@@ -775,20 +772,20 @@ After analyzing the house of quality, the resulting primary requirements are lis
 
 Through the analysis of the use cases, we get the functional requirements. Through the analysis of the house of quality, we get the primary requirements. Now is time to combine the two. Requirements that are duplicated, unclear or limits the design should be removed from the final list. The result is presented below
 
-| No. | Requirements | Function name |
-| --- | --- | --- |
-| OR1 | The device can display ad when idling | Ad display |
-| OR2 | The device can receive the ad to be displayed | Message receiving |
-| OR3 | The device can detect approaching human being | Body detection |
-| OR4 | The device can display game instructions | Instruction display |
-| OR5 | The device can detect the sound of human being | Sound detection |
-| OR6 | The device can count down to start the game | Counting Down |
-| OR7 | The device can detect fluid | Fluid detection |
-| OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
-| OR9 | The device can calculate and display the result of the game | Result display |
-| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
-| <s> OR11 </s> | <s> The system switches to a power saving mode during night | Power saving mode </s> |
-| <s> OR12 </s> | <s> The system can wake up automatically in the morning | Automatically waking up </s> |
+| No. | Requirements |
+| --- | --- | 
+| OR1 | The device can display ad when idling |
+| OR2 | The device can receive the ad to be displayed |
+| OR3 | The device can detect approaching human being | 
+| OR4 | The device can display game instructions | 
+| OR5 | The device can detect the sound of human being | 
+| OR6 | The device can count down to start the game | 
+| OR7 | The device can detect fluid | 
+| OR8 | The device can interact with the user based on the pressure and direction of the fluid | 
+| OR9 | The device can calculate and display the result of the game | 
+| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible |
+| <s> OR11 </s> | <s> The system switches to a power saving mode during night </s> | 
+| <s> OR12 </s> | <s> The system can wake up automatically in the morning  </s> |
 | OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
 | OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
 | OR15 | The maximum number of detectors should be at least 5 |
@@ -807,11 +804,6 @@ Requirement 11, 12 and 23 are duplicated, requirement 20 limits the design, ther
 
 The next step is to reinspect the product from the perspective of customers. It is similar to the analysis of the task list. Customer proposals are not merely a simple list of system characteristics. They clearly indicate the advantage of the product to be designed over the existing products on the market. If no advantage can be established, the project should be ceased. The product concept, functional requirements and technical performance measure should be redone. The customer proposal for our project is,
 
-
-
-
-
-
 #### Customer proposal for toilet interactive gaming project
 * Comparing to SEGA, we will implement more detectors, increase the effective area, hence improve the user experience. 
 * Comparing to the Indian vendor, we will implement less detectors to reduce the difficulty for manufacture. 
@@ -821,26 +813,44 @@ What's more, our product aims to provide better user experience, such as more in
 
 Note that till now we haven't estimated the cost. As it is a tailored product, the cost can be estimated after receiving customer's orders.
 
-
-
-
-
-
 # 3. Explore the design space	
 
-During the design stage, there are many pitfalls the team may encounter. For example, the team only has one backup plan, the design is dominated by the most confident person in the team, only one or two members participate in the design while the rest are excluded from the process, can't find other useful concept, failed to scrutinize the solution as a whole subject, failed to integrate plans that are promising. In a nutshell, these pitfalls appeared because not all the team members participated in the process, to be creative, to complete the whole design concept.
+During the design stage, the team may encounter varies pitfalls. For example, the team has only one backup plan; the design is dominated by the most confident person in the team; only one or two members participate in the design while the rest are excluded from the process; the team can not find other useful concepts; the team failed to scrutinize the solution as a whole; the team failed to integrate promising plans, etc. In a nutshell, these pitfalls will appear if not all the team members participate in the process, being active and creative. 
 
-The key point here is that the team should spend enough time on a variety of possible designs, with all the members involved in the process. 
+The key point here is that the whole team should spend plenty of time on looking for all kinds of possible designs. It's important that all members participate in the process actively. 
 
 ## a) Discover concepts	
 
 ### i. Clarify the problem and decompose the functions	
 
-Before being creative on looking for solutions, first we need to analyze the problems. As we have already analyzed the main functions and come up with the functional requirements list, this will be a good point for starting the exploration. We should be careful not confusing main functions with constraints. Main functions are those the system should perform to accomplish the task. While constraints are requirements for how the system perform the main functions. Starting with the analysis of the behaviour description is proven to be a useful method. We copy the table of the behaviour description here. As time for development is limited, more efforts should be spend on being creative and satisfying customer's requirements. 
+Before looking for creative solutions, first we need to analyze the problems. As we have already analyzed the main functions and come up with the functional requirements list, this will be a good starting point for further exploration. We should be careful not confusing main functions with constraints. Main functions are what the system should perform to accomplish the task; Constraints are requirements for how the system perform the main functions. Here we start with the behaviour description. We copy the table of the behaviour description here, and perform a more detailed analysis. As time for development is limited, more efforts should be spent on being creatively looking for solutions that can satisfy customer's requirements. 
 
-# `table to be added`
 
-Now we specify the table base on the user's behaviour. Sentences with bold letters indicates where we can potentially be creative. 
+| No. | Requirements | Function name |
+| --- | --- | --- |
+| OR1 | The device can display ad when idling | Ad display |
+| OR2 | The device can receive the ad to be displayed | Message receiving |
+| OR3 | The device can detect approaching human being | Body detection |
+| OR4 | The device can display game instructions | Instruction display |
+| OR5 | The device can detect the sound of human being | Sound detection |
+| OR6 | The device can count down to start the game | Counting Down |
+| OR7 | The device can detect fluid | Fluid detection |
+| OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
+| OR9 | The device can calculate and display the result of the game | Result display |
+| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
+| <s> OR11 </s> | <s> The system switches to a power saving mode during night </s> | <s> Power saving mode </s> |
+| <s> OR12 </s> | <s> The system can wake up automatically in the morning </s> | <s> Automatically waking up </s> |
+
+Next we preform more detail analysis on user's behaviour. Sentences with bold letters indicates where we can potentially be creative. 
+
+
+
+
+
+
+
+
+
 
 # `table to be added`
 
