@@ -1,4 +1,3 @@
-
 # **_Interactive Urinal Device Project_**
 
 **_Author： Zhentao Lu_**
@@ -209,7 +208,6 @@ Using context diagram is a concise way to show the relation between the system a
 The system we are going to design is placed in the center of the drawing. It is surrounded by external entities. Those external entities are linked to the center by lines. Along the line, a sentence is formed by combining the words in the external entity with those in the system. The sentence expresses the relation between the external entity and the system.
 
 #### 2. Context matrices
-
 
 The sentences generated in the previous section are presented in the table below.
 
@@ -843,20 +841,43 @@ Before looking for creative solutions, first we need to analyze the problems. As
 
 Next we preform more detail analysis on user's behaviour. Sentences with bold letters indicates where we can potentially be creative. 
 
+| Operator | System |
+| --- | --- | 
+| An adult male will use the toilet | Interactive urinal device |
+| The adult male approaches the toilet | |
+| | ** The system detects approaching human being ** |
+| | ** The system displays instructions ** |
+| The adult male confirms readiness by sound | |
+| | The system detects the sound |
+| | ** The system converts the sound to signals for processing ** |
+| | The system counts down to start the game |
+| The adult male starts to use the toilet | |
+| | The system detects fluid(urine) |
+| | ** The system converts the fluid pressure to signals, produce feedback, and interact with the user through the game ** |
+| | ** The system detects the direction of the fluid flow ** |
+| | ** The system converts the fluid direction to signals, produce feedback, and interact with the user through the game ** |
+| | ** The system counts the time and generate feedback ** |
+| The adult male finishes using the toilet | |
+| | The system shows the result |
+| The adult male leaves | |
+| | The system displays messages indicating the adult male to leave |
 
-
-
-
-
-
-
-
-
-# `table to be added`
+**End state: the system is idle and displays ad** 
 
 ### ii. Brainstorm and research	
 
-Now the team should look for backup plans. As far as a problem can be solved by a backup plan, it doesn't matter if the plan has defect or not practically viable. The team should be more creative than being realistic. The team can try different methods such as brainstorm, looking for opinions from experts, web search, patent search etc. The team should look for as many solutions as possible. Table below presents possible solutions for our project.
+Now the team should look for backup plans. As far as a problem can be solved by a backup plan, it doesn't matter if the plan has defect or not practically viable. The team should be more creative than being realistic. The team can try different methods such as brainstorm, asking for expert opinions, collecting information on the internet, searching for patents etc. The team should look for as many solutions as possible. Table below presents possible solutions for our project.
+
+| The system detects approaching human being | The system converts the sound to signals for processing | The system converts the fluid pressure to signals, produce feedback, and interact with the user through the game | The system detects the direction of the fluid flow | The device displays instructions | The device processes signals and generates feedback | Game |
+| --- | --- | --- | --- | --- | --- | --- |
+| Infrared detector | Microphone | Liquid pressure detector | Ball shape multi-points detector | CRT | PC | QA |
+| Ultrasonic detector | Sound detector | Liquid volume detector | Ellipse shape multi-points detector | LCD | Embeded system | C# |
+
+
+
+
+
+
 
 # `table to be added`
 
@@ -864,6 +885,8 @@ Now the team should look for backup plans. As far as a problem can be solved by 
 
 The next step is to sort out the solutions, prepare them in order and form a concept category tree. Here we present the tree using the table below
 
+| Detect human approaching | Detect sound | Detect fluid direction | Detect fluid | Display | Processor | Game |
+| --- | --- | --- | --- | --- | --- | --- |
 # `table to be added`
 
 ### iv. Prune and expand	
