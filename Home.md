@@ -871,22 +871,36 @@ Now the team should look for backup plans. As far as a problem can be solved by 
 | The system detects approaching human being | The system converts the sound to signals for processing | The system converts the fluid pressure to signals, produce feedback, and interact with the user through the game | The system detects the direction of the fluid flow | The device displays instructions | The device processes signals and generates feedback | Game |
 | --- | --- | --- | --- | --- | --- | --- |
 | Infrared detector | Microphone | Liquid pressure detector | Ball shape multi-points detector | CRT | PC | QA |
-| Ultrasonic detector | Sound detector | Liquid volume detector | Ellipse shape multi-points detector | LCD | Embeded system | C# |
-
-
-
-
-
-
-
-# `table to be added`
+| Ultrasonic detector | Sound detector | Liquid volume detector | Ellipse shape multi-points detector | LCD | Embedded system | C# | 
+| Human body motion detector | | Accelerometer | Rectangular shape multi-points detector | | Mini PC | Java |
+| Gravity sensor | | Temperature sensor | Cubic shape multi-points detector | | Embedded system + PC | Unity 3D | 
+| Electro-optical sensor | | | | | | Python |
 
 ### iii. Organize concept fragments	
 
 The next step is to sort out the solutions, prepare them in order and form a concept category tree. Here we present the tree using the table below
 
-| Detect human approaching | Detect sound | Detect fluid direction | Detect fluid | Display | Processor | Game |
-| --- | --- | --- | --- | --- | --- | --- |
+| Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | | Display | Processor | Game |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Active detecting | Passive detecting | Microphone | 2D | 3D | Fluid feature | Normal feature | | PC | QA |
+| Infrared detector | Human body motion detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | Accelerometer | CRT | Embedded system | C# |
+| Ultrasonic detector | Gravity sensor | | | Irregular shape multi-points detector | Liquid volume detector | Temperature sensor | LCD | Mini PC | Java |
+| | Electro-optical sensor | | | | Transmission speed sensor | | | Embedded system + PC | Unity3D |
+| | | | | | | | | | Python |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # `table to be added`
 
 ### iv. Prune and expand	
