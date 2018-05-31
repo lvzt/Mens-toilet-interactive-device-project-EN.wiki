@@ -882,44 +882,42 @@ The next step is to sort out the solutions, prepare them in order and form a con
 
 | Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | | Display | Processor | Game |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Active detecting | Passive detecting | Microphone | 2D | 3D | Fluid feature | Normal feature | | PC | QA |
-| Infrared detector | Human body motion detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | Accelerometer | CRT | Embedded system | C# |
-| Ultrasonic detector | Gravity sensor | | | Irregular shape multi-points detector | Liquid volume detector | Temperature sensor | LCD | Mini PC | Java |
-| | Electro-optical sensor | | | | Transmission speed sensor | | | Embedded system + PC | Unity3D |
+| Active detecting | Passive detecting | Microphone | 2D | 3D | Fluid feature | Normal feature | | | |
+| Ultrasonic detector | Infrared detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | Accelerometer | CRT | PC | QA |
+|  | Human body motion detector | | | Irregular shape multi-points detector | Liquid volume detector | Temperature sensor | LCD | Embedded system | C# |
+| | Gravity sensor | | | | Transmission speed sensor | | | Mini PC | Java |
+| | Electro-optical sensor | | | | | | | Embedded system + PC | Unity3D |
 | | | | | | | | | | Python |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# `table to be added`
 
 ### iv. Prune and expand	
 
-One advantage of using the tree structure is that the categories can be extended or cut off. For example, if a category is not environmentally friendly, it can be considered removed from the tree. The resulting table is listed below
+The advantage of using the tree structure is its ease for pruning and expanding. For example, categories that are not environmentally friendly can be removed from the tree. The resulting table is listed below
 
-# `table to be added`
+| Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | | Display | Processor | Game |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Active detecting | Passive detecting | Microphone | 2D | 3D | Fluid feature | Normal feature | | | |
+| Ultrasonic detector | Infrared detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | <s> Accelerometer </s> | <s> CRT </s> | <s> PC </s> | <s> QA </s> |
+|  | <s> Human body motion detector </s> | | | <s> Irregular shape multi-points detector </s> | Liquid volume detector | <s> Temperature sensor </s> | LCD | <s> Embedded system </s> | C# |
+| | <s> Gravity sensor </s> | | | | Transmission speed sensor | | | Mini PC | <s> Java </s> |
+| | <s> Electro-optical sensor </s> | | | | | | | Embedded system + PC | Unity3D |
+| | | | | | | | | | Python |
 
 We cut off the following elements in the table:
 - the motion detection device, because it is too expensive. 
 - gravity sensitive device, because it is difficult to install.
 - photoelectric sensor, because its sensitivity will be largely reduced when blocking by other objects.
-- 3D multiple points detector, because it is difficult to manufacture due to its special shape.
-- acceleration detector, because it is not commercially available at the moment.
-- temperature detector, because its responding time is too long, and it is subject to the environment.
+- 3D irregular multi-points detector, because it is difficult to manufacture due to its special shape.
+- accelerometer, because it is not commercially available at the moment.
+- temperature sensor, because its responding time is too long, and it is subject to the environment.
 - CRT display, because it is out of date.
-- normal PC, because it is not easy to control the hardware.
-- embed system, because it's video capability is not good enough.
-- Java, because no java programmer in the company.
+- normal PC, because it is not easy to control external hardwares.
+- embedded system, because it's video capability is not good enough.
+- QA, because it's not suitable for interactive games in toilets
+- Java, because no experienced java programmer in the company.
+
+
+
+
 
 ## b) Explore concepts	
 
