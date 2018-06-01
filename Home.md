@@ -915,16 +915,14 @@ We cut off the following elements in the table:
 - QA, because it's not suitable for interactive games in toilets
 - Java, because no experienced java programmer in the company.
 
-
-
-
-
 ## b) Explore concepts	
+
+Through the above analysis we get possible resolutions by combining the remaining elements in the table.
+We list some of the combinations in the table below.
 
 ### i. Combine concept fragments	
 
-Through the above analysis we get possible resolutions through combinations of the remaining elements in the table.
-We list some of the combinations in the table below.
+For our project, Detect human approaching(2 solutions) * Detect sound(2 solutions) * Detect fluid direction * Detect fluid(3 solutions) * Display(1 solution) * Processor(2 solutions) Game(3 solutions) = 144 solutions. 
 
 ### ii. Generate integrated concepts	
 
@@ -963,6 +961,9 @@ LCD
 Data processing unit: Raspberry Pi, Pcduino, Arduino + PC
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/computer.jpg)
+
+
+
 
 ## c) Identify subsystem	
 
