@@ -966,7 +966,7 @@ Data processing unit: Raspberry Pi, Pcduino, Arduino + PC
 Now we have done enough analysis to generate a complete solution. Before that, we shall summarize all the remaining solutions. Here subsystems are identified by grouping components with same functions together (See the table below). Note that if we had done this at an early stage, we might be limited by the first design during the analysis. Now we have produced enough possible solutions, we can combine different components to see if we can get creative results. 
 
 | Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | Display | Processor | Game |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ultrasonic detector | Infrared detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | LCD | Mini PC | C# |
 | | | | | | Liquid volume detector | | Embedded system + PC | Unity3D |
 | | | | | | Transmission speed sensor | | | Python |
