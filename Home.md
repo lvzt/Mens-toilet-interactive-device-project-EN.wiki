@@ -823,7 +823,6 @@ The key point here is that the whole team should spend plenty of time on looking
 
 Before looking for creative solutions, first we need to analyze the problems. As we have already analyzed the main functions and come up with the functional requirements list, this will be a good starting point for further exploration. We should be careful not confusing main functions with constraints. Main functions are what the system should perform to accomplish the task; Constraints are requirements for how the system perform the main functions. Here we start with the behaviour description. We copy the table of the behaviour description here, and perform a more detailed analysis. As time for development is limited, more efforts should be spent on being creatively looking for solutions that can satisfy customer's requirements. 
 
-
 | No. | Requirements | Function name |
 | --- | --- | --- |
 | OR1 | The device can display ad when idling | Ad display |
@@ -962,14 +961,15 @@ Data processing unit: Raspberry Pi, Pcduino, Arduino + PC
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/computer.jpg)
 
-
-
-
 ## c) Identify subsystem	
 
-Now we have done enough analysis to generate a complete solution. Before that, we shall summarize all the remaining solutions. Here subsystems are identified by grouping components with same functions together (See the table below). Note that if we had done this at an early stage, we might be limited on the first design when doing the analysis. Now we have produced enough possible solutions, we can combine different components to see if we can get creative results. 
+Now we have done enough analysis to generate a complete solution. Before that, we shall summarize all the remaining solutions. Here subsystems are identified by grouping components with same functions together (See the table below). Note that if we had done this at an early stage, we might be limited by the first design during the analysis. Now we have produced enough possible solutions, we can combine different components to see if we can get creative results. 
 
-# `table to be added`
+| Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | Display | Processor | Game |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ultrasonic detector | Infrared detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | LCD | Mini PC | C# |
+| | | | | | Liquid volume detector | | Embedded system + PC | Unity3D |
+| | | | | | Transmission speed sensor | | | Python |
 
 The subsystems are identified as follows
 
@@ -979,6 +979,12 @@ The subsystems are identified as follows
 - Display
 - Data processing
 - Game
+
+
+
+
+
+
 
 # 4. Optimize design choices	
 
