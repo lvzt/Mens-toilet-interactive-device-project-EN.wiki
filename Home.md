@@ -431,7 +431,7 @@ To identify the goals of the measurement, we need to work out the following subj
 * the context of the measurement
 
 Based on the feedback of customers, the goals for our gaming device are summarized as follows
-* the modification to the existing toilet shall not be very large
+* the modification to the existing toilet structure shall not be very large
 * the device shall be sensitive
 * the game shall be interesting 
 * the device shall be waterproof
@@ -444,7 +444,7 @@ Finally, we get the table below
 
 | | Analysis (the project or procedure to be measured) | the goal of the measurement (understand, control, design or improve) | Is related to (Measure the quality of the product) | Perspective (the personal to evaluate the quality or measure the goals) | Context |
 | --- | --- | --- | --- | --- | --- |
-| the modification to the existing toilet | the interactive urinal device | control | structure | installation personal | men's toilet |
+| the modification to the existing structure | the interactive urinal device | control | structure | installation personal | men's toilet |
 | the device shall be sensitive | the interactive urinal device | design | sensitivity | user (adult male) | men's toilet |
 | the game shall be interesting  | the interactive urinal device | design | interest | user (adult male) | men's toilet |
 | the device shall be waterproof | the interactive urinal device | control | waterproof | installation personal | men's toilet |
@@ -459,7 +459,7 @@ Here we interpret the targets into specific questions. In this way it's very hel
 
 | Targets | Questions |
 | --- | --- |
-| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How many holes to be drilled? <br /> How big is the affected area? |
+| the modification to the existing structure | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How many holes to be drilled? <br /> How big is the affected area? |
 | the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? |
 | the game shall be interesting | Does the user enjoy the game? <br /> Does he want to play it again? |
 | the device shall be waterproof | How long can the device stay in the water while functioning? |
@@ -474,7 +474,7 @@ Considering the trade off between the quality of the information and the require
 
 | Targets | Questions | Ideal metrics | Rough metrics | 
 | --- | --- | --- | --- |
-| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet |
+| the modification to the existing structure | Does the installation require drilling holes on the wall or other mechanical modifications to the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet |
 | the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | |
 | the game shall be interesting | Does the user want to play it again? | The times a user plays the game | The average times 3-5 users play the game |
 | the device shall be waterproof | How long can the device stay in the water while functioning? | The time the device can stay in water while functioning | |
@@ -489,7 +489,7 @@ According to the target-question-metric method, the last step is to develop data
 
 | Targets | Questions | Ideal metrics | Rough metrics | Data collection method |
 | --- | --- | --- | --- | --- |
-| the modification to the existing toilet | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet | Estimated from the design <br /> Estimated from the design <br /> Estimated from the design |
+| the modification to the existing structure | Does the installation require drilling holes on the wall or other mechanical modifications to the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet | Estimated from the design <br /> Estimated from the design <br /> Estimated from the design |
 | the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | | Customer survey <br /> Customer survey <br /> Customer survey |
 | the game shall be interesting | Does the user want to play it again? | The times a user plays the game | The average times 3-5 users play the game | | Customer survey |
 | the device shall be waterproof | How long can the device stay in the water while functioning? | The time the device can stay in water while functioning | | Data collection table |
@@ -980,17 +980,11 @@ The subsystems are identified as follows
 - Data processing
 - Game
 
-
-
-
-
-
-
 # 4. Optimize design choices	
 
-The team shall decide on the final design. As there are many influencing factors, it's common that the discussion falling into a circle, plan A is better than plan B, plan B is better than plan C, plan C is better than plan A. Considering all the factors at the same time is rather difficult.
+The team shall decide which solution to choose. Note that sometimes the discussion may fall into an endless circle, plan A is better than plan B, plan B is better than plan C, plan C is better than plan A. Considering all the influencing factors at the same time is rather difficult.
 
-Weighing analysis is an effective way, as it combine different factors to find the optimal solution based on convincible reasons. Problem illustration and primary data table can be used as input for setting the baseline for choosing the optimum design. The progress of the weighing analysis should be documented, therefore the plan can be modified when environment or situation changes.
+Weighing analysis is an effective way to tackle the dilemma mentioned above. It combines different factors to find the optimal solution based on convincible reasons. Problem illustration and primary data table can be used as input for setting the baseline for choosing the optimum design. The progress of the weighing analysis should be documented. The plan shall be modified when environment or situation changes.
 
 ## a) Select concepts	
 
@@ -998,29 +992,39 @@ Weighing analysis is an effective way, as it combine different factors to find t
 
 First we copy the table of all possible solutions here.
 
+| Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | Display | Processor | Game |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ultrasonic detector | Infrared detector | Sound detector | All shapes of 2D multi-points detectors | Cubic shape multi-points detector | Liquid pressure detector | LCD | Mini PC | C# |
+| | | | | | Liquid volume detector | | Embedded system + PC | Unity3D |
+| | | | | | Transmission speed sensor | | | Python |
+
 ### ii. Identify attributes	
 
-Base on the product objectives we obtained previously, we can start the weighing analysis. Product objectives are product decision attributes. Not all the product objectives will be covered by the final complete design. 
+Base on the product objectives we obtained previously, we can perform the weighing analysis. Product objectives are product decision attributes. Not all the product objectives will be covered by the final complete design. 
 
 When qualifying either of the two conditions, the product attribute can be neglected.
 
-* the product attribute is the same in different possible solutions.
+* the product attribute is same in different candidate solutions.
 
-* the product attribute is different in different possible solutions, but it is strongly related to other product attributes.
+* the product attribute is different in different candidate solutions, but it is strongly related to other product attributes.
 
-Below is the table of product attributes we developed previously. 
+Below arethe product attributes we have developed previously. 
 
-# `table to be added`
+Product objective: Waterproof, Easiness to manufacture, Sensitivity during the game, Game is fun to play, Display alert message to suggest that the user should leave, Pregame sensitivity, Postgame sensitivity, Easiness to clean, Modification to the existing structure, Easiness to maintain, Robustness against cleaning agents, Automatically shot down in the night / turn on in the morning
 
-First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game design, which can be considered later), send out an alarm to tell the user who occupy the device for too long (this is strongly related to other functions such as the sensitivity of the device), combine the before and post game sensitivity as one - game sensitivity, combine auto-switch off during night and auto-switch on during the day as one - energy saving, and energy saving is removed because it is not among the primary objectives which will be added at a later stage. After the modification, the remaining product objectives are,
+
+First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game designing, which shall be considered later), Display alert message to suggest that the user should leave (this is strongly related to other functions such as the sensitivity of the device), combine the before and post game sensitivity as one - game sensitivity, combine auto-switch off during night and auto-switch on during the day as one - energy saving. Energy saving is removed because it is not among the primary objectives. It will be added at a later stage. After the modification, the remaining product objectives are,
 
 * Waterproof
 * Easiness to manufacture
-* Game sensitivity
-* Modification to the environment
+* Sensitivity during the game
+* Modification to the existing structure
 * Easiness to clean
-* Robustness
+* Robustness against cleaning agents
 * Easiness to maintain 
+
+
+
 
 ### iii. Screen the alternatives	
 
