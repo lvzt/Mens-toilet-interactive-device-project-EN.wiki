@@ -1008,10 +1008,9 @@ When qualifying either of the two conditions, the product attribute can be negle
 
 * the product attribute is different in different candidate solutions, but it is strongly related to other product attributes.
 
-Below arethe product attributes we have developed previously. 
+Below are the product attributes we have developed previously. 
 
 Product objective: Waterproof, Easiness to manufacture, Sensitivity during the game, Game is fun to play, Display alert message to suggest that the user should leave, Pregame sensitivity, Postgame sensitivity, Easiness to clean, Modification to the existing structure, Easiness to maintain, Robustness against cleaning agents, Automatically shot down in the night / turn on in the morning
-
 
 First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game designing, which shall be considered later), Display alert message to suggest that the user should leave (this is strongly related to other functions such as the sensitivity of the device), combine the before and post game sensitivity as one - game sensitivity, combine auto-switch off during night and auto-switch on during the day as one - energy saving. Energy saving is removed because it is not among the primary objectives. It will be added at a later stage. After the modification, the remaining product objectives are,
 
@@ -1023,12 +1022,21 @@ First we remove the product objectives that are not related to the design, such 
 * Robustness against cleaning agents
 * Easiness to maintain 
 
-
-
-
 ### iii. Screen the alternatives	
 
-As we have many different solutions for the final design, we are in the selection phase. The selection is based on the value assignment and comparing method. First an arbitrary solution is chosen as reference, with its value setting as 0. Solutions are marked as + if they are better than reference, - if they are worse, 0 if they are comparable with the reference. The result for our project is presented in the table below
+As we have many different solutions for the final design, we are in the selection phase. The selection is based on the value assignment and comparing method. First an arbitrary solution is chosen as reference, with its value set to 0. Solutions that are better than reference marked with +; worse solutions marked with -; solutions marked with 0 if it is comparable with the reference. The result for our project is presented in the table below. Here we cut off two elements: sound detector and LCD, because they are the only candidates. 
+
+| Attribute name | Ultrasonic detector (reference) | Infrared detector | All shapes of 2D multi-points detectors (reference) | Cubic shape multi-points detector | Liquid pressure detector (reference)| Liquid volume detector  | Transmission speed sensor | Mini PC (reference) | PC + embedded system | C# | Unity3D | Python |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Waterproof | | | 0 | - | | | | | | | | |
+| Easiness to manufacture | | | 0 | - | | | | | | | | |
+| During game sensitivity | | | 0 | + | 0 | - | - | 0 | 0 | 0 | - | + |
+| Pregame sensitivity | 0 | 0 | | | | | | | | | | |
+| Modification to the existing structure | | | 0 | + | | | | | | | | |
+| Easiness to clean | | | 0 | - | | | | | | | | |
+| Robustness against cleaning agents | | | 0 | - | | | | | | | | |
+| Easiness to maintain | | | 0 | - | | | | 0 | - | | | |
+
 
 # `table to be added`
 
@@ -1036,7 +1044,7 @@ From the analysis we conclude that, the performance of ultrasonic and infrared d
 
 ### iv. Rate alternatives	
 
-After the rough selection in the previous step, now we will perform more elaborated analysis. Here we evaluate the alternatives with a score system: score 5 indicates that the alternative is much better than the reference, score 3 represents the same, score 1 indicates that the alternative is much worse than the reference. The results are presented in the table below
+After the rough selection in the previous step, now we will perform more elaborated analysis. Here we evaluate the alternatives with a score system: score 5 indicates that the alternative is much better than the reference, score 3 represents the same, score 1 indicates that the alternative is much worse than the reference. The results are presented in the table below, 
 
 # `table to be added`
 
