@@ -921,7 +921,7 @@ We list some of the combinations in the table below.
 
 ### i. Combine concept fragments	
 
-For our project, Detect human approaching(2 solutions) * Detect sound(2 solutions) * Detect fluid direction * Detect fluid(3 solutions) * Display(1 solution) * Processor(2 solutions) Game(3 solutions) = 144 solutions. 
+For our project, Detect human approaching(2 solutions) * Detect sound(2 solutions) * Detect fluid direction * Detect fluid(3 solutions) * Display(1 solution) * Processor(2 solutions) * Game(3 solutions) = 144 solutions. 
 
 ### ii. Generate integrated concepts	
 
