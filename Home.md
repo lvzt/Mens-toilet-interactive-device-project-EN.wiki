@@ -1054,13 +1054,18 @@ After the rough selection in the previous step, now we will perform more elabora
 | Robustness against cleaning agents | | | 3 | 2 | | | | |
 | Easiness to maintain | | | 3 | 2 | | | | |
 
-
-
-
-
 ### v. Weigh the attributes	
 
-First we copy the results from the second chapter to here. As we can see, the sum of the factors does not equal to 100%, because they are just part of the over all project targets. We adjust the results a bit by combining the during game sensitivity and after game sensitivity to one subject, game sensitivity. 
+First we copy the results from the second chapter to here. As we can see, the sum of the factors does not equal to 100%, because they are just part of the over all project targets. 
+
+Here we adjust the results a bit by combining the during game sensitivity and after game sensitivity to one subject, game sensitivity. 
+
+| Waterproof | Easiness to manufacture | Game sensitivity | Pregame sensitivity | Easiness to clean | Modification to the existing structure | Easiness to maintain | Robustness against cleaning agents |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.2 | 0.1 | 0.175 | 0.075 | 0.06 | 0.05 | 0.05 | 0.04 |
+
+
+
 
 ### vi. Calculate weight and sort	
 
