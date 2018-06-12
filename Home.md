@@ -1081,16 +1081,11 @@ Finally, we place the weighed attributes and candidates in one table and evaluat
 | Robustness against cleaning agents | 0.04 | | | | | 3 | 0.12 | 2 | 0.08 | | | | | | | | |
 | Sum | | | 0.225 | | 0.225 | | 2.025 | | 1.8 | | 0.525 | | 0.525 | | 0.525 | | 0.7 |
 | Order | | | 1 | | 1 | | 1 | | 2 | | 1 | | 1 | | 1 | | 1 |
-| Continue?
-
-
-
-
-# `table to be added`
-
-After analyzing the above matrix, we conclude that, we will choose the flat multi-point detector over the ball shape multi-point detector; choosing between ultra-sonic and infrared detector requires more analysis, or maybe we will try them both; choosing between mini pc and Arduino + pc also requires more analysis; we choose python over C# because python is more flexible. 
+| Continue? | | | Yes | | Yes | | Yes | | No | | Yes | | Yes | | No | | Yes |
 
 ### vii. Score and select alternatives	
+
+After analyzing the above matrix, we conclude that, we will choose the flat multi-point detector over the ball shape multi-point detector; choosing between ultra-sonic and infrared detector requires more analysis, or maybe we will try them both; choosing between mini pc and Arduino + pc also requires more analysis; we choose python over C# because python is more flexible. 
 
 # vi and vii need to be fixed!!
 
@@ -1098,9 +1093,39 @@ After analyzing the above matrix, we conclude that, we will choose the flat mult
 
 Usually this step is performed in the design revision circle. Because our project here is relatively simple, instead of using discrete analysis like before, we analyze the alternatives continuously, i.e., for each alternative we study the design for every engineering characteristics and optimize the parameters. In chapter 2 we already worked out the technical requirements,
 
-# `table to be added`
+| | |
+| --- | --- |
+| OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
+| OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
+| OR15 | The maximum number of detectors should be at least 5 |
+| OR16 | The maximum sound volume required for activating the device should be at most 40dB |
+| OR17 | The maximum time it takes for starting the game should be no more than 3 seconds |
+| OR18 | The time it takes to display the result of the game should be at most 0.1 second | 
+| OR19 | The times a player willing to play the same game is 3 | 
+| OR20 | The material around the region of detectors should be plastic |
+| OR21 | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave should be 8 seconds |
+| OR22 | The integrated components of the device should be no more than 3 boxes |
+| OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
 
-From the house of quality we get the system variable and place them together with the subsystem variable in the new house of quality matrix. The new matrix has the same column vector as the old one, but the row vector consist of all the alternatives, instead of the technical performance measure. Same as before, √√ represents the two elements are strongly positively related, √ positively related, X negatively related, XX strongly negatively related. For our project, as the selection sound detector has been fixed with no other alternatives, the requirements 16, 21 and 23 are removed from the knew house of quality matrix. The results are in the table below
+
+From the house of quality we get the system variable and place them together with the subsystem variable in the new house of quality matrix. The new matrix has the same column vector as the old one, but the row vector consist of all the alternatives, instead of the technical performance measure. Same as before, √√ represents the two elements are strongly positively related, √ positively related, X negatively related, XX strongly negatively related. For our project, as the selection of sound detector has been fixed with no other alternatives, the requirements 16 are removed from the new house of quality matrix, so as 21 and 23 . The results are in the table below
+
+| | | Ultrasonic detector | Infrared detector | All shapes of 2D multi-points detectors | Mini PC | PC + embedded system | Python | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | Trend | &#x2191; | &#x2191; | &#x2191; | &#x2191; | &#x2191; | &#x2191; | Unit | 
+| Waterproof material and related processing techniques | 70% | | | | | | | mm<sup>2</sup> |
+| The effective area of the detectors | 96% | | | XX | | | | mm<sup>2</sup> |
+| The maximum amount of detectors required | 56% | &#x2713;&#x2713; | &#x2713;&#x2713; | &#x2713;&#x2713; | | | | Piece |
+|  The maximum time it takes for starting the game | 15% | | | &#x2713;&#x2713; | &#x2713;&#x2713; | &#x2713;&#x2713; | &#x2713;&#x2713; | Second |
+| The time it takes to display the result of the game | 35% | | | | &#x2713;&#x2713; | &#x2713;&#x2713; | &#x2713;&#x2713; | Second |
+| The times a player willing to play the same game | 20% |  | | | &#x2713;&#x2713; | &#x2713;&#x2713; | &#x2713;&#x2713; | Times |
+| The choices of materials around the region of detectors | 54% | | | &#x2713;&#x2713; | | | | |
+| The integration of all the components of the device | 30% | &#x2713; | &#x2713; | | &#x2713; | X | | Box |
+| Unit for measurement | | Piece | Piece | Piece | Set | Set | Line | |
+
+
+
+
 
 # `table to be added` 
 
