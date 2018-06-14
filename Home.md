@@ -1123,13 +1123,11 @@ From the house of quality we get the system variable and place them together wit
 | The integration of all the components of the device | 30% | &#x2713; | &#x2713; | | &#x2713; | X | | Box |
 | Unit for measurement | | Piece | Piece | Piece | Set | Set | Line | |
 
+Now is time to discuss with experts in the team extensively on specific designs, such as 3D modeling, finite element method analysis, estimating the amount of code to be written etc. When the amount of design variable is lager than the amount of requirements, the difference between the two is called design freedom. When setting one design variable, other design variables can be adjusted correspondingly according to time, cost etc. Sometimes, it's necessary to optimize different design variables according to certain constraints or limits. For some designs demos can be built to test their viability.
 
 
 
 
-# `table to be added` 
-
-Now is time to discuss with experts extensively on specific designs, such as 3D modeling, finite element method analysis, estimating the amount of code to be written by developers. When the prospected value during design (the design variable) is lager than the value of requirement, the difference between the two is called design freedom. Therefore, when setting one design variable, other design variables can be adjusted correspondingly according to time, cost etc. What's more, it's necessary to optimize different design variables according to certain constraints or limits. For some demos can be built to test the viability and extent of the design.
 
 For our project, comparing to a mini PC, a normal PC has better performance. In the case of designing the game using an advanced game engine, normal PC is a better choice. On the other hand, there are many highly developed python libraries for gaming development. 
 
