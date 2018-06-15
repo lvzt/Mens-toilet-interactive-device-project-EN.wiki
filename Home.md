@@ -1125,23 +1125,22 @@ From the house of quality we get the system variable and place them together wit
 
 Now is time to discuss with experts in the team extensively on specific designs, such as 3D modeling, finite element method analysis, estimating the amount of code to be written etc. When the amount of design variable is lager than the amount of requirements, the difference between the two is called design freedom. When setting one design variable, other design variables can be adjusted correspondingly according to time, cost etc. Sometimes, it's necessary to optimize different design variables according to certain constraints or limits. For some designs demos can be built to test their viability.
 
-
-
-
-
 For our project, comparing to a mini PC, a normal PC has better performance. In the case of designing the game using an advanced game engine, normal PC is a better choice. On the other hand, there are many highly developed python libraries for gaming development. 
 
 ### i. Define the product family	
 
-Now we have collected many alternatives. Through the previous optimization steps, we get different combinations which composite the product family. Different product in the product family suits different market. They are all originated from the same platform, share many components, facilities and even producing process. For our product the setup can provide simple games for children, or more complicated games for adults.
+Now we have collected many alternatives. Through the previous optimization steps, we get different combinations which serves different market. All the combinations composite the product family. They are developed from the same prototype, share many components, facilities and even producing process. For our product the device can provide simple games for children, and more complicated games for adults.
 
 # 5. Develop the architecture	
 
 For a simple project whole designing task can be finished by one person. While for a complicated project with multiple people or even multiple teams involved in the task, communication between different parties is more than important. This chapter will focus on describing the system language, i.e., separate the product into subsystem and comprehensively describe the relation between them. The most important part is the interface of the subsystems. Here we use the behaviour-function-structure method. 
 
-## a) Design the behavior	
 
-The analysis performed previously is mainly focused on the system structure. Now we will describe the system behavior, because function analysis, control and verification are all rely on the system behavior. 
+
+
+## a) Design the behaviour	
+
+The analysis performed previously is mainly focused on the system structure. Now we will describe the system behaviour, because function analysis, control and verification are all rely on the system behaviour. 
 
 ### i. Review use cases, context, and functional requirements	
 
