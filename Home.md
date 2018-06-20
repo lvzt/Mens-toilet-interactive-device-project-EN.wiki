@@ -1133,30 +1133,58 @@ Now we have collected many alternatives. Through the previous optimization steps
 
 # 5. Develop the architecture	
 
-For a simple project whole designing task can be finished by one person. While for a complicated project with multiple people or even multiple teams involved in the task, communication between different parties is more than important. This chapter will focus on describing the system language, i.e., separate the product into subsystem and comprehensively describe the relation between them. The most important part is the interface of the subsystems. Here we use the behaviour-function-structure method. 
-
-
-
+For a simple project whole designing task can be finished by one person. While for a complicated project with multiple people or even multiple teams involved in the task, communication between different parties is more than important. This chapter will focus on describing the system language, i.e., separate the product into subsystem and comprehensively describe the relation between them. The most important part is **the interface** of the subsystems. Here we use the behaviour-function-structure method. 
 
 ## a) Design the behaviour	
 
-The analysis performed previously is mainly focused on the system structure. Now we will describe the system behaviour, because function analysis, control and verification are all rely on the system behaviour. 
+The analysis performed previously is mainly focused on the system structure. Now we will describe the system behaviour. Function analysis, control and verification are all based on system behaviour. 
 
 ### i. Review use cases, context, and functional requirements	
 
 The use cases summarized in the first chapter is presented below
 
-# `table to be added`
+| Use case | Priority |
+| --- | --- |
+| Primary use case | |
+| An adult male plays the game | High |
+| A technician installs the device on the toilet | Low |
+| A cleaner cleans the toilet | Low |
+| A shopping mall staff displays advertisements | Medium |
+| When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible | High |
+| A technician fixes the device | Medium |
+| Secondary use case | |
+| The system switches to a power saving mode during night | High |
+| The system can wake up automatically in the morning | High |
 
 The context has also been analyzed in the first chapter, which contains the relation between the system and the context, the system range, and the interface between the system and context. The table is presented below
 
-# `table to be added`
+| Is related to | Adult male | Gaming device | Body detector | Sound detector | Fluid detector | Result of the game |
+| --- | --- | --- | --- | --- | --- | --- |
+| Adult male | | use | is detected by | is detected by | is detected by | sees |
+| Gaming device | `is used by` | | `includes` | `includes` | `includes` | `includes` |
+| Body detector | `detects` | `is inside` | | | | |
+| Sound detector | `detects` | `is inside` | | | | |
+| Fluid detector | `detects` | `is inside` | | | | |
+| Result of the game | `is seen by` | `is inside` | | | | |
 
-What's more, in the first chapter we have worked out the functional requirements too. The table is presented below. Note that it is necessary to satisfy the requirements, but that is not adequate. Even if all the requirements are satisfied, it is not guaranteed that the project will be successful. It's important to combine all the features, run the system and check its behavior. 
+What's more, in the first chapter we have worked out the functional requirements too. The table is presented below. Note that it is necessary to satisfy the requirements, but that is not adequate. Even if all the requirements are satisfied, it is not guaranteed that the project will be successful. It's important to combine all the features, run the system and check its behaviour. 
 
-# `table to be added`
+| No. | Requirements |
+| --- | --- | 
+| OR1 | The device can display ad when idling |
+| OR2 | The device can receive the ad to be displayed |
+| OR3 | The device can detect approaching human being | 
+| OR4 | The device can display game instructions | 
+| OR5 | The device can detect the sound of human being | 
+| OR6 | The device can count down to start the game | 
+| OR7 | The device can detect fluid | 
+| OR8 | The device can interact with the user based on the pressure and direction of the fluid | 
+| OR9 | The device can calculate and display the result of the game | 
+| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible |
+| <s> OR11 </s> | <s> The system switches to a power saving mode during night </s> | 
+| <s> OR12 </s> | <s> The system can wake up automatically in the morning  </s> |
 
-Through the analysis of the house of quality we obtained technical performance measures. They are neglected here, because they have no influence on the description of system behavior. In chapter three we have figured out all the subsystems, which are listed below,
+Through the analysis of the house of quality we obtained technical performance measures. They are neglected here, because they have no influence on the description of system behaviour. In chapter three we have figured out all the subsystems, which are listed below,
 
 - Body detection
 - Sound detection
@@ -1166,6 +1194,10 @@ Through the analysis of the house of quality we obtained technical performance m
 - Game
 
 Till now we have gathered all we need for the next step.
+
+
+
+
 
 ### ii. Map behaviors to subsystems	
 
