@@ -1195,13 +1195,13 @@ Through the analysis of the house of quality we obtained technical performance m
 
 Till now we have gathered all we need for the next step.
 
+### ii. Map behaviours to subsystems	
+
+The first step of behaviour design is to describe behaviours at the system level. As we have analyzed behaviours in chapter 1, here we perform more detailed analysis. We use running description template to describe the system behaviour. It follows a single thread, starting from the beginning of the interaction between the user and the device to the end state of the system. The the user behaviour, which generates input information, is listed on the left of the template; the response of the system is on the right. If the interaction process involves more than one subsystem, it will be analyzed one by one according to the signal flow. The template contains three parts: initial state, behaviour analysis, end state. 
 
 
 
 
-### ii. Map behaviors to subsystems	
-
-The first step of behavior design is to describe behaviors at the system level. As we have analyzed behaviors in chapter 1, here we perform more detailed analysis. We use running description template to describe the system behavior, from the beginning of the interaction between the user and the device to the end state of the system. The input information generate from the user is listed on the left of the template, the response of the device system is on the right. If the interaction process involves more than one subsystem, it will be analyzed one by one according to the signal flow. The template contains three parts: initial state, behavior analysis, end state. 
 
 # `table to be added`
 
