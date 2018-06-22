@@ -1199,6 +1199,41 @@ Till now we have gathered all we need for the next step.
 
 The first step of behaviour design is to describe behaviours at the system level. As we have analyzed behaviours in chapter 1, here we perform more detailed analysis. We use running description template to describe the system behaviour. It follows a single thread, starting from the beginning of the interaction between the user and the device to the end state of the system. The the user behaviour, which generates input information, is listed on the left of the template; the response of the system is on the right. If the interaction process involves more than one subsystem, it will be analyzed one by one according to the signal flow. The template contains three parts: initial state, behaviour analysis, end state. 
 
+**An adult male plays the game**
+
+**Initial state: the system is idle and displays ad**
+
+**Interactive Urinal Device**
+
+| An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
+| --- | --- | --- | --- | --- | --- | --- |
+| The adult male approaches the toilet | | | | | | |
+| | The system detects human being nearby | | | | | |
+| | | | | The system processes the signal | | |
+| | | | | | | The system displays instructions |
+| The adult male confirms readiness by sound | | | | | | |
+| | | The system detects the sound | | | | |
+| | | | | The system processes the sound signal | | |
+| | | | | | | The system counts down to start the game |
+| The adult male starts to use the toilet | | | | | | |
+| | | | The system detects fluid | | | |
+| | | | | The system processes the fluid pressure signal | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| | | | The system detects the direction of the fluid | | | |
+| | | | | The system processes the fluid direction signal | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| The adult male finishes using the toilet | | | | | | |
+| | | | | The system processes the fluid pressure signal | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| The adult male keeps occupying the toilet | | | | | | |
+| | The system detects the same person occupying the toilet | | | | | |
+| | | | | The system processes the signal | | |
+| | | | | | | The system displays messages indicating the adult male to leave |
+
+**End state: the system is idle and displays ad** 
 
 
 
