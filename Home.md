@@ -1235,14 +1235,65 @@ The first step of behaviour design is to describe behaviours at the system level
 
 **End state: the system is idle and displays ad** 
 
-
-
-
-# `table to be added`
-
 ### iii. Identify messages, triggers, and interfaces	
 
-Different subsystems are response for different functions, which are triggered by different activities or events, therefore we add interfaces (between a subsystem and the context, or different subsystems) in the above template. All the interfaces are marked as grey in the template. The updated template is presented below.
+Different subsystems provide different functions, which are triggered by different activities or events. Therefore we insert interfaces (between a subsystem and the context, or different subsystems) in the above template. All the interfaces are marked as grey in the template. For electronic and mechanic systems or software, it's easy to identify interfaces, as they need to response to signals, messages or function calls. The updated template is presented below,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
+| --- | --- | --- | --- | --- | --- | --- |
+| The adult male approaches the toilet | | | | | | |
+| `Event signal (Signal of human body)` | | | | | | |
+| | The system detects human being nearby | | | | | |
+| | `Event signal (Human body detection signal)` | | | | | |
+| | | | | The system processes the signal | | |
+| | | | | `Call (play)` | | |
+| | | | | | | The system displays instructions |
+| The adult male confirms readiness by sound | | | | | | |
+| | | The system detects the sound | | | | |
+| | | | | The system processes the sound signal | | |
+| | | | | | | The system counts down to start the game |
+| The adult male starts to use the toilet | | | | | | |
+| | | | The system detects fluid | | | |
+| | | | | The system processes the fluid pressure signal | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| | | | The system detects the direction of the fluid | | | |
+| | | | | The system processes the fluid direction signal | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| The adult male finishes using the toilet | | | | | | |
+| | | | | The system processes the fluid pressure signal | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| The adult male keeps occupying the toilet | | | | | | |
+| | The system detects the same person occupying the toilet | | | | | |
+| | | | | The system processes the signal | | |
+| | | | | | | The system displays messages indicating the adult male to leave |
+
+
+
+
+
+
+
+
 
 # `table to be added`
 
