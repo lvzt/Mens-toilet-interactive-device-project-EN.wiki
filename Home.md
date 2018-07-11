@@ -1265,10 +1265,13 @@ Different subsystems provide different functions, which are triggered by differe
 | | | | | | | The system displays instructions |
 | | | | | | | _**The system can display advertisement after idling for a while**_ |
 | | | | | | | `Call (return)` |
-
 | The adult male confirms readiness by sound | | | | | | |
+| `Event signal (Sound)` | | | | | | |
 | | | The system detects the sound | | | | |
+| | | `Event signal (Sound detection signal)` | | | | |
 | | | | | The system processes the sound signal | | |
+| | | | | `Call (display)` | | |
+
 | | | | | | | The system counts down to start the game |
 | The adult male starts to use the toilet | | | | | | |
 | | | | The system detects fluid | | | |
