@@ -1300,17 +1300,7 @@ Different subsystems provide different functions, which are triggered by differe
 | | | | | | | The system displays messages indicating the adult male to leave |
 | | | | | | | `Call (back)` |
 
-
-
-
-
-
-
-
-
-
-
-To prevent the interaction device fall in deadlock, two extra functions are added in the above table, which are marked yellow:
+To prevent the interaction device fall into deadlock, two extra functions are added in the above table, which are marked yellow:
 * After repeatedly displaying the hint message without getting any response, the interaction device will quit the current process and show the advertisement.
 * If no liquid is detected in a certain time span, the interaction device will quit the current process and show the advertisement.
 
@@ -1322,7 +1312,79 @@ More related graphs are in the supplementary
 
 ### iv. Identify system states	
 
-Another way to analyze system behavior is to identify system states. When transfering from one state to another, we keep track how the system changes. This step is useful for finding unstable states during the process. The result is shown in the table below
+Another way to analyze the system behavior is to identify system states. When transferring from one state to another, we keep track of how the system changes. This step is useful for finding unstable states during the process. The result is shown in the table below
+
+
+
+
+
+
+
+| An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
+| --- | --- | --- | --- | --- | --- | --- |
+| The adult male approaches the toilet | | | | | | |
+| `Event signal (Signal of human body)` | | | | | | |
+| | The system detects human being nearby | | | | | |
+| | `Event signal (Human body detection signal)` | | | | | |
+| | | | | The system processes the signal | | |
+| | | | | `Call (play)` | | |
+| | | | | | | The system displays instructions |
+| | | | | | | _**The system can display advertisement after idling for a while**_ |
+| | | | | | | `Call (return)` |
+| The adult male confirms readiness by sound | | | | | | |
+| `Event signal (Sound)` | | | | | | |
+| | | The system detects the sound | | | | |
+| | | `Event signal (Sound detection signal)` | | | | |
+| | | | | The system processes the sound signal | | |
+| | | | | `Call (display)` | | |
+| | | | | | | The system counts down to start the game |
+| | | | | | | _**The system can display advertisement again if no fluid detected in the end of counting**_ |
+| The adult male starts to use the toilet | | | | | | |
+| `Event signal (Fluid)` | | | | | | |
+| | | | The system detects fluid | | | |
+| | | | `Event signal (Fluid detection signal)` | | | |
+| | | | | The system processes the fluid pressure signal | | |
+| | | | | `Call (game)` | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | `Call (calculation, display)`  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| | | | The system detects the direction of the fluid | | | |
+| | | | `Event signal (Fluid direction signal)` | | | |
+| | | | | The system processes the fluid direction signal | | |
+| | | | | `Call (game)` | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | `Call (calculation, display)`  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| The adult male finishes using the toilet | | | | | | |
+| `Event signal (Fluid)` | | | | | | |
+| | | | The system detects fluid | | | |
+| | | | `Event signal (Fluid detection signal)` | | | |
+| | | | | The system processes the fluid pressure signal | | |
+| | | | | `Call (game)` | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | `Call (calculation, display)`  | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation |
+| | | | The system detects the direction of the fluid | | | |
+| | | | `Event signal (Fluid direction signal)` | | | |
+| | | | | The system processes the fluid direction signal | | |
+| | | | | `Call (game)` | | |
+| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | `Call (calculation, display)`  | |
+| | | | | | | The system displays the result of the game |
+| | | | | | | `Call (back)` |
+| The adult male keeps occupying the toilet | | | | | | |
+| `Event signal (not leaving)` | | | | | | |
+| | The system detects the same person occupying the toilet | | | | | |
+| | `Event signal (same person)` | | | | | |
+| | | | | The system processes the signal | | |
+| | | | | `Call (display)` | | |
+| | | | | | | The system displays messages indicating the adult male to leave |
+| | | | | | | `Call (back)` |
+
+
+
+
+
 
 # `table to be added`
 
