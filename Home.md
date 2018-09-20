@@ -1343,49 +1343,45 @@ Another way to analyze the system behavior is to identify system states. When tr
 | | | | | `Call (game)` | | | |
 | | | | | | The system performs the calculation based on the signal  | | Performing calculation |
 | | | | | | `Call (calculation, display)`  | | |
-
-
-
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| | | | The system detects the direction of the fluid | | | |
-| | | | `Event signal (Fluid direction signal)` | | | |
-| | | | | The system processes the fluid direction signal | | |
-| | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | `Call (calculation, display)`  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| The adult male finishes using the toilet | | | | | | |
-| `Event signal (Fluid)` | | | | | | |
-| | | | The system detects fluid | | | |
-| | | | `Event signal (Fluid detection signal)` | | | |
-| | | | | The system processes the fluid pressure signal | | |
-| | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | `Call (calculation, display)`  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| | | | The system detects the direction of the fluid | | | |
-| | | | `Event signal (Fluid direction signal)` | | | |
-| | | | | The system processes the fluid direction signal | | |
-| | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | `Call (calculation, display)`  | |
-| | | | | | | The system displays the result of the game |
-| | | | | | | `Call (back)` |
-| The adult male keeps occupying the toilet | | | | | | |
-| `Event signal (not leaving)` | | | | | | |
-| | The system detects the same person occupying the toilet | | | | | |
-| | `Event signal (same person)` | | | | | |
-| | | | | The system processes the signal | | |
-| | | | | `Call (display)` | | |
-| | | | | | | The system displays messages indicating the adult male to leave |
-| | | | | | | `Call (back)` |
+| | | | | | | The system reacts to the adult male through the game based on the calculation | Displaying the reaction on the screen |
+| | | | The system detects the direction of the fluid | | | | Detecting fluid |
+| | | | `Event signal (Fluid direction signal)` | | | | |
+| | | | | The system processes the fluid direction signal | | | Signal processing |
+| | | | | `Call (game)` | | | |
+| | | | | | The system performs the calculation based on the signal  | | Performing calculation |
+| | | | | | `Call (calculation, display)`  | | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation | Displaying reaction |
+| The adult male finishes using the toilet | | | | | | | |
+| `Event signal (Fluid)` | | | | | | | |
+| | | | The system detects fluid | | | | Detecting fluid |
+| | | | `Event signal (Fluid detection signal)` | | | | |
+| | | | | The system processes the fluid pressure signal | | | Signal processing |
+| | | | | `Call (game)` | | | |
+| | | | | | The system performs the calculation based on the signal  | | Performing calculation |
+| | | | | | `Call (calculation, display)`  | | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation | Displaying reaction |
+| | | | The system detects the direction of the fluid | | | | Detecting fluid |
+| | | | `Event signal (Fluid direction signal)` | | | | |
+| | | | | The system processes the fluid direction signal | | | Processing signal |
+| | | | | `Call (game)` | | | |
+| | | | | | The system performs the calculation based on the signal  | | Performing calculation |
+| | | | | | `Call (calculation, display)`  | | |
+| | | | | | | The system displays the result of the game | Displaying result |
+| | | | | | | `Call (back)` | |
+| The adult male keeps occupying the toilet | | | | | | | Detecting user not leaving |
+| `Event signal (not leaving)` | | | | | | | |
+| | The system detects the same person occupying the toilet | | | | | | Identifying the same user |
+| | `Event signal (same person)` | | | | | | |
+| | | | | The system processes the signal | | | Processing signal |
+| | | | | `Call (display)` | | | |
+| | | | | | | The system displays messages indicating the adult male to leave | Displaying ending message |
+| | | | | | | `Call (back)` | |
 
 
 
 
 
 
-# `table to be added`
 
 The corresponding graph made by using IBM Rational Rhapsody is presented below
 
