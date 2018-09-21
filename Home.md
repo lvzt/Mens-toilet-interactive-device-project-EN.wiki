@@ -1316,7 +1316,7 @@ More related graphs are in the supplementary
 Another way to analyze the system behavior is to identify system states. When transferring from one state to another, we keep track of how the system changes. This step is useful for finding unstable states during the process. The result is shown in the table below
 
 | An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem | System status |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | The adult male approaches the toilet | | | | | | | Displaying ad while waiting for people coming close |
 | `Event signal (Signal of human body)` | | | | | | | |
 | | The system detects human being nearby | | | | | | Detecting human being nearby|
