@@ -1313,7 +1313,7 @@ More related graphs are in the supplementary
 
 ### iv. Identify system states	
 
-Another way to analyze the system behavior is to identify system states. When transferring from one state to another, we keep track of how the system changes. This step is useful for finding unstable states during the process. The result is shown in the table below
+Another way to analyse the system behaviour is to identify system states. When switching from one state to another, we keep track of how the system changes. This step is helpful for finding unstable states during the process. The result is shown in the table below
 
 | An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem | System status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1377,19 +1377,22 @@ Another way to analyze the system behavior is to identify system states. When tr
 | | | | | | | The system displays messages indicating the adult male to leave | Displaying ending message |
 | | | | | | | `Call (back)` | |
 
-
-
-
-
-
-
 The corresponding graph made by using IBM Rational Rhapsody is presented below
 
 # `graph to be added`
 
-### v. Set targets for behavior	
+### v. Set targets for behaviour	
 
-The template is also useful for collecting other information, for example time related events or actions. It is updated and shown below
+The template is also useful for collecting other information, such as time related events or actions. It is updated and shown below
+
+
+
+
+
+
+
+
+
 
 # `table to be added`
 
