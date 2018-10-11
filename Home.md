@@ -1238,7 +1238,6 @@ The first step of behaviour design is to describe behaviours at the system level
 ### iii. Identify messages, triggers, and interfaces	
 Different subsystems provide different functions, which are triggered by different activities or events. Therefore we insert interfaces (between a subsystem and the context, or different subsystems) in the above template. All the interfaces are marked as grey in the template. For electronic and mechanic systems or software, it's easy to identify interfaces, as they need to response to signals, messages or function calls. The updated template is presented below,
 
-
 | An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
 | --- | --- | --- | --- | --- | --- | --- |
 | The adult male approaches the toilet | | | | | | |
@@ -1280,13 +1279,6 @@ Different subsystems provide different functions, which are triggered by differe
 | | | | The system detects fluid | | | |
 | | | | `Event signal (Fluid detection signal)` | | | |
 | | | | | The system processes the fluid pressure signal | | |
-| | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | `Call (calculation, display)`  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| | | | The system detects the direction of the fluid | | | |
-| | | | `Event signal (Fluid direction signal)` | | | |
-| | | | | The system processes the fluid direction signal | | |
 | | | | | `Call (game)` | | |
 | | | | | | The system performs the calculation based on the signal  | |
 | | | | | | `Call (calculation, display)`  | |
@@ -1360,13 +1352,6 @@ Another way to analyse the system behaviour is to identify system states. When s
 | | | | | | The system performs the calculation based on the signal  | | Performing calculation |
 | | | | | | `Call (calculation, display)`  | | |
 | | | | | | | The system reacts to the adult male through the game based on the calculation | Displaying reaction |
-| | | | The system detects the direction of the fluid | | | | Detecting fluid |
-| | | | `Event signal (Fluid direction signal)` | | | | |
-| | | | | The system processes the fluid direction signal | | | Processing signal |
-| | | | | `Call (game)` | | | |
-| | | | | | The system performs the calculation based on the signal  | | Performing calculation |
-| | | | | | `Call (calculation, display)`  | | |
-| | | | | | | The system displays the result of the game | Displaying result |
 | | | | | | | `Call (back)` | |
 | The adult male keeps occupying the toilet | | | | | | | Detecting user not leaving |
 | `Event signal (not leaving)` | | | | | | | |
