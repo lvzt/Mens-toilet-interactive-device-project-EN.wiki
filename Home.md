@@ -1415,25 +1415,17 @@ The template is also useful for collecting other information, such as time relat
 | | | | | `Call (game)` | | | | |
 | | | | | | The system performs the calculation based on the signal  | | Performing calculation | |
 | | | | | | `Call (calculation, display)`  | | | |
-
-
-| | | | | | | The system reacts to the adult male through the game based on the calculation | Displaying reaction | 
-| | | | The system detects the direction of the fluid | | | | Detecting fluid |
-| | | | `Event signal (Fluid direction signal)` | | | | |
-| | | | | The system processes the fluid direction signal | | | Processing signal |
-| | | | | `Call (game)` | | | |
-| | | | | | The system performs the calculation based on the signal  | | Performing calculation |
-| | | | | | `Call (calculation, display)`  | | |
-| | | | | | | The system displays the result of the game | Displaying result |
-| | | | | | | `Call (back)` | |
+| | | | | | | The system reacts to the adult male through the game based on the calculation | Displaying reaction | 5 seconds |
+| | | | | | | Call (back) | | |
 | The adult male keeps occupying the toilet | | | | | | | Detecting user not leaving |
 | `Event signal (not leaving)` | | | | | | | |
-| | The system detects the same person occupying the toilet | | | | | | Identifying the same user |
-| | `Event signal (same person)` | | | | | | |
-| | | | | The system processes the signal | | | Processing signal |
-| | | | | `Call (display)` | | | |
-| | | | | | | The system displays messages indicating the adult male to leave | Displaying ending message |
-| | | | | | | `Call (back)` | |
+
+| | The system detects the same person occupying the toilet | | | | | | Identifying the same user | 0.5 second |
+| | `Event signal (same person)` | | | | | | | |
+| | | | | The system processes the signal | | | Processing signal | |
+| | | | | `Call (display)` | | | | |
+| | | | | | | The system displays messages indicating the adult male to leave | Displaying ending message | |
+| | | | | | | `Call (back)` | | |
 
 
 
