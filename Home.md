@@ -1419,7 +1419,6 @@ The template is also useful for collecting other information, such as time relat
 | | | | | | | Call (back) | | |
 | The adult male keeps occupying the toilet | | | | | | | Detecting user not leaving |
 | `Event signal (not leaving)` | | | | | | | |
-
 | | The system detects the same person occupying the toilet | | | | | | Identifying the same user | 0.5 second |
 | | `Event signal (same person)` | | | | | | | |
 | | | | | The system processes the signal | | | Processing signal | |
