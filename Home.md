@@ -1370,7 +1370,6 @@ The corresponding graph made by using IBM Rational Rhapsody is presented below
 
 The template is also useful for collecting other information, such as time related events or actions. It is updated and shown below
 
-
 | An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem | System status | Time |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | The adult male approaches the toilet | | | | | | | Displaying ad while waiting for people coming close | |
@@ -1426,18 +1425,14 @@ The template is also useful for collecting other information, such as time relat
 | | | | | | | The system displays messages indicating the adult male to leave | Displaying ending message | |
 | | | | | | | `Call (back)` | | |
 
-
-
-
-
-
-
-
-# `table to be added`
-
 ### vi. Extract functional requirements to originating requirements	
 
-The running description template may help the team focus on the whole system, instead of a single subsystem. We made different templates for different use cases. After combining all the templates, we get function requirements. The requirements are goal-oriented, as each of them corresponds to one or multiple functions. The summarized function requirements are listed in the table below.
+The running description template may help the team focus on the whole system behaviour, instead of subsystem behaviours. Different templates are made for different use cases. After combining all the templates, we can work out the function requirements. Here the requirements are goal-oriented, since each of them corresponds to one or multiple functions. The summarized function requirements are listed in the table below.
+
+| Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
+| --- | --- | --- | --- | --- | --- |
+| The system can detect human being nearby | The system can detect human sound | The system detects fluid | 
+
 
 # `table to be added`
 
