@@ -1431,7 +1431,10 @@ The running description template may help the team focus on the whole system beh
 
 | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
 | --- | --- | --- | --- | --- | --- |
-| The system can detect human being nearby | The system can detect human sound | The system detects fluid | 
+| The system can detect human being nearby | The system can detect human sound | The system detects fluid pressure | The system can process the human body detection signal | The system can react to the adult male through the game based on the calculation | The system can display the reaction on the screen |
+| The system can detect the same person occupying the toilet | | The system can detect the direction of the fluid | 
+
+
 
 
 # `table to be added`
