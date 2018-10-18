@@ -396,7 +396,7 @@ Based on the analysis of major and minor use cases, function requirements of the
 | OR3 | The device can detect approaching human being | Body detection |
 | OR4 | The device can display game instructions | Instruction display |
 | OR5 | The device can detect the sound of human being | Sound detection |
-| OR6 | The device can count down to start the game | Counting Down |
+| OR6 | The device can count down to start the game | Countdown |
 | OR7 | The device can detect fluid | Fluid detection |
 | OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
 | OR9 | The device can calculate and display the result of the game | Result display |
@@ -830,7 +830,7 @@ Before looking for creative solutions, first we need to analyze the problems. As
 | OR3 | The device can detect approaching human being | Body detection |
 | OR4 | The device can display game instructions | Instruction display |
 | OR5 | The device can detect the sound of human being | Sound detection |
-| OR6 | The device can count down to start the game | Counting Down |
+| OR6 | The device can count down to start the game | Countdown |
 | OR7 | The device can detect fluid | Fluid detection |
 | OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
 | OR9 | The device can calculate and display the result of the game | Result display |
@@ -1256,7 +1256,7 @@ Different subsystems provide different functions, which are triggered by differe
 | | | | | The system processes the sound signal | | |
 | | | | | `Call (display)` | | |
 | | | | | | | The system counts down to start the game |
-| | | | | | | _**The system can display advertisement again if no fluid detected in the end of counting**_ |
+| | | | | | | _**The system can display advertisement again if no fluid detected in the end of countdown**_ |
 | | | | | | | `Call (back)` |
 | The adult male starts to use the toilet | | | | | | |
 | `Event signal (Fluid)` | | | | | | |
@@ -1324,8 +1324,8 @@ Another way to analyse the system behaviour is to identify system states. When s
 | | | `Event signal (Sound detection signal)` | | | | | |
 | | | | | The system processes the sound signal | | | Signal processing |
 | | | | | `Call (display)` | | | |
-| | | | | | | The system counts down to start the game | Counting down |
-| | | | | | | _**The system can display advertisement again if no fluid detected in the end of counting**_ | |
+| | | | | | | The system counts down to start the game | Countdown |
+| | | | | | | _**The system can display advertisement again if no fluid detected in the end of countdown**_ | |
 | | | | | | | `Call (back)` | |
 | The adult male starts to use the toilet | | | | | | | |
 | `Event signal (Fluid)` | | | | | | | |
@@ -1387,8 +1387,8 @@ The template is also useful for collecting other information, such as time relat
 | | | `Event signal (Sound detection signal)` | | | | | | |
 | | | | | The system processes the sound signal | | | Signal processing | |
 | | | | | `Call (display)` | | | | |
-| | | | | | | The system counts down to start the game | Counting down | |
-| | | | | | | _**The system can display advertisement again if no fluid detected in the end of counting**_ | | 5 seconds |
+| | | | | | | The system counts down to start the game | Countdown | |
+| | | | | | | _**The system can display advertisement again if no fluid detected in the end of countdown**_ | | 5 seconds |
 | | | | | | | `Call (back)` | | |
 | The adult male starts to use the toilet | | | | | | | | |
 | `Event signal (Fluid)` | | | | | | | | |
@@ -1431,17 +1431,31 @@ The running description template may help the team focus on the whole system beh
 
 | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
 | --- | --- | --- | --- | --- | --- |
-| The system can detect human being nearby | The system can detect human sound | The system detects fluid pressure | The system can process the human body detection signal | The system can react to the adult male through the game based on the calculation | The system can display the reaction on the screen |
-| The system can detect the same person occupying the toilet | | The system can detect the direction of the fluid | 
-
-
-
-
-# `table to be added`
+| The system can detect human being nearby | The system can detect human sound | The system detects fluid pressure | The system can process the human body detection signal | The system can react to the adult male through the game based on the calculation of the fluid pressure | The system can display the reaction on the screen |
+| The system can detect the same person occupying the toilet | | The system can detect the direction of the fluid | The system can process the sound signal | The system can react to the adult male through the game based on the calculation of the fluid direction | The system can display ad again if no instruction is detected for a certain time | 
+| | | | The system can process the liquid pressure signal | | The system can the display countdown timer |
+| | | | The system can process the liquid direction signal | | The system can display ad while no liquid is detected by the end of the countdown |
+| | | | | | The system can display the result of the game based on the calculation |
+| | | | | | The system can display messages indicating the adult male to leave |
 
 ### vii. Trace derived requirements to original requirements	
 
-Through the previously analysis, we have a better understanding of the requirements. During this process, many derived requirements may appear. Here we trace the derived requirements to original requirements, check if there are conflicts and solve them by modifying the functional requirements. The result is listed in the table below
+Through the previously analysis, we have a better understanding of the functional requirements. During this process, many derived requirements may appear. Here we trace the derived requirements to the original requirements, check if there are conflicts and solve them by modifying the functional requirements. The result is listed in the table below
+
+| No. | Derived requirements | function name |
+| --- | --- | --- |
+| DR 1 | The system can detect human being nearby | Body detection |
+| DR 2 | The system can detect human sound | Sound detection | 
+| DR 3 | The system detects fluid pressure | Liquid detection |
+| DR 4 | The system can detect the direction of the fluid | Liquid detection |
+| DR 5 | The system can process the human body detection signal | Signal processing |
+| DR 6 | The system can process the sound signal | Signal processing |
+| DR 7 | The system can process the liquid pressure signal | Liquid detection |
+| DR 8 | The system can process the liquid direction signal | Liquid detection |
+| DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | Game |
+| DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | Game |
+
+
 
 # `table to be added (only one is enough)`
 
