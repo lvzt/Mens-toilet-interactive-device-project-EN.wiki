@@ -1433,7 +1433,7 @@ The running description template may help the team focus on the whole system beh
 | --- | --- | --- | --- | --- | --- |
 | The system can detect human being nearby | The system can detect human sound | The system detects fluid pressure | The system can process the human body detection signal | The system can react to the adult male through the game based on the calculation of the fluid pressure | The system can display the reaction on the screen |
 | The system can detect the same person occupying the toilet | | The system can detect the direction of the fluid | The system can process the sound signal | The system can react to the adult male through the game based on the calculation of the fluid direction | The system can display ad again if no instruction is detected for a certain time | 
-| | | | The system can process the liquid pressure signal | | The system can the display countdown timer |
+| | | | The system can process the liquid pressure signal | | The system can display countdown timer |
 | | | | The system can process the liquid direction signal | | The system can display ad while no liquid is detected by the end of the countdown |
 | | | | | | The system can display the result of the game based on the calculation |
 | | | | | | The system can display messages indicating the adult male to leave |
@@ -1454,16 +1454,54 @@ Through the previously analysis, we have a better understanding of the functiona
 | DR 8 | The system can process the liquid direction signal | Liquid detection |
 | DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | Game |
 | DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | Game |
+| DR 11 | The system can display instructions | Display |
+| DR 12 | The system can display ad again if no instruction is detected for a certain time | Display |
+| DR 13 | The system can display countdown | Display |
+| DR 14 | The system can display ad while no liquid is detected by the end of the countdown | Display |
+| DR 15 | The system can display the result of the game based on the calculation | Display |
+| DR 16 | The system can detect the same person occupying the toilet | Body detection |
+| DR 17 | The system can display messages indicating the adult male to leave | Display |
+
+Base on the table above, we can trace derived requirements to original requirements.
+
+| No. | Derived requirements | function name | Trace to |
+| --- | --- | --- | --- |
+| DR 1 | The system can detect human being nearby | Body detection | OR 3 |
+| DR 2 | The system can detect human sound | Sound detection | OR 5 |
+| DR 3 | The system detects fluid pressure | Liquid detection | OR 7 |
+| DR 4 | The system can detect the direction of the fluid | Liquid detection | OR 8 |
+| DR 5 | The system can process the human body detection signal | Signal processing | OR 3 |
+| DR 6 | The system can process the sound signal | Signal processing | OR 5 |
+| DR 7 | The system can process the liquid pressure signal | Liquid detection | OR 8 |
+| DR 8 | The system can process the liquid direction signal | Liquid detection | OR 8 | 
+| DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | Game | OR 9 |
+| DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | Game | OR 9 |
+| DR 11 | The system can display instructions | Display | OR 4 |
+| DR 12 | The system can display ad again if no instruction is detected for a certain time | Display | OR 1 |
+| DR 13 | The system can display countdown | Display | OR 6 |
+| DR 14 | The system can display ad while no liquid is detected by the end of the countdown | Display | OR 1 |
+| DR 15 | The system can display the result of the game based on the calculation | Display | OR 9 |
+| DR 16 | The system can detect the same person occupying the toilet | Body detection | OR 10 |
+| DR 17 | The system can display messages indicating the adult male to leave | Display | OR 10 |
+
+Combining the derived requirements table with the original requirements table, we get the tracing matrix
 
 
 
-# `table to be added (only one is enough)`
 
-Base on the table above, we can construct the tracing matrix
 
-#  `table to be added`
+| | | The device can display ad when idling | The device can receive the ad to be displayed | The device can detect approaching human being | The device can display game instructions | The device can detect the sound of human being | The device can countdown to start the game | The device can detect fluid |  The device can interact with the user based on the pressure and direction of the fluid | The device can calculate and display the result of the game | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | OR1 | OR2 | OR 3 | OR 4 | OR 5 | OR 6 | OR 7 | OR 8 | OR 9 | OR 10 |
+
+
+
 
 From the matrix above we can find the original requirements that do no have a corresponding derived requirement. They are converted directly to derived requirements and listed in the table below
+
+
+
+
 
 # `table to be added`
 
