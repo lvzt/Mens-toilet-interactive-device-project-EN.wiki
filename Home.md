@@ -1468,7 +1468,7 @@ Base on the table above, we can trace derived requirements to original requireme
 | --- | --- | --- | --- |
 | DR 1 | The system can detect human being nearby | Body detection | OR 3 |
 | DR 2 | The system can detect human sound | Sound detection | OR 5 |
-| DR 3 | The system detects fluid pressure | Liquid detection | OR 7 |
+| DR 3 | The system can detect fluid pressure | Liquid detection | OR 7 |
 | DR 4 | The system can detect the direction of the fluid | Liquid detection | OR 8 |
 | DR 5 | The system can process the human body detection signal | Signal processing | OR 3 |
 | DR 6 | The system can process the sound signal | Signal processing | OR 5 |
@@ -1486,19 +1486,32 @@ Base on the table above, we can trace derived requirements to original requireme
 
 Combining the derived requirements table with the original requirements table, we get the tracing matrix
 
-
-
-
-
 | | | The device can display ad when idling | The device can receive the ad to be displayed | The device can detect approaching human being | The device can display game instructions | The device can detect the sound of human being | The device can countdown to start the game | The device can detect fluid |  The device can interact with the user based on the pressure and direction of the fluid | The device can calculate and display the result of the game | The device can display the message to suggest that the user shall finish using the toilet as soon as possible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | OR1 | OR2 | OR 3 | OR 4 | OR 5 | OR 6 | OR 7 | OR 8 | OR 9 | OR 10 |
-
-
-
+| DR 1 | The system can detect human being nearby | | | X | | | | | | | |
+| DR 2 | The system can detect human sound | | | | | X | | | | | |
+| DR 3 | The system can detect fluid pressure | | | | | | | X | | | |
+| DR 4 | The system can detect the direction of the fluid | | | | | | | | X | | |
+| DR 5 | The system can process the human body detection signal | | | | | | | | X | | |
+| DR 6 | The system can process the sound signal | Signal processing | | | | | | | | X | | |
+| DR 7 | The system can process the liquid pressure signal | Liquid detection | | | | | | | | X | | |
+| DR 8 | The system can process the liquid direction signal | Liquid detection | | | | | | | | X | | |
+| DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | | | | | | | | | X | |
+| DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | | | | | | | | | X | |
+| DR 11 | The system can display instructions | | | | X | | | | | | |
+| DR 12 | The system can display ad again if no instruction is detected for a certain time | X | | | | | | | | | |
+| DR 13 | The system can display countdown | | | | | | X | | | | |
+| DR 14 | The system can display ad while no liquid is detected by the end of the countdown | X | | | | | | | | | |
+| DR 15 | The system can display the result of the game based on the calculation | | | | | | | | | X | |
+| DR 16 | The system can detect the same person occupying the toilet | | | | | | | | | | X |
+| DR 17 | The system can display messages indicating the adult male to leave | | | | | | | | | | X |
 
 From the matrix above we can find the original requirements that do no have a corresponding derived requirement. They are converted directly to derived requirements and listed in the table below
 
+| No. | Derived requirements | function name | Trace to |
+| --- | --- | --- | --- |
+| Dr 18 | The system can receive the ad to be displayed | Message receiving | OR 2 |
 
 
 
