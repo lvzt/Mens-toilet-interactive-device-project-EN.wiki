@@ -1513,24 +1513,24 @@ From the matrix above we can find the original requirements that do no have a co
 | --- | --- | --- | --- |
 | Dr 18 | The system can receive the ad to be displayed | Message receiving | OR 2 |
 
-
-
-
-# `table to be added`
-
 ### viii. The centrality of the operational description template	
 
-Now we switch back to the running description template. On the left side is the user. Based on the user behavior we can define the norm for the user interface, which can be used for editing the user manual. Base on the behavior description of each subsystem, the requirement norm for each subsystem are defined. What's more, through analyzing the template, norm for test and interface requirement can also be defined.
+Now we switch back to the operational description template. User is on the left. Based on the user behaviour we can define the norm for the user interface, which can be used for editing the user manual. The requirement norm for each subsystem can be defined based on their behaviour description. What's more, through analysing the template, the test norm and interface requirement norm can also be defined.
+
 
 # `table to be added`
+
 
 ## b) Design the flow and control	
 
-To avoid lost in details during function analysis, here we perform two different method, one based on functions, the other based on state changes. 
+To avoid getting lost in the details during function analysis, we use two different methods, one based on functions, the other based on status changes. 
 
 ### i. Identify functional relationships	
 
-System behaviors can be seen as interactions between different subsystems to realize different functions. We describe the behaviors using the function matrix, which is generated from function requirements. 
+System behaviours can be seen as functional interactions between different subsystems. We describe the behaviours using the functional matrix, which is generated from the derived functional requirements. 
+
+
+
 
 # `table to be added`
 
