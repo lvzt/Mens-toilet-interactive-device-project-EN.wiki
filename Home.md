@@ -1529,7 +1529,7 @@ To avoid getting lost in the details during function analysis, we use two differ
 
 System behaviours can be seen as functional interactions between different subsystems. We describe the behaviours using the functional matrix, which is generated from the derived functional requirements. 
 
-
+| | Body detection | Sound detection | Fluid detection | Data processing | Game | Display | Message receiving | Automatic power saving mode |
 
 
 # `table to be added`
