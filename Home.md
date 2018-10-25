@@ -1529,16 +1529,22 @@ To avoid getting lost in the details during function analysis, we use two differ
 
 System behaviours can be seen as functional interactions between different subsystems. We describe the behaviours using the functional matrix, which is generated from the derived functional requirements. 
 
-| | Body detection | Sound detection | Fluid detection | Data processing | Game | Display | Message receiving | Automatic power saving mode |
+| | Body detection | Sound detection | Fluid detection | Data processing | Game | Display | Message receiving | Automatic power saving |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Column is applied or has influence on row | In case any human being approaching the device and cause the system generate signals | In case sound is produced and cause the system generate signals | In case fluid is produced and cause the system generate signals | | | | | |
-| Body detection | > | prior to | | cause | | | | |
-| Sound detection | | > | prior to | cause | | | | |
+| Body detection | --- | prior to | | cause | | | | |
+| Sound detection | | --- | prior to | cause | | | | |
+| Fluid detection | | | --- | cause | | | | |
+| Data processing | | | | --- | call | call | | cause |
+| Game | | | | | --- | call | | |
+| Display | | | | | | --- | call | |
+| Message receiving | | | | | | | --- | |
+| Automatic power saving | | | | | | | | --- | 
 
 
 # `table to be added`
 
-Note that entries below the diagonal are empty, otherwise the device will fall in deadlock.
+Note that the entries below the diagonal are empty, otherwise the device will fall into deadlock or infinite loop.
 
 ### ii. Summarize state changes	
 
