@@ -1501,7 +1501,7 @@ Combining the derived requirements table with the original requirements table, w
 | DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | | | | | | | | | X | |
 | DR 11 | The system can display instructions | | | | X | | | | | | |
 | DR 12 | The system can display ad again if no instruction is detected for a certain time | X | | | | | | | | | |
-| DR 13 | The system can display countdown | | | | | | X | | | | |
+| DR 13 | The system can display countdown timer | | | | | | X | | | | |
 | DR 14 | The system can display ad while no liquid is detected by the end of the countdown | X | | | | | | | | | |
 | DR 15 | The system can display the result of the game based on the calculation | | | | | | | | | X | |
 | DR 16 | The system can detect the same person occupying the toilet | | | | | | | | | | X |
@@ -1541,14 +1541,16 @@ System behaviours can be seen as functional interactions between different subsy
 | Message receiving | | | | | | | --- | |
 | Automatic power saving | | | | | | | | --- | 
 
-
-# `table to be added`
-
 Note that the entries below the diagonal are empty, otherwise the device will fall into deadlock or infinite loop.
 
 ### ii. Summarize state changes	
 
-Here we focus on state changes and event triggers. Through analyzing the function matrix, we have a good understanding of system behaviors. Through the analysis of state change matrix, we can double-check if any system states are omitted in the previous step. As we can see from the table below, there are non-empty entries below the diagonal, which suggests that the system might be in abnormal states. 
+As mentioned above, another way to describe the system behaviours is to implement the status changing matrix, which is focused on status changing and event triggering. Through analysing the function matrix, we have a better understanding on the system behaviours. Through status changing matrix, we can double-check if any system states are omitted in the previous step. As we can see from the table below, there are non-empty entries below the diagonal, which suggests that the system might be in abnormal states. 
+
+| (Event) changes system status (row) to status (column) | Display ad and wait for human being approaching | Detected human being nearby | Process body detection signal | Display instructions | Detected human sound | Process sound signal | Display countdown timer | Detected fluid pressure | Process fluid pressure signal | Perform calculation based on pressure signal | Detected fluid direction | Process fluid direction signal | Perform calculation based on direction signal | Display game result | Detected same user | Display message indicating the user should leave |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+
 
 # `table to be added`
 
