@@ -1549,7 +1549,22 @@ As mentioned above, another way to describe the system behaviours is to implemen
 
 | (Event) changes system status (row) to status (column) | Display ad and wait for human being approaching | Detected human being nearby | Process body detection signal | Display instructions | Detected human sound | Process sound signal | Display countdown timer | Detected fluid pressure | Process fluid pressure signal | Perform calculation based on pressure signal | Detected fluid direction | Process fluid direction signal | Perform calculation based on direction signal | Display game result | Detected same user | Display message indicating the user should leave |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-
+| Display ad and wait for human being approaching | --- | Human being approaching | | | | | | | | | | | | | | |
+| Detected human being nearby | | --- | Send out signal which is received properly | | | | | | | | | | | | | |
+| Process body detection signal | | | --- | Play | | | | | | | | | | | | |
+| Display instructions | Body detection signal disappears | | | --- | | | | | | | | | | | | |
+| Detected human sound | | | | | --- | Send out signal which is received properly | | | | | | | | | | |
+| Process sound signal | | | | | | --- | Play | | | | | | | | | |
+| Display countdown timer | Sound signal disappears | | | | | | --- | | | | | | | | | |
+| Detected fluid pressure | | | | | | | | --- | Send out signal which is received properly | | | | | | | |
+| Process fluid pressure signal | | | | | | | | | --- | Transfer | | | | | | |
+| Perform calculation based on pressure signal | | | | | | | | | | --- | | | | Transfer | | |
+| Detected fluid direction | | | | | | | | | | | --- | Send out signal which is received properly | | | | |
+| Process fluid direction signal | | | | | | | | | | | | --- | Transfer | | | |
+| Perform calculation based on direction signal | | | | | | | | | | | | | --- | Transfer | | |
+| Display game result | Game over & User leaves | | | | | | | | | | | | | --- | Detected human being nearby | Play |
+| Detected same user | | | Send out signal which is received properly | | | | | | | | | | | --- | |
+| Display message indicating the user should leave | Body detection signal disappears | | | | | | | | | | | | | | --- |
 
 
 # `table to be added`
