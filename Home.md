@@ -1563,8 +1563,8 @@ As mentioned above, another way to describe the system behaviours is to implemen
 | Process fluid direction signal | | | | | | | | | | | | --- | Transfer | | | |
 | Perform calculation based on direction signal | | | | | | | | | | | | | --- | Transfer | | |
 | Display game result | Game over & User leaves | | | | | | | | | | | | | --- | Detected human being nearby | Play |
-| Detected same user | | | Send out signal which is received properly | | | | | | | | | | | --- | |
-| Display message indicating the user should leave | Body detection signal disappears | | | | | | | | | | | | | | --- |
+| Detected same user | | | Send out signal which is received properly | | | | | | | | | | | | --- | |
+| Display message indicating the user should leave | Body detection signal disappears | | | | | | | | | | | | | | | --- |
 
 
 
