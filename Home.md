@@ -1567,6 +1567,8 @@ As mentioned above, another way to describe the system behaviours is to implemen
 | Display message indicating the user should leave | Body detection signal disappears | | | | | | | | | | | | | | --- |
 
 
+
+
 # `table to be added`
 
 In the table above a deadlock state is marked with bold borders. Below is the state change graph. Within the square is the system state. Lines represent paths, with events indicated above them. 
