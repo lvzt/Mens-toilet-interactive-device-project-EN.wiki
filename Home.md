@@ -1550,34 +1550,45 @@ As mentioned above, another way to describe the system behaviours is to implemen
 | (Event) changes system status (row) to status (column) | Display ad and wait for human being approaching | Detected human being nearby | Process body detection signal | Display instructions | Detected human sound | Process sound signal | Display countdown timer | Detected fluid pressure | Process fluid pressure signal | Perform calculation based on pressure signal | Detected fluid direction | Process fluid direction signal | Perform calculation based on direction signal | Display game result | Detected same user | Display message indicating the user should leave |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Display ad and wait for human being approaching | --- | Human being approaching | | | | | | | | | | | | | | |
-| Detected human being nearby | | --- | Send out signal which is received properly | | | | | | | | | | | | | |
+| Detected human being nearby | | --- | Send out signal to be received | | | | | | | | | | | | | |
 | Process body detection signal | | | --- | Play | | | | | | | | | | | | |
 | Display instructions | Body detection signal disappears | | | --- | | | | | | | | | | | | |
-| Detected human sound | | | | | --- | Send out signal which is received properly | | | | | | | | | | |
+| Detected human sound | | | | | --- | Send out signal to be received | | | | | | | | | | |
 | Process sound signal | | | | | | --- | Play | | | | | | | | | |
 | Display countdown timer | Sound signal disappears | | | | | | --- | | | | | | | | | |
-| Detected fluid pressure | | | | | | | | --- | Send out signal which is received properly | | | | | | | |
+| Detected fluid pressure | | | | | | | | --- | Send out signal to be received | | | | | | | |
 | Process fluid pressure signal | | | | | | | | | --- | Transfer | | | | | | |
 | Perform calculation based on pressure signal | | | | | | | | | | --- | | | | Transfer | | |
-| Detected fluid direction | | | | | | | | | | | --- | Send out signal which is received properly | | | | |
+| Detected fluid direction | | | | | | | | | | | --- | Send out signal to be received | | | | |
 | Process fluid direction signal | | | | | | | | | | | | --- | Transfer | | | |
 | Perform calculation based on direction signal | | | | | | | | | | | | | --- | Transfer | | |
 | Display game result | Game over & User leaves | | | | | | | | | | | | | --- | Detected human being nearby | Play |
-| Detected same user | | | Send out signal which is received properly | | | | | | | | | | | | --- | |
+| Detected same user | | | Send out signal to be received | | | | | | | | | | | | --- | |
 | Display message indicating the user should leave | Body detection signal disappears | | | | | | | | | | | | | | | --- |
 
+In the table above a deadlock state is marked with bold borders. Below is the state change graph. Within the square is the system status. Lines represent paths, with events indicated above them. Each route is a single loop. 
 
+# `pic to be added`
 
-
-# `table to be added`
-
-In the table above a deadlock state is marked with bold borders. Below is the state change graph. Within the square is the system state. Lines represent paths, with events indicated above them. 
 
 ## c) Design the structure	
 
 ### i. Identify interfaces and finalize subsystems	
 
-Here we use interface matrix to identify and analyze interfaces. Outside entities and inside components are listed in the top row and left column of the matrix. The other units are interfaces, which describe messages or events transferred between subsystems. The identified interfaces are recorded in the interface control document. 
+Here we use interface matrix to identify and analyse interfaces. Outer entities and inner components are listed in the top row and left column of the matrix. The rest are interfaces, which describe messages or events transferred between subsystems. The identified interfaces are recorded in the interface control document. 
+
+| (Event) | Human being who is going to use the toilet | Shopping mall | Body detection system | Sound detection system | Fluid detection system | Data processing system | Game system | Display system |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Human being who is going to use the toilet | --- | | Human being approaching; The same user does not leave | Human being make sound | Human being release liquid in the urinal | Switch to power saving mode when idling for too long | | |
+| Shopping mall | | --- | | | | | | Display ad |
+| Body detection system | | | --- | | | Send out signal to be received; Switch to power saving mode when idling for too long | | |
+| Sound detection system | | | | --- | | Send out signal to be received | | |
+| Fluid detection system | | | | | --- | Send out signal to be received | | |
+| Data processing system | | | | | | --- | Signal transfer | Signal transfer | 
+| Game system | | | | | | | --- | Transfer signal |
+| Display system | | Receive ad to be displayed | | | | | Receive signal and display | --- |
+
+
 
 # `table to be added`
 
