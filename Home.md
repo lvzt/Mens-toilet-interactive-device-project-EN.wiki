@@ -1588,11 +1588,17 @@ Here we use interface matrix to identify and analyse interfaces. Outer entities 
 | Game system | | | | | | | --- | Transfer signal |
 | Display system | | Receive ad to be displayed | | | | | Receive signal and display | --- |
 
+If we remove the outside entities from the above matrix, we will get the design structure matrix. This is very useful when multiple teams cooperate to accomplish the task. Usually different team works on different subsystem. **It's very important that all the teams have the same definition for every interface**. 
 
+| (Event) | Body detection system | Sound detection system | Fluid detection system | Data processing system | Game system | Display system |
+| --- | --- | --- | --- | --- | --- | --- |
+| Body detection system | --- | | | Send out signal to be received; Switch to power saving mode when idling for too long | | |
+| Sound detection system | | --- | | Send out signal to be received | | |
+| Fluid detection system | | | --- | Send out signal to be received | | |
+| Data processing system | | | | --- | Transfer signal | Transfer signal |
+| Game system | | | | | --- | Transfer signal |
+| Display system | | | | | Receive signal and display | --- |
 
-# `table to be added`
-
-If we remove outside entities from the above matrix, we will get design structure matrix. This is very useful for multiple teams to cooperate and accomplish the task. Usually different team works on different subsystem. It's very important that all the teams have the same definition for every interface. 
 
 # `table to be added`
 
