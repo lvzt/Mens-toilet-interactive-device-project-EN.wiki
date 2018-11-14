@@ -1599,14 +1599,21 @@ If we remove the outside entities from the above matrix, we will get the design 
 | Game system | | | | | --- | Transfer signal |
 | Display system | | | | | Receive signal and display | --- |
 
-
-# `table to be added`
-
-The above matrix is arranged to have most of the contents above the diagonal, and most of the messages or events are in the column of data processing system. The matrix suggest that game system, data processing system and display system are closely related. To reduce system errors, it's better to develop these three systems at the same time. Therefore, we combine them as one, namely display, game and data processing system.
+The above matrix should be adjusted to have most of the non-empty entries above the diagonal. What's more, subsystems that have more interactions between each other should be merged to one super subsystem. In our case, from the matrix we can see that the game system, data processing system and display system are closely related. To avoid potential errors, it's better to develop these three systems at the same time. Therefore, we combine them as one, namely display, game and data processing system.
 
 ### ii. Document links	
 
-This step is to analyze the way that different subsystems communicate and interact with each other through their interfaces. Here links may refer to RS232, Ethernet, Wi-Fi, USB etc.
+In step we study how different subsystems should communicate and interact with each other through their interfaces. Here links may refer to RS232, Ethernet, Wi-Fi, USB etc.
+
+| (Event) | Human being who is going to use the toilet | Body detection system | Sound detection system | Fluid detection system | Data, game and display system |
+| --- | --- | --- | --- | --- | --- |
+| Human being who is going to use the toilet | --- | Approach the device | Send out sound | Release urine in the urinal | |
+| Body detection system | | --- | | | Send out electric signal |
+| Sound detection system | | | --- | | Send out electric signal |
+| Fluid detection system | | | | --- | Send out electric signal |
+| Data, game and display system | | | | | --- | 
+
+
 
 # `table to be added`
 
