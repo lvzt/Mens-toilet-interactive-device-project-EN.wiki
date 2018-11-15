@@ -1613,15 +1613,20 @@ In step we study how different subsystems should communicate and interact with e
 | Fluid detection system | | | | --- | Send out electric signal |
 | Data, game and display system | | | | | --- | 
 
-
-
-# `table to be added`
-
 ### iii. Identify emergent interactions	
 
-We use matrix to display all kinds of relationships. These analysis are follow the procedure from use cases to function analysis. Now we need to consider some unexpected side-effects which might rise from different subsystems. These emergent interactions may occur due to friction, vibration, heat, etc., which are common among mechanical systems but rare among software systems. We use interaction matrix to analyze these side-effects. Afterwards, we may consider to add new requirements or even subsystems to control the side-effects. 
+Matrix is very useful as it can reveal relationships between different components, changing of status, interfaces between different subsystems, etc. All the analysis follow the same procedure -- from use cases to function analysis. Now we need to consider some unexpected side-effects which might rise from different subsystems. These emergent interactions may occur due to friction, vibration, heat, etc., which are common among mechanical systems but rare among software systems. We use interaction matrix to analyse these side-effects. Afterwards, we may consider to add new requirements or even subsystems to control the side-effects. 
 
-# `table to be added`
+| Side-effect | Human being who is going to use the toilet | Body detection system | Sound detection system | Fluid detection system | Data, game and display system |
+| --- | --- | --- | --- | --- | --- |
+| Human being who is going to use the toilet | --- | | Noise | Erosion | |
+| Body detection system | | --- | | | |
+| Sound detection system | | | --- | | |
+| Fluid detection system | | | | --- | Leakage |
+| Data, game and display system | | | | | --- | 
+
+
+
 
 ### iv. Sketch a design concept	
 
