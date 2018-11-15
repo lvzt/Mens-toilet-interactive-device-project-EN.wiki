@@ -1625,16 +1625,17 @@ Matrix is very useful as it can reveal relationships between different component
 | Fluid detection system | | | | --- | Leakage |
 | Data, game and display system | | | | | --- | 
 
-
-
-
 ### iv. Sketch a design concept	
 
 Before substantiating the design of subsystems, we will sketch a design concept, which will be very useful later on. 
 
+
 ### v. Create a rough-cut bill of materials	
 
-From the design concept we can estimate types and quantities of raw materials we need, and their cost. We list them in an table, in the order of descending system or subsystem levels. Note that this step is necessary for estimating the cost, however, it does not mean that the design is fixed. Estimating the total cost at an early stage is rather important. A large part of the cost is from the materials. 
+From the previous elaborated design we can estimate the types and quantities of raw materials we need, and their cost. We sort them out in descending order of system and subsystem levels. Note that even though we work out the bill of materials, it does not mean that the design is fixed. However, it facilitates the cost estimation of each subsystems. Estimating the total cost at an early stage is rather important, and materials account for a large proportion of the total cost.
+
+
+
 
 # `table to be added`
 
