@@ -1652,11 +1652,29 @@ From the previous elaborated design we can estimate the types and quantities of 
 | 1.4.3 | | | Game subsystem | |
 | 1.4.3.1 | | | | Python |
 
+Based on the table above, we estimated the cost. The viability analysis is omitted here, as it requires professional knowledge. 
+
+| Rough-cut bill of materials | | | | | Material description | Unit | Quantity | Price | Summed price | Subsystem cost | Total cost |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Interactive Urinal Device | | | |
+| 1.1 | | Body detection system | | |
+| 1.1.1 | | | Infrared body detection sensor | |
+| 1.2 | | Sound detection system | | |
+| 1.2.1 | | | Sound detection sensor | |
+| 1.3 | | Fluid detection system | | |
+| 1.3.1 | | | Pressure sensor | |
+| 1.3.2 | | | Waterproof glue | |
+| 1.4 | | Data, game and display system | | |
+| 1.4.1 | | | Display subsystem | |
+| 1.4.1.1 | | | | Liquid crystal display |
+| 1.4.2 | | | Data processing subsystem | |
+| 1.4.2.1 | | | | PC |
+| 1.4.2.1 | | | | Embedded system |
+| 1.4.3 | | | Game subsystem | |
+| 1.4.3.1 | | | | Python |
 
 
-# `table to be added`
 
-From the table above, we present the cost in the table below. The viability analysis and professional knowledge are omitted here. 
 
 # `table to be added`
 
