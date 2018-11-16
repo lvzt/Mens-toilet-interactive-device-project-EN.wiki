@@ -1634,6 +1634,23 @@ Before substantiating the design of subsystems, we will sketch a design concept,
 
 From the previous elaborated design we can estimate the types and quantities of raw materials we need, and their cost. We sort them out in descending order of system and subsystem levels. Note that even though we work out the bill of materials, it does not mean that the design is fixed. However, it facilitates the cost estimation of each subsystems. Estimating the total cost at an early stage is rather important, and materials account for a large proportion of the total cost.
 
+| 1 | Interactive Urinal Device | | | |
+| --- | --- | --- | --- | --- |
+| 1.1 | | Body detection system | | |
+| 1.1.1 | | | Infrared body detection sensor | |
+| 1.2 | | Sound detection system | | |
+| 1.2.1 | | | Sound detection sensor | |
+| 1.3 | | Fluid detection system | | |
+| 1.3.1 | | | Pressure sensor | |
+| 1.3.2 | | | Waterproof glue | |
+| 1.4 | | Data, game and display system | | |
+| 1.4.1 | | | Display subsystem | |
+| 1.4.1.1 | | | | Liquid crystal display |
+| 1.4.2 | | | Data processing subsystem | |
+| 1.4.2.1 | | | | PC |
+| 1.4.2.1 | | | | Embedded system |
+| 1.4.3 | | | Game subsystem | |
+| 1.4.3.1 | | | | Python |
 
 
 
