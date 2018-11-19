@@ -1673,14 +1673,13 @@ Based on the table above, we estimated the cost. The viability analysis is omitt
 | 1.4.3 | | | Game subsystem | | | | | | | | |
 | 1.4.3.1 | | | | Python | | | 1 | Free | Free | Free | |
 
-
-
-
-# `table to be added`
-
 ### vi. Allocate target technical performance measure to subsystem	
 
-Through analyzing the house of quality we have gotten the initial requirements, including cost and liability. These targets should be allocated to subsystems, hence to guarantee that the requirements are satisfied in the end. Correspondingly, target technical performance measure should also be allocated to each subsystem. If the estimated cost is higher than expectation, the cutting of the cost of each subsystem should be calculated. Here we skip this step. 
+Through the analysis using the house of quality we have gotten the originating requirements, including the cost and liability. To guarantee that the requirements are satisfied in the end, the targets (including it's technical performance measure) should be allocated to corresponding subsystems. If the estimated cost is higher than expectation, cutting of the cost of each subsystem should be calculated. Here we skip this step. 
+
+
+
+
 
 # 6. Validate the design	
 
