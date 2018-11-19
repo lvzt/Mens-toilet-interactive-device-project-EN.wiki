@@ -1656,22 +1656,22 @@ Based on the table above, we estimated the cost. The viability analysis is omitt
 
 | Rough-cut bill of materials | | | | | Material description | Unit | Quantity | Price | Summed price | Subsystem cost | Total cost |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Interactive Urinal Device | | | |
-| 1.1 | | Body detection system | | |
-| 1.1.1 | | | Infrared body detection sensor | |
-| 1.2 | | Sound detection system | | |
-| 1.2.1 | | | Sound detection sensor | |
-| 1.3 | | Fluid detection system | | |
-| 1.3.1 | | | Pressure sensor | |
-| 1.3.2 | | | Waterproof glue | |
-| 1.4 | | Data, game and display system | | |
-| 1.4.1 | | | Display subsystem | |
-| 1.4.1.1 | | | | Liquid crystal display |
-| 1.4.2 | | | Data processing subsystem | |
-| 1.4.2.1 | | | | PC |
-| 1.4.2.1 | | | | Embedded system |
-| 1.4.3 | | | Game subsystem | |
-| 1.4.3.1 | | | | Python |
+| 1 | Interactive Urinal Device | | | | | | | | | | 3137.2 |
+| 1.1 | | Body detection system | | | | | | | | 8.2 | |
+| 1.1.1 | | | Infrared body detection sensor | | Module | Piece | 1 | 8.2 | 8.2 | | |
+| 1.2 | | Sound detection system | | | | | | | | 275 | |
+| 1.2.1 | | | Sound detection sensor | | Module | Piece | 1 | 275 | 275 | | |
+| 1.3 | | Fluid detection system | | | | | | | | 230 | |
+| 1.3.1 | | | Pressure sensor | | Module | Piece | 5 | 28 | 140 | | |
+| 1.3.2 | | | Waterproof glue | | | Bottle | 2 | 45 | 90 | | |
+| 1.4 | | Data, game and display system | | | | | | | | | |
+| 1.4.1 | | | Display subsystem | | | | | | | 2624 | |
+| 1.4.1.1 | | | | Liquid crystal display | | Piece | 1 | 289 | 289 | | |
+| 1.4.2 | | | Data processing subsystem | | | | | | | | |
+| 1.4.2.1 | | | | PC | | Set | 1 | 2300 | 2300 | | |
+| 1.4.2.1 | | | | Embedded system | | Piece | 1 | 35 | 35 | | |
+| 1.4.3 | | | Game subsystem | | | | | | | | |
+| 1.4.3.1 | | | | Python | | | 1 | Free | Free | Free | |
 
 
 
