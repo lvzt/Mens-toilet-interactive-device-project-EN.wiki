@@ -1677,25 +1677,28 @@ Based on the table above, we estimated the cost. The viability analysis is omitt
 
 Through the analysis using the house of quality we have gotten the originating requirements, including the cost and liability. To guarantee that the requirements are satisfied in the end, the targets (including it's technical performance measure) should be allocated to corresponding subsystems. If the estimated cost is higher than expectation, cutting of the cost of each subsystem should be calculated. Here we skip this step. 
 
-
-
-
-
 # 6. Validate the design	
 
-As suggested by the V-model, design and test are related. Here we do not focus on the design-manufacture-test procedure, but on the steps before and after.
+Verification is to check if the product is produced in the proper way; Validation is to make sure that the product fits customers' desire. As suggested by the V-model, design and test are related. Here we do not focus on the design-manufacture-test procedure, but rather the steps before and after that.
 
 ## a) Verify requirements	
 
 ### i. Conduct design reviews	
 
-There are two types of requirements verifications: customer verification and internal verification. Through customer verification we can make sure the product is designed as customer requested, in the mean time, ambiguities in the requirements may be clarified during the discussion. These requirements are mainly behaviour related. The purpose of the verification is to figure out how to fabricate the product. It should satisfy customer's requirement but not violate any regulation. The regulation related requirements are generally non-behaviour related. Anyway, the focus of the verification should be on behaviours, instead of structures.
+There are two types of verifications: customer verification and internal verification. Through customer verification we can make sure the product is designed as customer requested. In the mean time, ambiguities in the requirements can be clarified during the discussion. These requirements are usually behaviour related, which results in functions that the system should provide. The purpose of the verification is to figure out how to fabricate the product. It should satisfy customer's requirement without violating any regulation. The regulation related requirements are generally running process related, instead of behaviour related. Anyway, during the verification we should focus on the behaviour of the system, instead of the structure of the system.
 
-For systems that are very complecated, there will be more than one verifications, some for sub-systems, some for the whole system. Different verifications emphasis on different aspects. The status of design are also different at different stages. One thing for sure, the previous behaviour description template will be the main tool for verifications.
+For complicated systems, there will be more than one verifications, some for subsystems, some for the whole system. During different verifications we focus on different aspects. The state of design are also different at different stages. One thing for sure, the behaviour description template developed in the previous step will be the main tool for verifications.
+
+
 
 #### 1. Determine if entry criteria are met	
 
-To avoid wasting participants' time, evaluation on design works should be done before the verification, to decide if entry criteria are met. Listed below are criteria for evaluation.
+Evaluation on the design should be done before the verification. The team should determine if entry criteria are met. Listed below are the criteria for evaluation.
+
+| User manual |
+| --- |
+| Use case |
+
 
 # `table to be added` 
 
