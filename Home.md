@@ -24,7 +24,7 @@
 ## c) Define functional requirements	
 ### i. Collect use cases	
 ### ii. Prioritize use cases	
-### iii. Describe use case behaviors	
+### iii. Describe use case behaviours	
 ### iv. Summarize functional requirements from use cases	
 ### v. Repeat for secondary use cases	
 ### vi. Finalize requirements	
@@ -69,12 +69,12 @@
 ## b) Optimize parameters	
 ### i. Define the product family	
 # 5. Develop the architecture	
-## a) Design the behavior	
+## a) Design the behaviour	
 ### i. Review use cases, context, and functional requirements	
-### ii. Map behaviors to subsystems	
+### ii. Map behaviours to subsystems	
 ### iii. Identify messages, triggers, and interfaces	
 ### iv. Identify system states	
-### v. Set targets for behavior	
+### v. Set targets for behaviour	
 ### vi. Extract functional requirements to originating requirements	
 ### vii. Trace-derived requirements to originating requirements	
 ### viii. The centrality of the operational description template	
@@ -1689,8 +1689,6 @@ There are two types of verifications: customer verification and internal verific
 
 For complicated systems, there will be more than one verifications, some for subsystems, some for the whole system. During different verifications we focus on different aspects. The state of design are also different at different stages. One thing for sure, the behaviour description template developed in the previous step will be the main tool for verifications.
 
-
-
 #### 1. Determine if entry criteria are met	
 
 Evaluation on the design should be done before the verification. The team should determine if entry criteria are met. Listed below are the criteria for evaluation.
@@ -1698,6 +1696,23 @@ Evaluation on the design should be done before the verification. The team should
 | User manual |
 | --- |
 | Use case |
+| Functional requirements |
+| Assessment from the client |
+| Competitiveness analysis |
+| Technical performance analysis |
+| House of quality documents |
+| Customer value proposition | 
+| Candidates for the major design |
+| Concept of the assembled product |
+| Major design decisions analysis |
+| Running description template |
+| Function interaction matrix |
+| State change matrix |
+| Interface, connection and interaction matrix |
+| Test plan |
+| Failure modes and effect analysis |
+| Project development plan |
+
 
 
 # `table to be added` 
