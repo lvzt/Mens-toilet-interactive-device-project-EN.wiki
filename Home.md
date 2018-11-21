@@ -1713,21 +1713,20 @@ Evaluation on the design should be done before the verification. The team should
 | Failure modes and effect analysis |
 | Project development plan |
 
-
-
-# `table to be added` 
-
 #### 2. Schedule the review meeting	
 
-For internal verifications, invitations should be sent out to experts in the field. For customer verifications, it's necessary to find customer deputies to form a group. They can present customer opinions properly. 
- 
+For internal verifications, experts in the field should be invited. For customer verifications, it's necessary to find customer deputies and form a group. They can present customer opinions properly. 
+
 #### 3. Present the design	
 
-Product design can be described from high to low levels, i.e., integrated product concept → function interaction matrix → status exchange matrix → interface, connection and interaction matrix. To guide the verification group to express their opinions effectively, it's better to present them the running description too, therefore they could have a better understanding of the task procedure.
+It's recommended to present the product design from high levels to low levels, i.e., integrated product concept → function interaction matrix → status exchange matrix → interface, connection and interaction matrix. To guide the verification group for expressing their opinions effectively, it's better to present them the running description too, therefore they could have a better understanding of the task procedure.
 
 #### 4. Collect review panel comments	
 
-Collect opinions of the verification group on different parts of the design, such as on the function requirements or the procedure. After processing, they can be written in the verification reports. 
+Opinions from the verification group on different parts of the design (functional requirements, procedure, etc.) should be collected. These information should be processed and written in the verification reports. 
+
+
+
 
 #### 5. Use exit criteria to assess whether the review was passed	
 
