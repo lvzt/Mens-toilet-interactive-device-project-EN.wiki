@@ -1725,24 +1725,33 @@ It's recommended to present the product design from high levels to low levels, i
 
 Opinions from the verification group on different parts of the design (functional requirements, procedure, etc.) should be collected. These information should be processed and written in the verification reports. 
 
-
-
-
 #### 5. Use exit criteria to assess whether the review was passed	
 
-Before the verification meeting, exit criteria should be distributed to group members. It includes: the satisfaction of the customer requirements; the technical viability of the design; the risk of the project etc. As a result, group members can assess whether the review is passed. 
+Before the verification meeting, the exit criteria should be distributed to the group members. It should include: satisfaction of the customer requirements; technical viability of the design; risk of the project etc. Based on the exit criteria group members can assess whether the review is passed. 
 
 #### 6. Reschedule if the review did not pass	
 
-If the review does not pass the verification, it can be modified based on the advices in the report, and reschedule the time for the next verification. 
+If the review does not pass the verification, it can be modified based on the advices in the report, and reschedule for the next verification. 
 
 ### ii. Develop the test plan	
 
-Usually the test plan will be worked out at a rather late stage. In that case, the content of the test plan will be based on the product design instead of requirements. On the other hand, if the test plan is worked out at an early stage, original requirements won't be omitted during the test.#### 1. Identify behavioural test sequence	
+Usually the test plan will be worked out at a rather late stage. In that case, the content of the test plan will be based on the product design instead of requirements. We suggest the team to work out the test plan at an early stage, therefore the original requirements won't be omitted during the test.
 
-For test, running description template is very useful tool for designing test procedure. Two columns should be added in the template: the expected result and the real result. The real result should be filled in by the test engineer.  What's more, the template should also involve the special set-ups required for the test, such as equipments, costumes.
+#### 1. Identify behavioural test sequence	
+
+The running description template is used for designing test procedure. Two columns are added in the template: the expected result and the real result. The real result should be filled in by the test engineer.  What's more, the template should also involve any special setups required for the test, such as equipments, costumes.
 
 For our project, the test procedure is as follows,
+
+| Test process: Adult male using the device |
+| --- |
+| Initial state: |
+| The device displays ads |
+| Lab setup: |
+| Waterproof gloves, or waterproof costumes if necessary |
+| Test setup: |
+| Use a plastic bottle of warm water to simulate the urine, which will be squeezed into the urinal |
+
 
 # `table to be added`
 # `table to be added`
