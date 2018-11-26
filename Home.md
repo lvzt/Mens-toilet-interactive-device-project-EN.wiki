@@ -1775,10 +1775,12 @@ For our project, the test procedure is as follows,
 | | | | | | | `Call (back)` | | | | |
 | The adult male starts to use the toilet | | | | | | | | | | |
 
+| End state: adult male quit using the urinal | 
+| --- |
+| 1. Display ad|
 
 
-
-
+** the form is not complete **
 
 | `Event signal (Fluid)` | | | | | | | | |
 | | | | The system detects fluid | | | | Detecting fluid | 0.5 second |
