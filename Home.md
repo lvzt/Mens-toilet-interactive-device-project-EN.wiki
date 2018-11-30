@@ -1829,11 +1829,18 @@ For some tests it's not necessary to wait until the prototype system is fully de
 
 The exit condition shouldn't be very flexible. It should be approved by customers, owners and rule makers. Tests should be repeated and analysed using statistics methods. While developing the test plan, it's better to have a full requirements list with complete structures, clear descriptions. For the ideal case, test plans should be developed based on the requirements list. Therefore, test plans should be considered during the preparation of the requirements. 
 
-
-
-
-
 For our project, behaviour test plan is analysed as follows,
+
+| Test No. | Test method | Test equipment | Entry condition | Exit condition |
+| --- | --- | --- | --- | --- |
+| TP1 | Test procedure: adult male use the toilet | Adult male | Fully developed prototype | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Interactive game responses to the fluid released by the adult male; Game results is displayed when adult male finishes using the urinal; Ad is displayed when system is idle |
+| TP2 | Test procedure: adult male approaching the device and leave | Adult male | Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching; Ad is displayed when adult male leaves |
+| TP3 | Test procedure: adult male approaching the device, send out sound instruction and then leave | Adult male |  Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Ad is displayed when system is idle |
+| TP4 | Test procedure: adult male keep occupying the urinal after finish using it | Adult male |  Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Interactive game responses to the fluid released by the adult male; Game results is displayed when adult male finishes using the urinal; Leaving instruction is displayed when detecting the same adult male still occupying the urinal |
+
+
+
+
 
 # `table to be added`
 
