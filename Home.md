@@ -1838,17 +1838,15 @@ For our project, behaviour test plan is analysed as follows,
 | TP3 | Test procedure: adult male approaching the device, send out sound instruction and then leave | Adult male |  Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Ad is displayed when system is idle |
 | TP4 | Test procedure: adult male keep occupying the urinal after finish using it | Adult male |  Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Interactive game responses to the fluid released by the adult male; Game results is displayed when adult male finishes using the urinal; Leaving instruction is displayed when detecting the same adult male still occupying the urinal |
 
-
-
-
-
-# `table to be added`
-
 #### 3. Repeat for non-behavioural tests	
 
-Most of the non-behavioural request are obtained during the analysis of the quality house. The rest are usually from the review. Test are required for every request. 
+Most of the non-behavioural requests can be obtained using the quality house. Some additional requests may be generated during the review. Test are required for every request. 
 
 For our project, non-behavioural tests are listed in the table below,
+
+| Primary request | Abstract name | Test id | Test method | 
+
+
 
 # `table to be added`
 
