@@ -1844,7 +1844,13 @@ Most of the non-behavioural requests can be obtained using the quality house. So
 
 For our project, non-behavioural tests are listed in the table below,
 
-| Primary request | Abstract name | Test id | Test method | 
+| Primary request | Abstract name | Test id | Test method | Validation method | Test equipment | Entry condition | Exit condition |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OR 13 | The area of the detector covered by waterproof material | TP 5 | Test process: test the area of the urinal need to be modified | Analysis | Calliper, calculator | Finish modification of the urinal | The area of the modification is less than 80 mm<sup>2</sup> |
+| OR 14 | The maximum detection area | TP 6 | Test process: test the detection area in the urinal | Analysis | Fluid pressure and direction detectors | Install fluid pressure and direction detectors in the urinal | The maximum detection area is no less then 120 mm<sup>2</sup> |
+| OR 15 | The maximum number of detectors can be installed | TP 7 | Test process: test the amount of detectors can be installed in the urinal | Check | Fluid pressure and direction detectors | Install fluid pressure and direction detectors in the urinal | The amount of detectors can be installed in the urinal is no less than 5 | 
+| OR 16 | The minimum volume of the human sound can be detected | TP 8 | Test process: test if the sound detector can detect human sound | Physical test | Sound detector | Install sound detector in the urinal | The detector can detect sound higher than 40 dB |
+| OR 17 | The maximum time waited to start the game | TP 9 | Test process: test the time to start the game after countdown | Analysis and physical test | Display, data processing and game system | Body and sound detector working properly | The maximum waiting time for starting the game is 3 second |
 
 
 
