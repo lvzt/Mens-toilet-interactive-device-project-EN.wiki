@@ -1850,8 +1850,9 @@ For our project, non-behavioural tests are listed in the table below,
 | OR 14 | The maximum detection area | TP 6 | Test process: test the detection area in the urinal | Analysis | Fluid pressure and direction detectors | Install fluid pressure and direction detectors in the urinal | The maximum detection area is no less then 120 mm<sup>2</sup> |
 | OR 15 | The maximum number of detectors can be installed | TP 7 | Test process: test the amount of detectors can be installed in the urinal | Check | Fluid pressure and direction detectors | Install fluid pressure and direction detectors in the urinal | The amount of detectors can be installed in the urinal is no less than 5 | 
 | OR 16 | The minimum volume of the human sound can be detected | TP 8 | Test process: test if the sound detector can detect human sound | Physical test | Sound detector | Install sound detector in the urinal | The detector can detect sound higher than 40 dB |
-| OR 17 | The maximum time waited to start the game | TP 9 | Test process: test the time to start the game after countdown | Analysis and physical test | Display, data processing and game system | Body and sound detector working properly | The maximum waiting time for starting the game is 3 second |
-
+| OR 17 | The maximum time waiting to start the game | TP 9 | Test process: test the time to start the game after countdown | Analysis and physical test | Display, data processing and game system | Body and sound detector working properly | The maximum waiting time for starting the game is 3 second |
+| OR 18 | The maximum time waiting to display the game result | TP 10 | Test process: Adult male finish using the toilet and see the game result | Physical test | Fluid pressure and direction detectors, display, data processing, game system | Adult male releases urine in the urinal | The maximum time waiting for the game result is 0.1 second |
+| OR 19 | User selects the same game for no less than 3 times | TP 11 | Test process: there are multiple games for selection | Analysis and check | Display, data processing, game system | Adult male releases urine in the urinal | User selects the same game for at least 3 times |
 
 
 # `table to be added`
