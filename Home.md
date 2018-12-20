@@ -1854,7 +1854,10 @@ For our project, non-behavioural tests are listed in the table below,
 | OR 18 | The maximum time waiting to display the game result | TP 10 | Test process: Adult male finish using the toilet and see the game result | Physical test | Fluid pressure and direction detectors, display, data processing, game system | Adult male releases urine in the urinal | The maximum time waiting for the game result is 0.1 second |
 | OR 19 | User selects the same game for no less than 3 times | TP 11 | Test process: there are multiple games for selection | Analysis and check | Display, data processing, game system | Adult male releases urine in the urinal | User selects the same game for at least 3 times |
 | OR 21 | The waiting time for displaying the quit using the urinal message | TP 12 | Test process: The same user keep occupying the urinal, the device display message indicting he should leave | Analysis and test | Display, data processing, game system | The adult male finish using the toilet and leave | The waiting time for displaying the message is 8 second |
-| OR 22 | Components are compactly XXXXX |
+| OR 22 | Components are compactly allocated | TP 13 | Test process: All subsystems are installed compactly | Analysis and test | Display, data processing, game system | All subsystems are installed | All the components can be contained in three boxes | 
+| OR 23 | Auto switch | TP 14 | Test process: correctly set the timer of the device | Analysis and test | Display, data processing, game system | Display, data processing and game systems are installed | Set the auto switch off time at 1 am and auto switch on time at 7 am |
+
+
 
 
 # `table to be added`
