@@ -1857,18 +1857,31 @@ For our project, non-behavioural tests are listed in the table below,
 | OR 22 | Components are compactly allocated | TP 13 | Test process: All subsystems are installed compactly | Analysis and test | Display, data processing, game system | All subsystems are installed | All the components can be contained in three boxes | 
 | OR 23 | Auto switch | TP 14 | Test process: correctly set the timer of the device | Analysis and test | Display, data processing, game system | Display, data processing and game systems are installed | Set the auto switch off time at 1 am and auto switch on time at 7 am |
 
+After finishing the plan for non-behavioural tests, a table should be designed for practical test. For example, after 10 tests, statistical evaluations (mean, variance, etc.) based on six sigma can be used for determining if the design has passed the test or not.
 
+#### 4. Map test activities to system requirements
 
+It's important to check the completeness of the tests. We map the test activities to system requirements. In this way we can be sure that there is a test activity for every original request. The result will be presented in a reference matrix. Any omitted tests should be added now.
 
-# `table to be added`
-
-After finishing the plan for non-behavioural tests, a table for real test should be designed based on statistic methods. For example, after 10 tests, based on six sigma the average value and standard deviance can be used for evaluating if the design has passed the test or not.
-
-#### 4. Map test activities to system requirements	
-
-After finishing all the tests, it's important to check if they are complete. Now we should map test activities to system requirements, to make sure that there is a test activity for every original request. The result will be presented in a reference matrix. Any omitted tests should be added now.
-
-For our project, the result of checking the test plan for behavioural requests is presented in the table below,
+| Originated from | Derived request number | Derived function request | Function name | Test process |
+| --- | --- | --- | --- | --- |
+| OR 3 | DR 1 | Device can detect human being approaching | Body detection | TP 1 | 
+| OR 5 | DR 2 | Device can detect the sound sent out by the adult male | Sound detection | TP 1 |
+| OR 7 | DR 3 | Device can detect the fluid pressure | Fluid detection | TP 1 | 
+| OR 8 | DR 4 | Device can detect the fluid direction at many detection points | Fluid detection | TP 1 |
+| OR 3 | DR 5 | Device can convert and process body detection signal | Data processing | TP 1 | 
+| OR 5 | DR 6 | Device can convert and process sound detection signal | Data processing | TP 1 |
+| OR 8 | DR 7 | Device can convert and process fluid pressure signal, send it to the game subsystem | Fluid detection | TP 1 |
+| OR 8 | DR 8 | Device can convert and process fluid direction signal, send it to the game subsystem | Fluid detection | TP 1 |
+| OR 9 | DR 9 | Device can perform calculation based on the fluid pressure signal | Game | TP 1 |
+| OR 9 | DR 10 | Device can perform calculation based on the fluid direction signal | Game | TP 1 |
+| OR 4 | DR 11 | Device can display game instructions | Display | TP 1 | 
+| OR 1 | DR 12 | Device can return to the initial state after displaying the game instructions for a while without receiving human sound indicating starting the game | Display | TP 2 |
+| OR 6 | DR 13 | Device can display countdown | Display | TP 1 |
+| OR 1 | DR 14 | Device can return to the initial states by the end of the countdown if no fluid detected | Display | TP 3 | 
+| OR 9 | DR 15 | Device can display the game result based on the calculations | Display | TP 1 |
+| OR 10 | DR 16 | Device can detect the same user occupying the toilet without leaving | Body detection | TP 4 |
+| OR 10 | DR 17 | Device can display message indicating the user should leave | Display | TP 4 | 
 
 # `table to be added`
 
