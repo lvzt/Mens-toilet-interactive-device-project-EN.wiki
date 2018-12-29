@@ -1883,9 +1883,24 @@ It's important to check the completeness of the tests. We map the test activitie
 | OR 10 | DR 16 | Device can detect the same user occupying the toilet without leaving | Body detection | TP 4 |
 | OR 10 | DR 17 | Device can display message indicating the user should leave | Display | TP 4 | 
 
-# `table to be added`
-
 The result of checking the test plan for non-behavioural requests is presented in the table below
+
+| Request ID | Non-behavioural request | Abstract name | Test process |
+| --- | --- | --- | --- |
+| OR 13 | The area of waterproof material is less than 80 mm<sup>2</sup> | The area of waterproof material | TP 5 |
+| OR 14 | The detection area of the toilet is larger than 120 mm<sup>2</sup> | The area of detection | TP 6 |
+| OR 15 | The number of detectors are no less than 5 | The number of detectors | TP 7 |
+| OR 16 | The volume to activate sound detector is at least 40 db | The volume to activate sound detector | TP 8 |
+| OR 17 | The game can be started within 3 seconds | The time to start the game | TP 9 |
+| OR 18 | The game can display the result within 0.1 second | The time for displaying the result | TP 10 |
+| OR 19 | The user choose the same game for at least 3 times | The times the user choose the same game | TP 11 |
+| OR 21 | After waiting for at least 8 seconds, the device will display message indicating the user to leave | The waiting time for displaying the message | TP 12 | 
+| OR 22 | All the components can be placed in no more than 3 boxes | The collection of components | TP 13 |
+| OR 23 | The device will automatically switch on at 7 am and switch off at 1 am | Automatic switch on and off | TP 14 |
+
+
+
+
 
 # 'table to be added'
 
