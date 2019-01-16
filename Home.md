@@ -370,7 +370,7 @@ Based on the analysis, system function requirements are listed below
 
 ### v. Repeat for secondary use cases
 
-We have analyzed primary use cases. Secondary use cases, such as the system is overused or malfunctioning shall be analyzed and added in the table.
+We have analysed primary use cases. Secondary use cases, such as the system is overused or malfunctioning shall be analysed and added in the table.
 
 | Use case | Priority |
 | --- | --- |
@@ -1898,13 +1898,28 @@ The result of checking the test plan for non-behavioural requests is presented i
 | OR 22 | All the components can be placed in no more than 3 boxes | The collection of components | TP 13 |
 | OR 23 | The device will automatically switch on at 7 am and switch off at 1 am | Automatic switch on and off | TP 14 |
 
+A reference matrix can be developed to check the completeness of the tests.
+
+| Test (row) application on primary request (column) | OR 1 | OR 2 | OR 3 | OR 4 | OR 5 | OR 6 | OR 7 | OR 8 | OR 9 | OR 10 | | OR 13 | OR 14 | OR 15 | OR 16 | OR 17 | OR 18 | OR 19 | OR 21 | OR 22 | OR 23 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TP 1 | | | X | X | X | X | X | X | X | | | | | | | | | | | |
+| TP 2 | X | | | | | | | | | | | | | | | | | | | | 
+| TP 3 | X | | | | | | | | | | | | | | | | | | | | 
+| TP 4 | | | | | | | | | | X | | | | | | | | | | | 
+| TP 5 | | | | | | | | | | | X | | | | | | | | | | 
+| TP 6 | | | | | | | | | | | | X | | | | | | | | | 
+| TP 7 | | | | | | | | | | | | | X | | | | | | | | 
+| TP 8 | | | | | | | | | | | | | | X | | | | | | | 
+| TP 9 | | | | | | | | | | | | | | | X | | | | | | 
+| TP 10 | | | | | | | | | | | | | | | | X | | | | | 
+| TP 11 | | | | | | | | | | | | | | | | | X | | | | 
+| TP 12 | | | | | | | | | | | | | | | | | | X | | | 
+| TP 13 | | | | | | | | | | | | | | | | | | | X | | 
+| TP 14 | | | | | | | | | | | | | | | | | | | | X | 
 
 
 
 
-# 'table to be added'
-
-Develop the reference matrix to check the completeness of the tests.
 
 # 'table to be added'
 
