@@ -1900,7 +1900,7 @@ The result of checking the test plan for non-behavioural requests is presented i
 
 A reference matrix can be developed to check the completeness of the tests.
 
-| Test (row) application on primary request (column) | OR 1 | OR 2 | OR 3 | OR 4 | OR 5 | OR 6 | OR 7 | OR 8 | OR 9 | OR 10 | | OR 13 | OR 14 | OR 15 | OR 16 | OR 17 | OR 18 | OR 19 | OR 21 | OR 22 | OR 23 |
+| Test (row) application on primary request (column) | OR 1 | OR 2 | OR 3 | OR 4 | OR 5 | OR 6 | OR 7 | OR 8 | OR 9 | OR 10 | OR 13 | OR 14 | OR 15 | OR 16 | OR 17 | OR 18 | OR 19 | OR 21 | OR 22 | OR 23 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TP 1 | | | X | X | X | X | X | X | X | | | | | | | | | | | |
 | TP 2 | X | | | | | | | | | | | | | | | | | | | | 
