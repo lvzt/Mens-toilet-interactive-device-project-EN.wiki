@@ -1923,7 +1923,9 @@ A reference matrix can be developed to check the completeness of the tests.
 
 # 'table to be added'
 
-Here we figured that OR2 (the interactive device should be able to receive instructions and display commercials) hasn't scheduled for test, which should be added.
+Here we find that OR2 (the interactive device should be able to receive instructions and display commercials) hasn't scheduled for test, which should be added.
+
+OR 2 | The device can receive instructions and display ads | Display ads | TP 15
 
 # `table to be added`
 
@@ -2136,7 +2138,7 @@ According to system engineering, we describe a system through its context, behav
 
 The left side of the V-model focus on the sort out all the requirements, identify subsystems, specify their functions, work out performance requirements, setup standards for interfaces. The design-manufacture at the bottom of the V-model relates to many different subjects. The final solution should be worked out by experts in the field. It should satisfy all the requirements. The right side of the V-model is focus on the design, which starts from the verification of whether all the components satisfy their requirements. After testing all the components, the next step will be the integration and verification of all subsystems. The last step is the integration and verification of the whole system, which eventually will be tested by the market and costumers. 
 
-During the process, we should pay attention to the following three aspects, detail functions into behaviours; allocate nonbehavioural requirements; maintain hierarchies and traceabilities. 
+During the process, we should pay attention to the following three aspects, detail functions into behaviours; allocate non-behavioural requirements; maintain hierarchies and traceabilities. 
 
 #### 1. Detail functions into behaviours	
 
@@ -2144,9 +2146,9 @@ Similar to the procedure discussed in chapter 5, use case behaviours can be desc
 
 According to the system engineering procedure, functions should be assigned to low level subsystems. The procedure should be iterated until enough evidence suggests the subsystems can be designed, manufactured and tested. 
 
-#### 2. Allocate nonbehavioural requirements: linked houses of quality	
+#### 2. Allocate non-behavioural requirements: linked houses of quality	
 
-Just like the behavioural requirements, nonbehavioural requirements should be allocated on subsystems as well. Some engineering characteristics, such as weight, should be allocated on every subsystem levels; other engineering characteristics, such as velocity, should be presented on the interactions between different subsystems. The process of allocation is preformed by connecting related quality houses. 
+Just like the behavioural requirements, non-behavioural requirements should be allocated on subsystems as well. Some engineering characteristics, such as weight, should be allocated on every subsystem levels; other engineering characteristics, such as velocity, should be presented on the interactions between different subsystems. The process of allocation is preformed by connecting related quality houses. 
 
 # 'pic to be added'
 
@@ -2169,7 +2171,7 @@ Listed above are mostly datum with level structures. For example, through the ma
 
 ## d) Dive and surface: a system view	
 
-Dive is to analyze the questions in details, while surface is to summarize those details. During surface, we should focus on analyzing the questions and environments in the system level. To determine the viability of the analysis, we should switch to dive and be more specific. The following table is used for the analysis.
+Dive is to analyse the questions in details, while surface is to summarize those details. During surface, we should focus on analysing the questions and environments in the system level. To determine the viability of the analysis, we should switch to dive and be more specific. The following table is used for the analysis.
 
 # `table to be added`
 
