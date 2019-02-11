@@ -1917,29 +1917,33 @@ A reference matrix can be developed to check the completeness of the tests.
 | TP 13 | | | | | | | | | | | | | | | | | | | X | | 
 | TP 14 | | | | | | | | | | | | | | | | | | | | X | 
 
-
-
-
-
-# 'table to be added'
-
 Here we find that OR2 (the interactive device should be able to receive instructions and display commercials) hasn't scheduled for test, which should be added.
 
-OR 2 | The device can receive instructions and display ads | Display ads | TP 15
+| | | | |
+| --- | --- | --- | --- |
+| OR 2 | The device can receive instructions and display ads | Display ads | TP 15 |
 
-# `table to be added`
+## b) Manage risks
 
-## b) Manage risks	
+Risk management is of great importance. It has been taken into considerition when working out the quality house. There are two ways to manage risks: the bottom-up method -- the failure mode and effects analysis (FMEA); the bottom down method -- fault tree analysis (FTA). For our project, we choose FMEA. Behaviours that minimize risks are called rectification behaviours, which aim to reduce probability of malfunctions, and the potential damage they may introduce.
 
-Risk management is of great importance and has been considered during the preparation of the quality house. There are two ways to manage risks: one is from bottom to top -- the failure mode and effects analysis(FMEA); the other is from top to bottom -- fault tree analysis(FTA). For our project, we choose FMEA. Behaviours that minimize risks are called rectification behaviours, aiming to reduce probabilities of malfunctions, or the damage caused by it if malfunctions occur. 
+### i. Conduct failure modes and effects analysis (FMEA)
 
-### i. Conduct failure modes and effects analysis	
+#### 1. Select functions
 
-#### 1. Select functions	
+As mentioned above, the FMEA is a bottom-up method, which starts the analysis from the basic components or subsystems. For our project we start with subsystem. Note that analysis start with functions may help us to discover the same risks.
 
-As mentioned above, the FMEA procedure is to preform analysis from bottom to top, starting with basic components or subsystems. Note that analysis start with functions may discover same risks. For our project we start with subsystem.
+| |
+| --- |
+| Body detection subsystem |
+| Sound detection subsystem |
+| Fluid detection subsystem |
+| Data process subsystem |
+| Game subsystem |
+| Display subsystem |
 
-# `table to be added`
+
+
 
 #### 2. identify failure modes	
 
