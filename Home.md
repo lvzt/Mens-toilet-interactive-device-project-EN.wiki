@@ -1942,12 +1942,27 @@ As mentioned above, the FMEA is a bottom-up method, which starts the analysis fr
 | Game subsystem |
 | Display subsystem |
 
-
-
-
 #### 2. identify failure modes	
 
-Here we identified failure modes for every subsystem. Note some subsystems may have more than one failure modes.
+Here we identified failure modes for every subsystem. Note that some subsystems may have more than one failure modes.
+
+| Failure mode index | Identified function or subsystem | Failure mode |
+| --- | --- | --- |
+| F.1 | Body detection subsystem | Body detection failure |
+| F.2 | Sound detection subsystem | Sound detection failure |
+| F.3 | | Noise |
+| F.4 | Fluid detection subsystem | Fluid detection failure | 
+| F.5 | | Fluid detection unit shedding |
+| F.6 | | Water leakage |
+| F.7 | | Erosion |
+| F.8 | Data processing subsystem | Signal not received | 
+| F.9 | | High latency during data processing |
+| F.10 | | Could not wake up from power saving mode |
+| F.11 | Game subsystem | Display wrong result |
+| F.12 | | High latency during the game | 
+| F.13 | Display subsystem | Display failure |
+| F.14 | | The display mode is not correct |
+
 
 # `table to be added`
 
