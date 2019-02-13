@@ -1963,12 +1963,33 @@ Here we identified failure modes for every subsystem. Note that some subsystems 
 | F.13 | Display subsystem | Display failure |
 | F.14 | | The display mode is not correct |
 
-
-# `table to be added`
-
 #### 3. assess potential impact of failure	
 
-According to their impact, failure modes are classified in three levels, 1. local -- direct impacts caused by the malfunction; 2. system -- the damage on the whole system; 3. task -- the impact on the environment and surrounding people. 
+Failure modes are classified in three levels, according to their impact. 1. local -- direct impact caused by the malfunction; 2. system -- impact on the whole system; 3. task -- impact on the environment and surrounding people. 
+
+| Failure mode index | Identified function or subsystem | Impact (a. local; b. system; c. task) |
+| --- | --- | --- |
+| F.1 | Body detection subsystem | Body detection failure | b. Fail to detect human body or long delay; c. Task failed |
+| F.2 | Sound detection subsystem | Sound detection failure | b. Fail to detect sound or long delay; c. Task failed |
+| F.3 | | Noise | b. Detect noise or irrelevant sound |
+| F.4 | Fluid detection subsystem | Fluid detection failure | b. Fail to detect fluid or long delay; c. Task failed |
+
+
+
+| F.5 | | Fluid detection unit shedding |
+| F.6 | | Water leakage |
+| F.7 | | Erosion |
+| F.8 | Data processing subsystem | Signal not received | 
+| F.9 | | High latency during data processing |
+| F.10 | | Could not wake up from power saving mode |
+| F.11 | Game subsystem | Display wrong result |
+| F.12 | | High latency during the game | 
+| F.13 | Display subsystem | Display failure |
+| F.14 | | The display mode is not correct |
+
+
+
+
 
 # `table to be added`
 
