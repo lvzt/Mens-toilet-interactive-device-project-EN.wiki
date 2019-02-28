@@ -273,7 +273,7 @@ For our project, use cases are listed below,
 * when the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
 * a technician fixes the device
 
-#`picture to be added`
+![Use Case](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/01%20UseCase.jpg)
 
 ### ii. Prioritize use cases
 
