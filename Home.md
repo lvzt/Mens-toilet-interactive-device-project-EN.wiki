@@ -273,6 +273,7 @@ For our project, use cases are listed below,
 * when the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
 * a technician fixes the device
 
+Picture is made using IBM Rational Rhapsody
 ![Use Case](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/01%20UseCase.jpg)
 
 ### ii. Prioritize use cases
@@ -319,7 +320,7 @@ The table describing use case behaviours contains five parts: name of use cases,
 
 The flow diagram designed by using IBM Rational Rhapsody is shown below
 
-# `picture to be added`
+![ActivityDiagram_Blackbox](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/02%20ActivityDiagram_Blackbox.jpg)
 
 The details of use cases are illustrated in the background matrix table below
 
@@ -1299,7 +1300,7 @@ To prevent the interaction device fall into deadlock, two extra functions are ad
 
 Below is a graph produced using IBM Rational Rhapsody,
 
-# `graph to be added`
+![ActivityDiagram_Whitebox](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/03%20ActivityDiagram_Whitebox.jpg)
 
 More related graphs are in the supplementary 
 
