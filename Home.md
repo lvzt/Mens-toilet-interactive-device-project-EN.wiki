@@ -2027,15 +2027,18 @@ After finding out the causes of failures, it's time to look for corrective actio
 | F.13 | Display subsystem | Display failure | b. Game result is not displayed; c. Task failed | Display is damaged; The format of the input signal is wrong | a. replace the display so it could match the data processing unit; b. use better display connected with waterproof wires |
 | F.14 | | The display mode is not correct | b. Frame displayed is distorted; c. Task failed | Display mode is set wrong; The format of the input signal is wrong | b. use the correct format |
 
+Although we have gotten the result of the analysis, it doesn't mean the concerning systems have to be modified. We need to estimate the cost and evaluate the benefit for the action.
 
-
-# `table to be added`
-
-Although we have gotten the result of the analysis, it doesn't mean the related systems have to be modified. We need to estimate the cost and evaluate the benefit of the modifications.
-
-#### 6. rate the severity of impact	
+#### 6. rate the severity of impact
 
 Next we need to estimate the probabilities of the failures occur and the damage they may cause. The table below shows the rate of the severity of impact.
+
+| Severity | Description | Explanation |
+| --- | --- | --- |
+
+
+
+
 
 # `table to be added`
 
