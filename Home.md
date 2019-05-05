@@ -2036,7 +2036,8 @@ Next we need to estimate the probabilities of the failures occur and the damage 
 | Severity | Description | Explanation |
 | --- | --- | --- |
 | 1 | None | Functions deviate within the tolerance |
-| 2 | Slite 
+| 2 | Slight | Problems can be fixed during manufacture |
+| 3 | 
 
 
 
