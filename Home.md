@@ -2037,17 +2037,32 @@ Next we need to estimate the probabilities of the failures occur and the damage 
 | --- | --- | --- |
 | 1 | None | Functions deviate within the tolerance |
 | 2 | Slight | Problems can be fixed during manufacture |
-| 3 | 
-
-
-
-
-
-# `table to be added`
+| 3 | Extremely low | Problems can be fixed within 10 minutes |
+| 4 | Very low | Problems can be fixed within half an hour |
+| 5 | Low | Problems can be fixed within one hour |
+| 6 | Medium | Problems can be fixed within 4 hours |
+| 7 | High | Problems are not fixable. Part of the device malfunctions |
+| 8 | Dangerous (with alarm) | The device can cause injury of the user or prople nearby. Alarm will be triggered in advance |
+| 9 | Dangerous (without alarm) | The device can cause injury of the user or prople nearby. Alarm will not be triggered |
 
 #### 7. Rate the likelihood of causal occurrence	
 
 To rate the likelihood of causal occurrence, we use the table below. Here MTTF is mean time between failures. 
+
+| Possibility | Description |
+| --- | --- |
+| 1 | The failure time is 50 times longer than user required |
+| 2 | The failure time is 20 times longer than user required |
+| 3 | The failure time is 10 times longer than user required |
+| 4 | The failure time is 6 times longer than user required |
+| 5 | The failure time is 4 times longer than user required |
+| 6 | The failure time is 2 times longer than user required |
+| 7 | The failure time is same as user required |
+| 8 | The failure time is 60% shorter than user required |
+| 9 | The failure time is 30% shorter than user required |
+| 10 | The failure time is 10% shorter than user required |
+
+
 
 # `table to be added`
 
