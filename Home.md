@@ -1365,6 +1365,19 @@ Another way to analyse the system behaviour is to identify system states. When s
 
 The corresponding graph made by using IBM Rational Rhapsody is presented below
 
+![Body detection subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/04%20DetectingPeople_SD.jpg)
+
+![Sound detection subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/05%20DetectingSound_SD.jpg)
+
+![Fluid detection subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/06%20DetectingUrine_SD.jpg)
+
+![Display subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/07%20Display_SD.jpg)
+
+![Data processing subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/08%20DataProcess_SD.jpg)
+
+![Game subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/09%20Game_SD.jpg)
+
+
 # `graph to be added`
 
 ### v. Set targets for behaviour	
