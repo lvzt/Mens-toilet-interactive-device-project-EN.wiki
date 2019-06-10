@@ -1365,20 +1365,29 @@ Another way to analyse the system behaviour is to identify system states. When s
 
 The corresponding graph made by using IBM Rational Rhapsody is presented below
 
+Body detection subsystem
+
 ![Body detection subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/04%20DetectingPeople_SD.jpg)
+
+Sound detection subsystem
 
 ![Sound detection subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/05%20DetectingSound_SD.jpg)
 
+Fluid detection subsystem
+
 ![Fluid detection subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/06%20DetectingUrine_SD.jpg)
+
+Display subsystem
 
 ![Display subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/07%20Display_SD.jpg)
 
+Data processing subsystem
+
 ![Data processing subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/08%20DataProcess_SD.jpg)
 
+Game subsystem
+
 ![Game subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/09%20Game_SD.jpg)
-
-
-# `graph to be added`
 
 ### v. Set targets for behaviour	
 
@@ -2118,17 +2127,36 @@ For our project, the priorities are listed in the table below
 
 # 7. Execute the design	
 
-From now on, we will shift the focus towards project managements. In reality, no matter how perfect the design is, there will be many unexpected obstacles appear in practice. It's important to have a well organised team that can respond to changes of the environment promptly. It's important to develop a systematic view on the changes, based on the interaction between different subjects.
-
-
-
+From now on, we will shift the focus towards project managements. In reality, no matter how perfect the design is, the team will encounter many unexpected obstacles in practice. It's important to have a well organised team that can respond to changes of environment promptly. It's important to develop a systematic view on the changes, based on the interaction between different subjects.
 
 ## a) Schedule the project and track progress	
 ### i. Develop the task list (work breakdown structure)	
 
-The main task of the project manager is to define the project category, and identify all the tasks to be done within the category. If the estimated cost exceeds the budget, it's necessary to find a way to reduce the cost, or negotiate with the investor to increase the budget. 
+The main task of the project manager is to define the project category, and then identify all the tasks to be done within the category. If the estimated cost exceeds the budget, it's necessary to find a way to reduce the cost, or negotiate with the investor to increase the budget. 
 
 Here the first step is to develop a task list for all tasks within the category. Tasks can be decomposed and sorted base on their ranks. 
+
+| **System design** | | |
+| --- | --- | --- |
+| | **Develop subsystem requirements** | |
+| **Design, manufacture, test subsystems** | | |
+| | **Develop body detection system** | |
+| | | Purchase body detection system |
+| | | Install body detection system |
+| | | Test body detection system |
+| | **Develop sound detection system** | |
+| | | Purchase sound detection system |
+| | | Install sound detection system |
+| | | Test sound detection system |
+| | **Develop fluid detection system** | |
+| | | Purchase fluid detection system |
+| | | Design fluid direction detection system |
+
+
+
+
+
+
 
 # `table to be added`
 
